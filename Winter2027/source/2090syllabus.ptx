@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude" xml:lang="en-US">
+
+  <docinfo>
+    <initialism>M2090</initialism>
+    <directories external="../assets"/>
+  </docinfo>
+
+  <article xml:id="number-systems-syllabus">
+    <title>Math 2090 Course Outline</title>
+
+    <xi:include href="frontmatter.ptx"/>
+    <xi:include href="common.ptx"/>
+    <xi:include href="welcome.ptx"/>
+
+    <section xml:id="subsec-course-description">
+      <title>Course description</title>
+      <p>
+        This course was originally developed by Shelly Wismath (now Dean of Liberal Education)
+        as a course for future elementary school teachers.
+        The topics have varied from year to year, but some themes have persisted:
+        <ul>
+          <li>
+            <p>
+              A look at how numbers are represented in different historical and cultural contexts.
+            </p>
+          </li>
+          <li>
+            <p>
+              Hands-on work with different types of arithmetic,
+              including numbers in bases other than 10, and modular (<q>clock</q>) arithmetic.
+            </p>
+          </li>
+          <li>
+            <p>
+              Fundamentals of arithmetic, including rules of algebra, fractions,
+              and prime numbers.
+            </p>
+          </li>
+          <li>
+            <p>
+              Some simple (but real) applications.
+            </p>
+          </li>
+        </ul>
+      </p>
+      <p>
+        We will look at each of these topics. We will also discuss the Alberta Education
+        curriculum for mathematics in K-6 (some version of it),
+        and we will spend time talking about how to make mathematics a more inclusive and welcoming space.
+      </p>
+      <p>
+        To the extent this is possible online, we will try to make a lot of the learning hands-on,
+        and in groups.
+      </p>
+    </section>
+    
+    <section xml:id="section-grading">
+      <title>Grading and Assessment</title>
+
+      <p>
+        Math 2090 for Fall 2026 will be <q>ungraded</q>.
+        This doesn't mean there won't be assessments. (There will be plenty of those!)
+        What it means is that the focus of my marking will be on feedback rather than a score.
+        You will be responsible for tracking your effort throughout the semester,
+        and for responding to the feedback you receive.
+      </p>
+      <p>
+        On assignments, you will be asked to make corrections to any mistakes,
+        and to write a short reflection on what you learned (including what you learned from your mistakes).
+        You will need to collect your work, and these reflections, in a portfolio.
+        At the end of the semester, we will review your portfolio together, and agree on a final grade.
+        Typically, this will be the grade that <em>you</em> request, 
+        as long you're able to support your request with your portfolio.
+        I reserve the right to refuse your requested grade if I don't think you've done the necessary work,
+        or (what is more likely) I think you deserve a better grade than you've given yourself.
+      </p>
+      <p>
+        Below I have listed the different types of work expected in this course,
+        along with guidelines on how you can assess your contributions.
+      </p>
+      
+      <paragraphs>
+        <title>Meetings</title>
+        <p>
+          You will be expected to meet with me at least once during the semester to discuss your progress in the course,
+          and again at the end of the semester to determine your final grade.
+          These meetings are not technically assessments, but they are essential.
+          A minimum requirement to pass the course is one midterm meeting, and one final meeting.
+        </p>
+
+        <p>
+          You are welcome to schedule additional meetings, either for guidance on your progress in the course,
+          or to get help on course material, or just to discuss whatever else you feel like.
+          For example, if you are not sure how to grade yourself on your quizzes or assignments,
+          we can meet to go over your work to date.
+        </p>
+      </paragraphs>
+
+      <paragraphs>
+        <title>Moodle forums</title>
+        <p>
+          Each Moodle forum will be set up so that points are awarded.
+          The points are strictly for you to be able to gauge your own progress in the course.
+          Typically, an <q>A</q> student will earn over 90% of available points,
+          a <q>B</q> student will earn 80-89% of available points,
+          a <q>C</q> student will earn 70-79% of available points,
+          a <q>D</q> student will earn 60-69% of available points,
+          and a failing student will earn less than 60% of available points.
+        </p>
+        <p>
+          <ul>
+            <li>
+              <title>Weekly reflections</title>
+              <p>
+                There will be a journal forum on Moodle,
+                where you will be asked to reflect on what was covered in class each week.
+                Your entries are visible only to me.
+                Typically I expect two or three reasonably thoughtful paragraphs.
+                I will reply to each entry, and if I think you need to say more, I will prompt you to do so.
+                Each journal entry earns 10 points, to a maximum of 100 points.
+              </p>
+            </li>
+            <li>
+              <title>Reading forum</title>
+              <p>
+                The reading forum will be used for discussion of the book by Francis Su.
+                You may find <url href="https://www.francissu.com/flourishing">his website</url>
+                useful for this, especially the list of <url href="https://www.francissu.com/flourishing-discussion">100 questions for discussion</url>,
+                which are organized by chapter.
+              </p>
+              <p>
+                I generally expect each student to post one reflection per week,
+                each from a different chapter. These reflections are visible to all students,
+                and thoughtful/constructuve replies are encouraged.
+              </p>
+              <p>
+                There will be a maximum of 200 points for the reading forum.
+                Your initial reflection is worth up to 10 points,
+                and replies are worth up to 5 points.
+                (In some cases, especially good replies will earn 10 points.)
+              </p>
+            </li>
+          </ul>
+        </p>
+      </paragraphs>
+
+      <paragraphs>
+        <title>Assignments</title>
+        <p>
+          These will cover the mathematical content in the course, and will be done in class. 
+          Your assignments will not receive a numerical score.
+          Instead, you will receive feedback on what needs to be improved/corrected.
+          You will then write and submit a short reflection on the assessment and your feedback,
+          as well as corrections to your work.
+        </p>
+        <p>
+          Assignments can be done alone or in groups.
+          You will have time to work on them in class, but you may need additional time outside of class.
+        </p>
+        <p>
+          For the purpose of self-assessment on your assignment work,
+          please note that in this course, there should be no difference between getting everything right on the first try,
+          and figuring it out once you've received feedback.
+        </p>
+        <p>
+          Every week, you can expect an assignment.
+          In this category, A-level work consists of completing all assessments 
+          (excepting one or two missed due to illness),
+          as well as corrections and a reflection once feedback is received.
+          You should give yourself a lower grade if you miss several assessments,
+          or if you do not put sufficient effort into completing the reflection and corrections.
+        </p>
+      </paragraphs>
+
+      <paragraphs>
+        <title>Presentations and activities</title>
+        <p>
+          A highlight of Math 2090 is seeing students present on topics,
+          and even lead activities. (Past activities have included everything from worksheets to relay races!)
+          For several of the topics we discuss, I will leave some of the details to students.
+          Some presentation topics will be assigned. 
+          For example, we begin the course with a look at different numeration systems.
+          I will present one example in class (Egyptian numerals), and other examples will be left up to you.
+          In years where there is a critical mass of Education students,
+          we have had students present on a grade level in the K-6 curriculum.
+        </p>
+
+        <p>
+          By the end of the semester, I expect each student to be involved in two or three presentations.
+          They can be done individually, or with a group. After each presentation, 
+          I will ask those students not involved to provide me with feedback for the presenter(s).
+        </p>
+
+        <p>
+          From an A student, I would expect you at least two presentations,
+          <fn>Either two presentations that demonstrate significant effort on your part,
+          or three or more smaller-scale presentations.</fn>
+          and to support your peers by providing a good audience during the presentation,
+          and constructive feedback after the presentation.
+        </p>
+      </paragraphs>
+
+      <paragraphs>
+        <title>Final project and portfolio</title>
+        <p>
+          Two items are due at the end of term: a final project, and the portfolio of your term work.
+        </p>
+        <p>
+          The final project can be considered optional, depending on your ambitions.
+          If you've been doing <q>A</q> work all semester and want to make the case for an A+,
+          you're going to want to do a project.
+          If you've missed a few assessments during the semester and want to bolster your case for a better grade,
+          you're going to want to do a project.
+          If you're busy with other courses and mostly okay with where you're at, you can let the project slide.
+        </p>
+
+        <p>
+          A project could simply be an essay (around 8-10 pages, plus references),
+          or it could be something more hands-on.
+          Websites have been a popular choice in past years,
+          and I've also received some great posters and infographics.
+        </p>
+
+        <p>
+          The main requirement for a project is that it demonstrates that you've made an effort to learn something extra,
+          beyond what was covered in class. In lieu of a project, I am also willing to offer a final exam as an alternative.
+        </p>
+
+        <p>
+          Your portfolio should be a record of all your work over the semester,
+          including your reflections on assessments.
+          For example, it would be completely fine to totally tank your first attempt at a quiz,
+          but follow that attempt with corrections and a reflection that demonstrate that you learned from that experience.
+          A good portfolio should tell a story of learning and growth throughout the semester.
+        </p>
+
+        <p> 
+          Your portfolio should include one or two introductory pages in which you state what letter grade you are requesting,
+          and then support your request with an outline your work.
+          You can use this section to give a summary of your forum contributions rather than trying to include these in your portfolio.
+          After the summary, please include a short write-up on each activity/presentation you contributed to class,
+          and then each of your quizzes and assignments, along with any associated corrections and reflections.
+        </p>
+      </paragraphs>
+
+      <p>
+        For this course, the ability to <em>avoid</em> mistakes is not important.
+        What I want to see is that when you do make mistakes, you <em>learn</em> from them.
+        You will use your reflections and your portfolio to provide evidence of this.
+      </p>
+
+      <p>
+        Your work for this course falls into three categories: forums,
+        assignments, and presentations.
+        You should decide your base letter grade in each category based on the following guidelines:
+        <ul>
+          <li>
+            <p>
+              You should give yourself an A grade if you've done (almost) all the expected work,
+              at a level of quality/effort that we agree is satisfactory.
+            </p>
+          </li>
+          <li>
+            <p>
+              If you've fallen just short on doing the expected work,
+              or you've done the work, but haven't consistently put in your best effort,
+              you're probably at a B.
+            </p>
+          </li>
+          <li>
+            <p>
+              A grade of C represents work that is good, but inconsistent.
+            </p>
+          </li>
+          <li>
+            <p>
+              A grade of D or F should only apply when you've failed to complete significant portions of your work.
+            </p>
+          </li>
+        </ul>
+      </p>
+
+      <p>
+        When it comes to deciding on <q>decorated</q> letter grades (such as C+ or A-),
+        you should consider all three categories together:
+        <ul>
+          <li>
+            <p>
+              To earn an A+ grade, you need to have A level work in all three categories,
+              and you also need to submit a final project.
+            </p>
+          </li>
+          <li>
+            <p>
+              You can earn a B+ if your work is mostly at a B level,
+              but you have one category where you've exceeded expectations for a B.
+              (The same principle applies for a C+ or D+.)
+            </p>
+          </li>
+          <li>
+            <p>
+              If your work is mostly at an A level, but you fall short in one category,
+              a grade of A- would be appropriate. (The same applies for B- and C-.)
+            </p>
+          </li>
+        </ul>
+      </p>
+
+      <p>
+        For any grade, if the grade you think you've earned is less than the grade you want,
+        you can use a final project to boost your grade.
+      </p>
+    </section>
+
+    <xi:include href="./policies.ptx"/>
+  </article>
+
+</pretext>

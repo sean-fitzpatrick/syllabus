@@ -1,0 +1,596 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude" xml:lang="en-US">
+
+  <docinfo>
+    <brandlogo url="http://www.uleth.ca/artsci/math-computer-science/" source="fiatlux.jpg" />
+    <initialism>M3410</initialism>
+  </docinfo>
+
+  <article xml:id="linalg-outline">
+    <title>Math 3410A Course Syllabus</title>
+
+    <xi:include href="frontmatter.ptx"/>
+    <xi:include href="common.ptx"/>
+    <xi:include href="welcome.ptx"/>
+
+    <section xml:id="sec-navigating">
+      <title>Navigating the course</title>
+      
+      <p>
+        For most students, getting the hang of writing proofs is the biggest challenge in the course.
+        To learn to <em>write</em> proofs, we must first learn to <em>read</em> proofs.
+        Reading a proof is not like reading a novel, or even a paragraph in a science textbook.
+        Reading a proof requires active engagement. To quote Paul Halmos,
+        <q>Don't just read it; fight it!</q>
+      </p>
+
+      <p>
+        Each time you read a proof, question every single line.
+        Why do we start here? Where are we trying to get to? Why is this conclusion justified?
+        Where did we use the hypothesis?
+      </p>
+
+      <p>
+        Most proofs in linear algebra follow a fairly straightforward script:
+        hypothesis, definition, calculation, definition, conclusion.
+        An important part of being able to follow this script is learning the definitions.
+        But it is not enough to just know what a definition says!
+        When you encounter a definition, try to construct your own examples that fit (or don't fit) the definition.
+        Ask yourself how you would use this definition if it occured in a hypthoesis.
+        What if you needed it in a conclusion? Pay careful attention to how the definitions are used in each proof that you read.
+      </p>
+
+      <p>
+        A lot of your course work is built into the textbook, via Runestone.
+        Each week there will be two types of assignment: a reading assignment, and a homework assignment.
+        The reading assignment, as the name suggests, will consist of an assigned reading,
+        and often the completion of some of the interactive problems that are built into the book.
+        These will be graded for completion and feedback, and not for correctness.
+      </p>
+
+      <p>
+        The homework assignments will come from the problems at the end of each section.
+        They use a WeBWorK-based interface, but you can do them in the textbook itself,
+        rather than needing to log into a separate online homework service.
+      </p>
+
+      <p>
+        Doing the readings on time will go a long way toward doing well in the course.
+        We will be working on problems in class, including proofs,
+        and you will get much more out of class if you show up prepared.
+      </p>
+    </section>
+
+    <section xml:id="sec-course-description">
+      <title>Course Description</title>      
+      <p>
+        Math 3410 is the continuation of the study of linear algebra you began with Math 1410.
+        Some topics will be familiar, like vectors, matrices, and systems of equations.
+        But Math 3410 has a much greater focus on theory and proof.
+      </p>
+      
+      <p>
+        At many universities, linear algebra is offered as a first course with rigorous proof.
+        (Many places do not have an equivalent of Math 2000.)
+        One reason for this is that most proofs in linear algebra are straightforward (relatively speaking).
+        Many theorems in linear algebra follow the classic <q>if <ellipsis/> then</q> format of a conditional statement.
+        The corresponding proofs tend to follow a familiar script:
+        <ol>
+          <li>
+            <p>
+              Assume the hypothesis.
+            </p>
+          </li>
+          <li>
+            <p>
+              Translate the hypothesis using the definition of some term in the hypothesis.
+            </p>
+          </li>
+          <li>
+            <p>
+              Rearrange some terms (<ie/> do some algebra).
+            </p>
+          </li>
+          <li>
+            <p>
+              Recognize that you've met the definition of some term in the conclusion.
+            </p>
+          </li>
+          <li>
+            <p>
+              Translate to the conclusion using that definition.
+            </p>
+          </li>
+        </ol>
+      </p>
+
+      <p>
+        We won't focus entirely on theory and proof, however.
+        Linear Algebra has many interesting applications, and we'll try to fit in a few.
+        We'll also include computational content.
+        In particular, we'll spend some time learning how to use the computer to do some of our calculations for us.
+      </p>
+
+      <p>
+        There will be lab assignments will involve a bit of light coding in Python,
+        in a Jupyter notebook environment.
+        Jupyter notebooks will be hosted on the University of Lethbridge
+        <url href="https://uleth.syzygy.ca" visual="uleth.syzygy.ca">Syzygy</url>
+        server. You'll need a computer, but will not need to install any software.
+      </p>
+
+      <p>
+        Most classes will involve some form of activity, with the type of activity varying depending on the day.
+        On <em>Tuesday</em> we will usually have either a quiz or a lab assignment.
+        On <em>Thursday</em> you will be working together to solve problems that I provide.
+        We will work mostly on the whiteboards, and take time to compare each other's work.
+        On <em>Friday</em> I will set aside some time to answer your questions,
+        and we will work through one or two proofs together as a class.
+      </p>
+    </section>
+
+    <section xml:id="sec-grading">
+      <title>Assessments and Grading</title>
+      <p>
+        Your overall grade will be calculated from the following components,
+        using the indicated weights.
+      </p>
+
+      <p>
+        <dl>
+          <li>
+            <title>Reading assignments (5%)</title>
+            <p>
+              There will be a weekly reading assignment due each Thursday at noon (before class).
+              The reading assignments are entirely completion-based.
+              You will need to read the assigned sections, and complete some of the exercises you encounter as you read.
+            </p>
+          </li>
+          <li>
+            <title>Homework (20%)</title>
+            <p>
+              Homework will be assigned via <url href="https://runestone.uleth.ca" visual="runestone.uleth.ca">Runestone</url>,
+              using links from Moodle.
+              The homework problems will be chosen from the exercises at the end of each section.
+              Homework assignments will be due each Tuesday.
+            </p>
+          </li>
+          <li>
+            <title>Labs (20%)</title>
+            <p>
+              These will be done in class, in groups.
+              Each lab assignment is computer-based, and will be done in a Jupyter notebook.
+              Completed labs will be submitted on Crowdmark.
+              Group submission is expected, but individual submissions will be accepted if a student misses class due to illness.
+            </p>
+            
+            <p>
+              There are 5 lab assignments, one for each chapter.
+              Labs will be done in class on Tuesdays, on the dates indicated in the
+              <xref ref="section-schedule" text="title"/>.
+            </p>
+          </li>
+          <li>
+            <title>Assignments (10%)</title>
+            <p>
+              There will be two assignments, consisting mostly of written work,
+              although in some cases there may be some computational content as well.
+              You are encouraged, but not required, to do these in groups.
+            </p>
+            <p>
+              Assignments will be graded on the validity of your proofs,
+              as well as the quality of your presentation.
+            </p>
+            <p>
+              Assignments will come in three pairs: you will have three choices for Assignment 1,
+              and this will also determine what you do for Assignment 2.
+              Details about these assignments will be provided on Moodle.
+            </p>
+          </li>
+          <li>
+            <title>Quizzes (25%)</title>
+            <p>
+              There will be 6 quizzes, to be written in class on Tuesdays,
+              on the dates indicated in the <xref ref="section-schedule" text="title"/>.
+              (Any Tuesday that is not a lab day is a quiz day.)
+            </p>
+
+            <p>
+              Quiz questions will be reflective of (but not identical to)
+              the problems worked on in class.
+            </p>
+          </li>
+
+          <li>
+            <title>Final exam (20%)</title>
+            <p>
+              The final exam will take place during the exam period.
+              It will be a cumulative exam, covering all content learned in the course.
+            </p>
+          </li>
+        </dl>
+      </p>
+      <p>
+        Each of the grade components above will be assigned a numerical score.
+        These will be added to get a score out of 100.
+        Your score out of 100 is converted into a letter grade according to the following table.
+      </p>
+      <table xml:id="table-lettergrade">
+        <title>Conversion of percentage scores to letter grades in Math 3410</title>
+        <tabular>
+          <row>
+            <cell>A+</cell><cell>97-100</cell>
+          </row>
+          <row>
+            <cell>A</cell><cell>92-95</cell>
+          </row>
+          <row>
+            <cell>A-</cell><cell>88-91</cell>
+          </row>
+          <row>
+            <cell>B+</cell><cell>84-87</cell>
+          </row>
+          <row>
+            <cell>B</cell><cell>80-83</cell>
+          </row>
+          <row>
+            <cell>B-</cell><cell>76-79</cell>
+          </row>
+          <row>
+            <cell>C+</cell><cell>72-75</cell>
+          </row>
+          <row>
+            <cell>C</cell><cell>68-71</cell>
+          </row>
+          <row>
+            <cell>C-</cell><cell>64-67</cell>
+          </row>
+          <row>
+            <cell>D+</cell><cell>60-63</cell>
+          </row>
+          <row>
+            <cell>D</cell><cell>50-59</cell>
+          </row>
+          <row>
+            <cell>F</cell><cell>0-49</cell>
+          </row>
+        </tabular>
+      </table>
+    
+      <paragraphs xml:id="grading-policies">
+        <title>Other grading policies</title>
+        <p>
+          <dl>
+            <li>
+              <title>A note on due dates</title>
+              <p>
+                Most due dates are flexible,
+                and provided primarily for your benefit, to help with planning.
+                (A course without deadlines can be a disaster for those who procrastinate.)
+              </p>
+              <p>
+                Runestone will allow late submissions of both reading assignments and homework.
+                We will do our best to ensure your lab assignments are done during class time,
+                provided, of course, that you come to class!
+              </p>
+            </li>
+            <li>
+              <title>Revisions</title>
+              <p>
+                For quizzes, labs, and assignments,
+                you will be invited to submit revisions for any incorrect work.
+                Revisions must be submitted within <alert>one week</alert> of receiving your feedback.
+              </p>
+              <p>
+                There will be resubmission forms available on Moodle.
+                You may either:
+                <ol>
+                  <li>
+                    <p>
+                      Submit a revision for <alert>one</alert> problem,
+                      in which case your revised grade will replace the original score, or
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Submit revisions for all problems,
+                      in which case each correct revision will earn you back 50% of the points originally lost.
+                    </p>
+                  </li>
+                </ol>
+              </p>
+              
+              <p>
+                You may not use revisions to submit work for a question you initially skipped.
+                For a revision to be accepted, you must first attempt the problem.
+                You are also not allowed to submit revisions to make up for a grade of zero assigned due to academic misconduct.
+              </p>
+            </li>
+            <li>
+              <title>Dropping lowest grades</title>
+              <p>
+                I will drop your lowest grade for reading assignments,
+                homework, labs, and quizzes.
+                Missing grades will be counted as zero, so (for example) if you miss a quiz,
+                the grade for your missed quiz will be dropped.
+              </p>
+            </li>
+          </dl>
+        </p>
+      </paragraphs>
+    </section>
+
+    <section xml:id="sec-policies">
+      <title>Course policies (an FAQ)</title>
+      <p>
+        This section deals with questions about accommodations, missed tests,
+        and other exceptional (yet common) cases.
+      </p>
+      <p>
+        <ol>
+          <li>
+            <title>This week is super busy and I don't think I can finish the homework on time. Can I have an extension?</title>
+            <p>
+              Yes. There's a form for that, provided on Moodle.
+              I don't need to know why you need the extension; just what you want extended,
+              when you want it extended to, and whether you need anything from me to help complete the work.
+            </p>
+          </li>
+          <li>
+            <title>What happens if I get sick?</title>
+            <p>
+              I'll do my best to be accommodating of any illness that interrupts your studies.
+              There is no need to provide details of the illness.
+              If you miss a week or more of work, please get in touch to make a plan for catching up.
+              One of the biggest challenges in math is that once you fall behind,
+              it's difficult to catch up on your own.
+            </p>
+
+            <p>
+              If you're staying home to avoid spreading illness to others (thank you!),
+              but well enough to attend class, I'll try to provide you with a video link via Teams or Zoom.
+            </p>
+          </li>
+          <li>
+            <title>What exactly does academic honesty mean?</title>
+            <p>
+              In short, that any work you represent as your own, is your own.
+              Much of your work can be done in groups, but not all of it.
+              I will assume that you have access to a calculator,
+              including online tools Symbolab, or Wolfram Alpha, or our Jupyter notebooks.
+            </p>
+            <p>
+              Use of these tools is acceptable, but take care that you are not overly reliant on them.
+              What is not acceptable is having someone else do your work for you.
+              This includes tutors, classmates, friends, family members, and online <q>homework help</q> sites.
+              If you submit work that somebody else did for you, 
+              you are committing an academic offence. <alert>This includes getting AI to write your assignments.</alert>
+            </p>
+            <p>
+              Penalties for academic dishonesty are outlined in the
+              <url href="https://www.uleth.ca/policy/resources/student-discipline-policy-academic-offences-undergraduate-students" visual="uleth.ca/policy/resources/student-discipline-policy-academic-offences-undergraduate-students">Academic Calendar</url>.
+              Depending on the severity of the offence, penalties for a first offence can range from a grade of zero on an assessment,
+              to an F in the courses.
+              Academic offences are also reported to the Dean of Arts &amp; Sciences.
+              They keep a record of each offence, and students with multiple offences can be subject to supplementary discipline.
+            </p>
+          </li>
+          <li>
+            <title>Does that mean I'm not allowed to get help with my homework?</title>
+            <p>
+              Not at all! But keep in mind that your course instructors will be available for help,
+              free of charge. (OK, maybe not free of charge, but you've already paid for it with your tuition.)
+              We will be responding on the discussion forum regularly,
+              There will be time to ask questions in every class, and there will be online office hours.
+              The Student Success Centre will also be running free help sessions (details TBA).
+            </p>
+            <p>
+              Some of you may still decide to pay for tutoring, and that's fine.
+              But you have a duty to disclose sources of help on an assignment,
+              and the individual tests are still tests, even if you won't have someone watching over your shoulder.
+            </p>
+            <p>
+              You should probably avoid the various paid <q>homework help</q> websites.
+              Most of these don't offer help. They offer worked solutions for a price.
+              Getting those solutions won't help with your understanding.
+              More importantly, the people working for these sites are paid (poorly) per solution,
+              and they often provide incorrect and/or badly written work.
+              (We saw plenty of examples of this last Spring, and yes, all those students now have discipline reports on file.)
+            </p>
+          </li>
+          <li>
+            <title>What do I do if I can't write a test during the scheduled time?</title>
+            <p>
+              If you know in advance that you will not be able to write during the test window,
+              let me know, and I'll arrange for an alternate time.
+              If you miss a test due to illness, your test score will be replaced by your exam grade,
+              or the average of your other three tests, whichever is higher.
+            </p>
+          </li>
+          <li>
+            <title>What if I miss the final exam?</title>
+            <p>
+              If you are unable to write the final exam, you will need to contact Academic Advising.
+              They are responsible for authorizing rescheduling of exams.
+              Usually if you miss an exam due to illness, an incomplete grade is recorded.
+              You will write a makeup exam at a later date, at which point your grade will be updated.
+            </p>
+          </li>
+          <li>
+            <title>Do I need a doctor's note?</title>
+            <p>
+              No. This wastes health care resources and your time.
+              Just email me to say you were sick, and spare me the details.
+              However, if you miss more than one test due to illness,
+              we'll need to meet to discuss how to adjust your grade.
+            </p>
+          </li>
+          <li>
+            <title>I receive learning accommodations. What arrangements can I make?</title>
+            <p>
+              First, make sure that you have registered with the University's
+              <url href="https://www.ulethbridge.ca/accessible-learning-centre" visual="ulethbridge.ca/accessible-learning-centre">Accessible Learning Centre</url>.
+              No need to let me know: they notify me of every student with accommodations.
+            </p>
+
+             <p>
+              If there are any adjustments I can make
+              to facilitate your learning, please do not hesitate to get in touch with me.
+              All students deserve an equal opportunity to learn.
+              Note that the <init>HTML</init> textbook is designed with accessibility in mind,
+              and should work with screen readers.
+            </p>
+          </li>
+          <li>
+            <title>Life intervened and I can't keep up this week. What do I do?</title>
+            <p>
+              Send me an email. Extensions are usually granted as long as they're granted ahead of time.
+              Online homework extensions need to be in place before solutions become available.
+              Book an appointment with me as soon as you feel like you're falling behind and I'll do my best to get you up to speed.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </section>
+        
+    <section xml:id="section-schedule">
+      <title>Course schedule</title>
+        <p>
+          We will follow the schedule below as closely as possible.
+          Expect homework (HW) due each Tuesday before class (except Jan. 7),
+          a reading assignment (RA) due each Thursday before class,
+          and quizzes and labs as indicated.
+        </p>
+
+        <p>
+          The sections indicated each Thursday reflect both the reading assignment due that day,
+          and the material that we will be working on in class.
+        </p>
+
+        <p>
+          Friday classes will always be a mix of Q&amp;A and proof analysis based on that week's material,
+          so we haven't included details for Friday in the schedule.
+        </p>
+
+        <p>
+          The content for each lab assignment and quiz will be provided on Moodle.
+        </p>
+
+        
+        <table xml:id="table-schedule">
+          <title>Schedule for Winter 2025</title>
+          <tabular>
+            <col width="40%"/>
+            <col width="40%"/>
+            <col width="15%"/>
+            <row bottom="major">
+              <cell>Tuesday</cell><cell>Thursday</cell><cell>Friday</cell>
+            </row>
+            <row>
+              <cell>
+                <p>
+                  Jan. 7: Syllabus, overview.
+                </p>
+              </cell>
+              <cell><p>
+                Jan. 9: Sections 1.1, 1.2
+              </p></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Jan. 14: HW 1, Quiz 1
+              </p></cell>
+              <cell><p>
+                Jan. 16: Sections 1.3, 1.4
+              </p>
+              </cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Jan. 21: HW 2, Lab 1
+              </p></cell>
+              <cell><p>
+                Jan. 23: Sections 1.6, 1.7
+              </p></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Jan. 28: HW 3, Quiz 2
+              </p></cell>
+              <cell><p>
+                Jan. 30: Sections 2.1, 2.2
+              </p></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Feb. 4: HW 4, Lab 2
+              </p></cell><cell><p>
+                Feb. 6: Section 2.3
+              </p></cell>
+            </row>
+            <row>
+              <cell><p>
+                Feb. 11: HW 5, Quiz 3
+              </p></cell><cell><p>
+                Feb. 13: Sections 3.1, 3.2
+              </p></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Feb. 25: HW 6, Lab 3
+              </p></cell><cell><p>
+                Feb. 27: Section 3.3
+              </p></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Mar. 4: HW 7, Quiz 4
+              </p></cell><cell><p>
+                Mar. 6: Sections 4.1, 4.2
+              </p></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Mar. 11: HW 8, Lab 4
+              </p></cell><cell><p>
+                Mar. 13: Section 4.5
+              </p></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Mar. 18: HW 9, Quiz 5
+              </p></cell><cell><p>
+                Mar. 20: Sections 5.1, 5.2
+              </p></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Mar. 25: HW 10, Quiz 6
+              </p></cell><cell><p>
+                Mar. 27: Sections 1.8, 5.4
+              </p></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Apr. 1: HW 11, Lab 5
+              </p></cell><cell><p>
+                Apr. 3: Sections 5.6, 5.7
+              </p></cell><cell></cell>
+            </row>
+          </tabular>
+        </table>
+
+        <p>
+          The final exam will be scheduled by the Registrar after the extended add/drop deadline.
+          Once the exam is scheduled, you will be able to find the time and place on the Bridge.
+          Please do not plan any travel during the exam period until you know your schedule.
+        </p>
+    </section>
+  </article>
+
+</pretext>

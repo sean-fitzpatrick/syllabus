@@ -1,0 +1,989 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<pretext>
+
+  <docinfo>
+    <brandlogo url="http://www.uleth.ca/artsci/math-computer-science/" source="http://www.cs.uleth.ca/graphics/fiatlux/fiatlux76by75.jpg" />
+    <initialism>M3200</initialism>
+  </docinfo>
+
+  <article xml:id="geometry-outline">
+    <title>Math 3200 Course Outline</title>
+
+    <frontmatter>
+
+        <titlepage>
+            <author>
+                <personname>Sean Fitzpatrick</personname>
+                <institution>University of Lethbridge</institution>
+            </author>
+            <date>Fall 2021</date>
+        </titlepage>
+    </frontmatter>
+
+    <section xml:id="section-introduction">
+      <title>Introduction to Math 3200</title>
+      <introduction>
+        <p>
+          Welcome to Math 3200, Geometry.
+          Geometry is an ancient subject, which has been around about as long as agriculture.
+          The literal translation of the name is <q>Earth measurement</q>.
+          The material we will study ranges from the ancient (Euclid and Ancient Greece)
+          to the relatively recent (linear algebra and modern geometry date from the late 19th century).
+          This is as much a new course for me as it is for you!
+          I hope we'll be able to have fun exploring it together.
+        </p>
+        <p>
+          There are many of us in this class, coming from many different backgrounds and situations.
+          If the <q>default settings</q> for the class don't work for you,
+          please don't hesitate to ask for accommodation.
+          Not everyone has reliable high speed internet.
+          Not everyone is able to attend scheduled classes without work/family/life getting in the way.
+          But everyone deserves a fulfilling, enjoyable learning experience in each class.
+        </p>
+        <p>
+          We begin with some introductions: to the university, to the staff, and to the course.
+        </p>
+      </introduction>
+
+      <subsection xml:id="subsec-welcome">
+        <title>Welcome to the University of Lethbridge</title>
+        <p>
+          Oki, and welcome to the University of Lethbridge.
+          Our University’s Blackfoot name is Iniskim, meaning Sacred Buffalo Stone.
+          The University of Lethbridge acknowledges and deeply appreciates the Siksikaitsitapii peoples’ connection to their traditional territory.
+          We, as people living and benefiting from Blackfoot Confederacy traditional territory,
+          honour the traditions of people who have cared for this land since time immemorial.
+          We recognize the diverse population of Aboriginal peoples who attend the University of Lethbridge and the
+          contributions these Aboriginal peoples have made in shaping and strengthening the University community in the
+          past, present, and in the future.
+        </p>
+        <p>
+          Unless you took a pass on the last semester,
+          this is not your first crack at learning online.
+          Making connections as we learn remotely will be a challenge,
+          but somehow we'll do our best to make this happen.
+          One of the ways we'll try to encourage community is by having regular group work,
+          where you'll be able to interact with other students in the class.
+          Another is by having an active discussion platform.
+          This year we're trying out a new system, called <term>Campuswire</term>.
+        </p>
+        <p>
+          As usual, everything you need to know for the course will flow through our
+          <url href="https://moodle.uleth.ca">Moodle</url> learning management system.
+          Make sure you check in regularly to keep on top of what's happening in the course.
+          (Possibly the hardest part of learning online is keeping track of deadlines.)
+        </p>
+        <p>
+          Don't hesitate to reach out if you have questions.
+          I'll do my best to answer all of your course-related questions as quickly as possible.
+          (See <xref ref="section-communication">Section</xref> for details on how to get in touch.)
+          If you have questions that are not related to the course,
+          you can ask those too, and I'll try to answer, or to direct you to someone who can.
+          Some resources can be found on the University's
+          <url href="https://www.uleth.ca/services-for-students/health-safety">Health and Safety website</url>.
+        </p>
+      </subsection>
+      <subsection xml:id="subsec-staff">
+        <title>Course staff and contact information</title>
+        <p>
+          My name is <url href="http://www.cs.uleth.ca/~fitzpat">Sean Fitzpatrick</url>.
+          I can be reached via email at
+          <url href="mailto:sean.fitzpatrick@uleth.ca">sean.fitzpatrick@uleth.ca</url>.
+        </p>
+        <p>
+          <alert>Student hours:</alert> you are not going to get everything you need during class time.
+          I will be available throughout the week for consultation,
+          either one-on-one, or in small groups.
+          Monday through Thursday, you can book appointments using Calendly.
+          You'll find the links for booking appointments on Moodle.
+          Any appointment can be in person, or over Zoom <mdash/> just indicate your preference when booking.
+          Friday I will have drop-in student hours: 9:30 <ndash/> 11:30 am in my office.
+        </p>
+      </subsection>
+      <subsection xml:id="subsec-course-description">
+        <title>Course description</title>
+        <p>
+          Classical (Euclidean) geometry is a great playground for learning rigorous proof.
+          The books of Euclid's <em>Elements</em> formed a canonical textbook,
+          used for over two millennia as part of a standard mathematics education.
+        </p>
+        <p>
+          From Euclid, we see how to begin from a set of <em>postulates</em>
+          (those truths that we hold to be self-evident),
+          and proceed from there to see what else can be deduced.
+          In Euclidean geometry, we will see how to use a (digital) compass and straightedge
+          to construct things like equilateral triangles.
+        </p>
+        <p>
+          We will also explore geometry beyond Euclid.
+          It turns out that at least one of Euclid's axioms was not as self-evident as it seemed!
+          Mathematicians spent centuries trying to prove that Euclid's <q>parallel postulate</q>
+          could be derived from his other axioms.
+          It was only at the end of the 19th century that some thought to ask a simple question:
+          what happens if the parallel postulate is false?
+          By removing it, we are able to pass from the <q>Flatland</q> of Euclidean geometry
+          to other worlds, where space can be curved, parallel lines can intersect,
+          and all sorts of fun can happen.
+        </p>
+      </subsection>
+      <subsection xml:id="pars-online">
+        <title>Online instruction and COVID policies</title>
+        <p>
+          This time, only one section is online, but we should be prepared to go remote at any time,
+          either individually (if you have symptoms or have been exposed to COVID),
+          or as a class (if the 4th wave continues to get out of control).
+          Note that it is likely there will be times when a class has to be taught online because the instructor is unavailable.
+          We are likewise not allowed to come to campus if unwell.
+          I may also have to teach from home because one of my kids is sick and has to quarantine.
+        </p>
+
+        <p>
+          I will do my best to ensure that the course experience is as similar as possible for all students,
+          including those enrolled in the online section.
+        </p>
+
+        <p>
+          Our COVID policies will be as follows:
+          <ul>
+            <li>
+              <p>
+                Masks are required for all in-person interactions, as per university policy.
+                If you cannot wear a mask, I would be happy to have you join us in the online section.
+                This rule is non-negotiable. If a student attending in person refuses to wear a mask,
+                our options are to either cancel class, or remove the offending student from the classroom.
+              </p>
+            </li>
+            <li>
+              <p>
+                If you are at all ill, you must stay home.
+                I will make arrangements for any in-class work to be done remotely.
+              </p>
+            </li>
+            <li>
+              <p>
+                If an instructor for an in-person lecture or tutorial has symptoms,
+                but is well enough to teach, that class will be temporarily moved online.
+                A Zoom link will be posted to Moodle should this occur.
+              </p>
+            </li>
+            <li>
+              <p>
+                I have two children in elementary school who cannot yet be vaccinated.
+                There is a good chance that at some point I will have to move a class online because I have to stay home with them.
+                I will give you as much notice as possible if this happens,
+                and do my best to minimize distruption.
+              </p>
+            </li>
+          </ul>
+        </p>
+        <p>
+          Whether online or in person, you can expect:
+          <ul>
+            <li>
+              <p>
+                More emphasis on:
+                <ul>
+                  <li>
+                    <p>
+                      Conceptual understanding
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Discussion
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Context (the whole <q>what is this good for?</q> routine)
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Being generally swell human beings
+                    </p>
+                  </li>
+                </ul>
+              </p>
+            </li>
+            <li>
+              <p>
+                Less emphasis on:
+                <ul>
+                  <li>
+                    <p>
+                      Memorization
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Routine computational proficiency (let's be honest: the computer can do this better than us most of the time)
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Tests and exams (so I can spend more time teaching and less time as the Math Police)
+                    </p>
+                  </li>
+                </ul>
+              </p>
+            </li>
+          </ul>
+        </p>
+
+        <p>
+          We are scheduled to meet in person as long as this is feasible.
+          I hope you'll be able to make it to each class.
+          There will be opportunities for discussion,
+          and to work on problems (including ones you'll be handing in)
+          with your classmates.
+        </p>
+
+        <p>
+          But our first priority this year is to protect the health of everyone.
+          If you are feeling sick, please stay home.
+          But do let me know if you're able to, so I can plan accordingly.
+        </p>
+
+        <p>
+          For those of you attending remotely, expect a few bumps at first,
+          while I figure out how to make this work for everyone.
+        </p>
+      </subsection>
+    </section>
+
+    <section xml:id="sec-essentials">
+      <title>Essential course information</title>
+      <introduction>
+        <p>
+          This section covers essential course information,
+          including the meeting times, textbook, and grading scheme.
+        </p>
+      </introduction>
+      <subsection xml:id="subsec-website">
+        <title>Course website</title>
+        <p>
+          The primary course website is <url href="https://moodle.uleth.ca">Moodle</url>.
+          On Moodle, you can expect to find:
+        </p>
+        <p>
+          <ol>
+            <li>
+              <p>
+                Links to important resources, like this syllabus, and the textbook.
+              </p>
+            </li>
+            <li>
+              <p>
+                Links to key course activities, including the online homework,
+                and the discussion forum. (The links will log you into those services automatically.)
+              </p>
+            </li>
+            <li>
+              <p>
+                Details about your grades and assessments.
+              </p>
+            </li>
+            <li>
+              <p>
+                A weekly topics schedule.
+              </p>
+            </li>
+          </ol>
+        </p>
+        <p>
+          As you learn to navigate online learning (and as I learn how to guide you),
+          the weekly topics schedules will be key to staying on top of your course material.
+          Every week you can expect to receive details on readings, videos,
+          homework, and assessments, as well as information on what will be taking place in class,
+          and how to access those classes.
+        </p>
+        <p>
+          In case there's a day when Moodle isn't working properly and you need access to course materials,
+          you can find some of them (like this syllabus) on my <url href="http://www.cs.uleth.ca/~fitzpat/teaching.html">personal website</url>.
+          The textbook for this course (and many others) is available on our <url href="https://opentext.uleth.ca">Open Textbook Server</url>.
+        </p>
+      </subsection>
+      <subsection xml:id="subsec-meetings">
+        <title>Scheduled classes</title>
+        <p>
+          Math 3200 will be delivered in-person, in PE261.
+          As needed, online access (ideally synchronous) will be provided.
+        </p>
+        <p>
+          On Monday, I will present content for the week.
+          This will consist of highlights of the important theorems and concepts,
+          and some examples.
+          I won't be able to cover everything in one class,
+          so I will be expecting everyone to keep up with the readings.
+        </p>
+        <p>
+          Tuesday classes will be used for <q>labs</q>. These will be explorations,
+          usually involving software such as <url href="https://geogebra.org">GeoGebra</url>.
+        </p>
+        <p>
+          Thursday will be for proving. We will have written assignments,
+          which you will be able to complete in groups,
+          and much of Thursday will be devoted to working on these assignments.
+        </p>
+      </subsection>
+      <subsection xml:id="sec-textbook">
+        <title>Course textbook</title>
+        <p>
+          Our course textbook is <em>The Four Pillars of Geometry</em>, by John Stillwell.
+          You can access the book for free via <url href="https://link.springer.com/book/10.1007/0-387-29052-4">Springer Link</url>.
+          If you are off-campus, you will be prompted to enter your U of L login credentials to access the book.
+          (no VPN required).
+        </p>
+        <p>
+          If getting the book for free somehow feels wrong,
+          or you worry you're missing out by not buying anything,
+          here is a great book you can buy (especially if you're in Education):
+        </p>
+        <p>
+          <url href="https://www.chapters.indigo.ca/en-ca/books/mathematics-for-human-flourishing/9780300237139-item.html">Mathematics for Human Flourishing</url>,
+          by Francis Su.
+        </p>
+        <!-- <video youtube="wELGr5mUNt4" xml:id="video-textbook"/> -->
+      </subsection>
+      <subsection xml:id="subsec-grading">
+        <title>Grading scheme</title>
+        <p>
+          Our assessment principles this year:
+        </p>
+        <p>
+          <ul>
+            <li>
+              <p>
+                No big high stakes assessments: lots of little ones instead.
+              </p>
+            </li>
+            <li>
+              <p>
+                This is all about learning to write proofs.
+                Class should be a safe space to make mistakes, learn from them, and improve.
+              </p>
+            </li>
+            <li>
+              <p>
+                Classes (the synchronous part) will be used for work, not lecture.
+                But doing the work in class is not a <em>requirement</em>.
+                Any work you miss during class can be made up outside of class.
+              </p>
+            </li>
+            <li>
+              <p>
+                Group work is good for you. (Even if you don't always like it!)
+              </p>
+            </li>
+          </ul>
+        </p>
+        <p>
+          The various graded components of the course are explained below.
+        </p>
+        <p>
+          <dl>
+            <li>
+              <title>Communication (10%)</title>
+              <p>
+                Your <em>communication</em> grade comes from regular contributions to class discussion.
+                This can be achieved in several different ways:
+                <ul>
+                  <li>
+                    <p>
+                      Textbook annotation. Using the Hypothes.is tool,
+                      add commentary to the textbook.
+                      Ask questions, respond to other students, make comments, <etc/>.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Class discussion forum. A discussion forum (using Campuswire)
+                      will be available through Moodle.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Presentations. These can be done live (in class or over Zoom),
+                      or pre-recorded.
+                    </p>
+                  </li>
+                </ul>
+              </p>
+              <p>
+                How this is graded: at the end of the semester,
+                I will ask you to submit an activities report,
+                outlining the contributions you have made during the semester.
+                In this report, you will give yourself a score out of 10, and make a case for it.
+                You should give yourself 2-3 points for a presentation,
+                depending on level of effort and quality of the presentation.
+                For <em>significant</em> contributions to the forum or textbook annotation,
+                you should give yourself between half a point and one point.
+                Adding a comment like <q>Hey, good point! I agree with you</q>,
+                while great for encouragement, is not significant.
+              </p>
+            </li>
+            <li>
+              <title>Reading questions (15%)</title>
+              <p>
+                Every week I will provide short reading assignment on Moodle.
+                This will consist of a few questions that you'll need to read the book in order to answer,
+                or possibly a reflection question.
+                Questions will be submitted as a Moodle <em>Workshop</em>,
+                and due prior to class each Thursday.
+                After class, I will switch the workshop from the <q>submission</q> phase
+                to the <q>assessment</q> phase, in which you will be asked to give
+                (anonymous) feedback to several of your peers.
+              </p>
+              <p>
+                10% of your grade will come from your submission.
+                The remaining 5% will be for completing the feedback.
+              </p>
+            </li>
+            <li>
+              <title><q>Lab</q> Assignments (25%)</title>
+              <p>
+                Every Tuesday, you will have time to work on a lab assignment in class.
+                Usually this will involve GeoGebra.
+                There will be 6 labs in total, due every other week.
+              </p>
+            </li>
+            <li>
+              <title>Written Assignments (25%)</title>
+              <p>
+                I will provide you with time to work on these in class every Thursday.
+                Assignments will be due every other week, with 5 assignments in total.
+              </p>
+              <p>
+                Typically a written assignment is expected,
+                but interested students are encouraged to explore alternative formats,
+                such as video.
+              </p>
+              <p>
+                For both lab and written assignments,
+                I will expect you to work together during class time.
+                Group submissions are allowed (encouraged, in fact),
+                but individuals who are not satisfied with the contributions of their group
+                will be allowed to submit on their own.
+              </p>
+              <p>
+                You will also be allowed to present corrections,
+                once your work has been graded.
+                This is probably best done during class time, or office hours.
+              </p>
+            </li>
+            <li>
+              <title>Project (25%)</title>
+              <p>
+                There will be a final project. This can be done individually or in collaboration,
+                with the understanding that I would expect a group project to be more substantial than an individual effort.
+                The project can deal with any aspect of geometry: theory, application, education, <etc />.
+                It can be a written project, or any sort of multimedia presentation:
+                video, book, artwork, and coding are all possibilities. Dance? Maybe.
+              </p>
+            </li>
+          </dl>
+        </p>
+        <p>
+          <alert>Regrading policy</alert>: for both quizzes and assignments,
+          once your work has been evaluated, you will have an opportunity to address the feedback you received.
+          You can get back up to 50% of the points you lost by explaining what you did wrong,
+          and how to correct it.
+          Your explanation should reflect the fact that you have read and considered your feedback,
+          and thought about steps you can take to avoid similar mistakes on the next test.
+        </p>
+        <p>
+          You may submit corrections in writing, or in person during class, or office hours.
+        </p>
+        <p>
+          Each of the grade components above will be assigned a numerical score.
+          These will be added to get a score out of 100.
+          Your score out of 100 is converted into a letter grade according to the following table.
+        </p>
+        <table xml:id="table-lettergrade">
+          <title>Conversion of percentage scores to letter grades in Math 3200</title>
+          <tabular top="minor">
+            <row bottom="minor">
+              <cell>A+</cell><cell>A</cell><cell>A-</cell><cell>B+</cell><cell>B</cell><cell>B-</cell>
+              <cell>C+</cell><cell>C</cell><cell>C-</cell><cell>D+</cell><cell>D</cell><cell>F</cell>
+            </row>
+            <row bottom="minor">
+              <cell>97-100</cell><cell>92-96</cell><cell>90-91</cell><cell>86-89</cell><cell>80-85</cell><cell>77-79</cell>
+              <cell>73-76</cell><cell>68-72</cell><cell>64-67</cell><cell>60-63</cell><cell>50-59</cell><cell>0-49</cell>
+            </row>
+          </tabular>
+        </table>
+      </subsection>
+    </section>
+
+    <section xml:id="section-communication">
+      <title>Communication</title>
+      <p>
+        The following communication channels are available in this course:
+        <ol>
+          <li>
+            <title>Forums</title>
+            <p>
+              There will be a primary course Q&amp;A forum using <url href="https://campuswire.com/">Campuswire</url>.
+              We are switching to Campuswire for the first time this semester,
+              because the forum we used to use (Piazza) has switched to a paid/ad-supported model.
+              Use of Campuswire is not mandatory (some of you may have privacy concerns) but it is strongly encouraged.
+            </p>
+            <p>
+              As far as I can tell, Campuswire provides a better product in any case.
+              We still get a Q&amp;A forum, and the forum still has useful features,
+              like support for mathematical notation, and the ability for students to remain anonymous to their peers.
+            </p>
+            <p>
+              What's better is that the forum uses individual replies,
+              rather than a single wiki-style reply, where one student ends up overwriting the reply of another.
+              You can also upvote questions and answers that you like.
+            </p>
+            <p>
+              Another useful feature is the availability of chat rooms.
+              Students have the ability to set up chat rooms, and you can make these private.
+              (Yes, a private chat room can even exclude your instructor.)
+            </p>
+            <p>
+              Campuswire should be your primary communication channel.
+              In particular, any questions about homework and course content should be asked there,
+              since I can reply there with mathematical notation.
+              You will also get a much faster reply on the forum than you will from email.
+              If you have a question you don't want to ask publicly, you can send a direct message instead.
+            </p>
+            <p>
+              To access Campuswire, use the signup link and PIN code provided on Moodle.
+              But note that to sign up this way, you will need to use your U of L email address.
+              If you prefer not to  provide your school email address to a third party company,
+              you can ask me to send you an invite to a different email address.
+            </p>
+          </li>
+
+
+          <li>
+            <title>Email</title>
+            <p>
+              You can email me for questions that aren't related to course content.
+              For example, if you have to miss class, or a test, you can email me to let me know.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </section>
+
+
+    <section xml:id="sec-policies">
+      <title>Course policies (an FAQ)</title>
+      <p>
+        This section deals with questions about accommodations, missed tests,
+        and other exceptional (yet common) cases.
+      </p>
+      <p>
+        <ol>
+          <li>
+            <title>I don't think I can attend the classes regularly. Can I still take the course?</title>
+            <p>
+              Short answer: yes. I recognize that not all students have access to the same technology.
+              If your home internet is unreliable, attending Zoom sessions could be a challenge.
+              If you can't attend synchronous sessions, I will arrange alternatives for graded work done asynchronously.
+              I will also try to connect you with other students in the same situation,
+              so that you still have a group you can work with.
+            </p>
+          </li>
+          <li>
+            <title>What happens if I get sick?</title>
+            <p>
+              I'll do my best to be accommodating of any illness that interrupts your studies.
+              There is no need to provide details of the illness.
+              If you miss a week or more of work, please get in touch to make a plan for catching up.
+              One of the biggest challenges in math is that once you fall behind,
+              it's difficult to catch up on your own.
+            </p>
+          </li>
+          <li>
+            <title>What exactly does academic honesty mean?</title>
+            <p>
+              In short, that any work you represent as your own, is your own.
+              Much of your work can be done in groups, but not all of it.
+              I will assume that you have access to a calculator,
+              including online tools (like <url href="https://www.symbolab.com/">Symbolab</url>)
+              that give you step-by-step solutions.
+            </p>
+            <p>
+              Use of these tools is acceptable, but take care that you are not overly reliant on them.
+              What is not acceptable is having someone else do your work for you.
+              This includes tutors, classmates, friends, family members, and online <q>homework help</q> sites.
+              If you are paying money in exchange for answers to graded work,
+              you are committing an academic offence.
+            </p>
+            <p>
+              Penalties for academic dishonesty are outlined in the
+              <url href="https://www.uleth.ca/policy/resources/student-discipline-policy-academic-offences-undergraduate-students">Academic Calendar</url>.
+              Depending on the severity of the offence, penalties for a first offence can range from a grade of zero on an assessment,
+              to an F in the courses.
+              Academic offences are also reported to the Dean of Arts &amp; Sciences.
+              They keep a record of each offence, and students with multiple offences can be subject to supplementary discipline.
+            </p>
+          </li>
+          <li>
+            <title>Does that mean I'm not allowed to get help with my homework?</title>
+            <p>
+              Not at all! But keep in mind that your course instructors will be available for help,
+              free of charge. (OK, maybe not free of charge, but you've already paid for it with your tuition.)
+              We will be responding on the discussion forum regularly,
+              There will be time to ask questions in every class, and there will be online office hours.
+              The Student Success Centre will also be running free help sessions (details TBA).
+            </p>
+            <p>
+              Some of you may still decide to pay for tutoring, and that's fine.
+              But you have a duty to disclose sources of help on an assignment,
+              and the individual tests are still tests, even if you won't have someone watching over your shoulder.
+            </p>
+            <p>
+              You should probably avoid the various paid <q>homework help</q> websites.
+              Most of these don't offer help. They offer worked solutions for a price.
+              Getting those solutions won't help with your understanding.
+              More importantly, the people working for these sites are paid (poorly) per solution,
+              and they often provide incorrect and/or badly written work.
+              (We saw plenty of examples of this last Spring, and yes, all those students now have discipline reports on file.)
+            </p>
+          </li>
+          <li>
+            <title>I missed a test! What do I do? Do I get a zero?</title>
+            <p>
+              First, contact me as soon as possible for any missed test.
+              There are <em>five</em> tests, and I only count <em>four</em> towards your grade.
+              As long as you only miss one test, there is no penalty.
+              This is true regardless of your reason for missing the test.
+            </p>
+          </li>
+          <li>
+            <title>What if I really wanted to write that test?</title>
+            <p>
+              Inform me of this when you contact me to explain your absence.
+              There's no guarantee that I can schedule a makeup test, but I'll try.
+              You're more likely to get a makeup test if you've contacted me in advance.
+            </p>
+          </li>
+          <li>
+            <title>Do I need a doctor's note?</title>
+            <p>
+              No. This wastes health care resources and your time.
+              (That was my answer before the pandemic, and it's doubly so now.)
+              Just email me to say you were sick.
+              However, if you miss more than one test due to illness,
+              we'll need to meet to discuss how to adjust your grade.
+            </p>
+          </li>
+          <li>
+            <title>I receive learning accommodations. What arrangements can I make?</title>
+            <p>
+              First, make sure that you have registered with the University's
+              <url href="https://www.uleth.ca/ross/accommodated-learning-centre">Accommodated Learning Centre</url>.
+              No need to let me know: they notify me of every student with accommodations.
+            </p>
+
+            <p>
+              Some accommodations will look a bit different this year,
+              but exam accommodations such as extra time are still possible.
+            </p>
+
+            <p>
+              If there are any adjustments I can make
+              to facilitate your learning, please do not hesitate to get in touch with me.
+              All students deserve an equal opportunity to learn.
+              Note that the <init>HTML</init> textbook is designed with accessibility in mind,
+              and should work with screen readers.
+              However, I regret that we have not had the time (or paid help) necessary to add elements such as alt-text descriptions for images.
+              It's on the to-do list, but that list is long, and growing.
+            </p>
+          </li>
+          <li>
+            <title>Life intervened and I can't keep up this week. What do I do?</title>
+            <p>
+              Send me an email. Extensions are usually granted as long as they're granted ahead of time.
+              Online homework extensions need to be in place before solutions become available.
+              Book an appointment with me as soon as you feel like you're falling behind and I'll do my best to get you up to speed.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </section>
+    <!-- <section xml:id="section-schedule">
+      <title>Course schedule</title>
+        <p>
+          I will attempt to follow the schedule below,
+          bearing in mind that some adjustments are always needed,
+          and this is probably more likely as we attempt to navigate an online environment.
+          Numbers below refer to textbook sections.
+        </p>
+        <p>
+          Every class will have some time for Q&amp;A, and for discussion.
+          Wednesday classes will have time dedicated to group work.
+          Depending on the week, this group work could be the group portion of a test,
+          or time to work on one of the assignments.
+        </p>
+        <p>
+          Online homework assignments will be due Mondays.
+          This is because tests will run on Tuesdays,
+          and you are better off on a test if you've done your homework ahead of time.
+        </p>
+        <p>
+          Acronyms used below:
+          <ul>
+            <li>
+              <p>
+                 CS <mdash /> chapter summary
+              </p>
+            </li>
+            <li>
+              <p>
+                GA <mdash /> group assignment
+              </p>
+            </li>
+            <li>
+              <p>
+                IT <mdash /> individual test
+              </p>
+            </li>
+            <li>
+              <p>
+                GT <mdash /> group test
+              </p>
+            </li>
+          </ul>
+        </p>
+        <table xml:id="table-schedule">
+          <title>Schedule for Fall 2020</title>
+          <tabular>
+            <col width="25%"/>
+            <col width="25%"/>
+            <col width="20%"/>
+            <col width="25%"/>
+            <row bottom="major">
+              <cell>Monday</cell><cell>Wednesday</cell><cell>Tutorial</cell><cell>Deadlines</cell>
+            </row>
+            <row bottom="minor">
+              <cell></cell>
+              <cell>
+                <p>
+                  Sept. 9: Orientation
+                </p>
+              </cell>
+              <cell><p>
+                Technology Intro
+              </p></cell>
+              <cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Sept. 14: Limit intro
+              </p></cell>
+              <cell><p>
+                Sept. 16: One-sided limits and continuity
+              </p>
+            </cell>
+            <cell><p>
+              Evaluating limts
+            </p></cell><cell>GA1 due Friday</cell>
+            </row>
+            <row bottom="minor">
+              <cell><p>
+                1.1 and 1.3.
+              </p></cell><cell><p>
+                1.4 and 1.5
+              </p></cell><cell></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Sept. 21: Limits involving infinity
+              </p></cell>
+              <cell><p>
+                Sept. 23: Derivatives as limits
+              </p></cell><cell><p>
+                Limits and continuity
+              </p></cell>
+              <cell><p>
+                CS1 due Friday.
+              </p></cell>
+            </row>
+            <row bottom= "minor">
+              <cell><p>
+                1.6
+              </p></cell><cell><p>
+                2.1
+              </p></cell><cell></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Sept. 28: Ch.1 Q&amp;A; intro to derivatives.
+              </p></cell>
+              <cell><p>
+                Sept. 30: GT1, derivative rules.
+              </p></cell><cell><p>
+                Derivative intro
+              </p></cell><cell>IT1 on Tuesday</cell>
+            </row>
+            <row bottom="minor">
+              <cell><p>
+                2.2, 2.3
+              </p></cell><cell><p>
+                2.3, 2.4
+              </p></cell><cell></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Oct. 5: Chain rule
+              </p></cell><cell><p>
+                Oct. 7: Implicit differentiation.
+              </p>
+            </cell><cell><p>
+              Derivative rules
+            </p></cell><cell><p>
+              GA2 due Friday
+            </p></cell>
+            </row>
+            <row bottom="minor">
+              <cell><p>
+                2.5
+              </p></cell><cell><p>
+                2.6
+              </p></cell><cell></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Oct. 12: Thanksgiving
+              </p></cell><cell><p>
+                Oct. 14: Inverse functions
+              </p></cell><cell><p>
+                Advanced derivatives
+              </p></cell><cell><p>
+                CS2 due Friday
+              </p></cell>
+            </row>
+            <row bottom="minor">
+              <cell><p>
+                No class
+              </p></cell><cell><p>
+                2.7
+              </p></cell><cell></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Oct. 19: Ch. 2 Q&amp;A; Extreme values
+              </p></cell><cell><p>
+                Oct. 21: GT2, Mean Value Theorem
+              </p></cell><cell><p>
+                Finding max/min values
+              </p></cell><cell><p>
+                IT2 on Tuesday
+              </p></cell>
+            </row>
+            <row bottom="minor">
+              <cell><p>
+                3.1
+              </p></cell><cell><p>
+                3.2
+              </p></cell><cell></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Oct. 26: graph behaviour
+              </p></cell><cell><p>
+                Oct. 28: curve sketching
+              </p></cell><cell><p>
+                Curve sketching
+              </p></cell><cell>CS3 due Friday</cell>
+            </row>
+            <row bottom="minor">
+              <cell><p>
+                3.3, 3.4
+              </p></cell><cell><p>
+                3.5
+              </p></cell><cell></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Nov. 2: Ch. 3 Q&amp;A; Related rates
+              </p></cell><cell><p>
+                Nov. 4: GT3, Optimization
+              </p></cell><cell><p>
+                Word problems
+              </p></cell><cell><p>
+                IT3 on Tuesday, GA3 due Friday
+              </p></cell>
+            </row>
+            <row bottom="minor">
+              <cell><p>
+                4.2
+              </p></cell><cell><p>
+                4.3
+              </p></cell><cell></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Nov. 16: differentials
+              </p></cell><cell><p>
+                Nov. 18: Taylor polynomials
+              </p></cell><cell><p>
+                Approximation
+              </p></cell><cell><p>
+                CS4 due Friday
+              </p></cell>
+            </row>
+            <row bottom="minor">
+              <cell><p>
+                4.4
+              </p></cell><cell><p>
+                4.5
+              </p></cell><cell></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Nov. 23: Ch. 4 Q&amp;A; Antiderivatives
+              </p></cell><cell><p>
+                Nov. 25: GT4, Intro to integration
+              </p></cell><cell>Integrals</cell><cell>IT4 on Tuesday, GA4 due Friday</cell>
+            </row>
+            <row bottom="minor">
+              <cell><p>
+                5.1
+              </p></cell><cell><p>
+                5.2, 5.3
+              </p></cell><cell></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Nov. 30: Fundamental Theorem of Calculus
+              </p></cell><cell><p>
+                Dec. 2: Substitution
+              </p></cell><cell><p>
+                Using the FTC
+              </p></cell><cell>CS5 due Friday</cell>
+            </row>
+            <row bottom="minor">
+              <cell><p>
+                5.4
+              </p></cell><cell><p>
+                6.1
+              </p></cell><cell></cell><cell></cell>
+            </row>
+            <row>
+              <cell><p>
+                Dec. 7: Ch. 5 Q&amp;A, Area between curves
+              </p></cell><cell><p>
+                Dec. 9: GT5
+              </p></cell><cell>No tutorial</cell><cell>IT5 on Tuesday, GA5 due Friday</cell>
+            </row>
+            <row bottom="minor">
+              <cell><p>
+                7.1
+              </p></cell><cell></cell><cell></cell><cell></cell>
+            </row>
+          </tabular>
+        </table>
+    </section> -->
+  </article>
+
+</pretext>

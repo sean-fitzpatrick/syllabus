@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<section xml:id="section-course-description">
+      <title>Course description</title>
+      <p>
+        Math 1560, Calculus I, is a first course in calculus,
+        covering limits, derivatives, and integrals of functions of one variable.
+      </p>
+      <p>
+        We do not assume that you took calculus in high school,
+        but we do assume that you're familiar with algebra, functions, and trigonometry.
+      </p>
+      <p>
+        We'll be dealing with all your favourite functions from high school:
+        polynomials, logarithms, exponentials, even trigonometric functions.
+      </p>
+      <p>
+        <ul>
+          <li><term>Limits</term> tell us about the value of a function near a point.
+          A limit is simulataneously approximate and precise. In fact, most of calculus could be described as <q>the art of precise approximation</q></li>
+          <li><term>Derivatives</term> tell us about how a function is <em>changing</em> near a point.
+          Most rates of change in the sciences, from speed to population growth, are quantified using derivatives.</li>
+          <li><term>Integrals</term> will be defined in the context of calculating area,
+          but they also appear whenever aggregates or averages are being considered.</li>
+        </ul>
+        Both derivatives and integrals are defined using limits, and the two are related in a (possibly) surprising way.
+      </p>
+
+      <p>
+        The course will follow the order of the textbook. We cover everything,
+        with the following exceptions:
+        <ol>
+          <li>
+            <p>
+              We do not cover Section 1.2, on the precise definition of the limit.
+            </p>
+          </li>
+          <li>
+            <p>
+              Sections 4.1 (Newton's method) and 5.5 (numerical integration)
+              will not be covered in class, or on the tests,
+              although you may see them in tutorial.
+            </p>
+          </li>
+          <li>
+            <p>
+              Section 2.2 (interpretations of the derivative)
+              is recommended reading for conceptual understanding,
+              but won't be covered directly in class.
+            </p>
+          </li>
+          <li>
+            <p>
+              Section 3.2 (Mean Value Theorem) will be discussed,
+              since it is needed to explain some of the results in Chapter 3,
+              but it won't be assessed on homework or tests.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </section>

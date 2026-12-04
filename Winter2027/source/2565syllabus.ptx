@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude" xml:lang="en-US">
+
+  <docinfo>
+    <initialism>M2565</initialism>
+    <directories  external="../assets"/>
+  </docinfo>
+
+  <article xml:id="calculus-outline-2565">
+    <title>Syllabus for Math 2565, Accelerated Calculus II, sections A and B</title>
+
+    <frontmatter label="cover">
+      <bibinfo>
+        <author>
+          <personname>Sean Fitzpatrick</personname>
+          <department>
+            <line>Department of Mathematics and Computer Science</line>
+            <line>Faculty of Arts and Sciences</line>
+          </department>
+          <institution>University of Lethbridge</institution>
+          <email>sean.fitzpatrick@uleth.ca</email>
+        </author>
+          <date>Winter 2027</date>
+      </bibinfo>
+
+      <titlepage>
+        <titlepage-items />
+      </titlepage>
+
+    </frontmatter>
+
+    <xi:include href="./common.ptx"/>
+    <xi:include href="./welcome.ptx"/>
+    <xi:include href="./description2565.ptx"/>
+    <xi:include href="./grading2565.ptx"/>    
+    <!-- <xi:include href="./success.ptx"/>       -->
+    <xi:include href="./help.ptx"/>
+    <xi:include href="./policies.ptx"/>
+    <xi:include href="./schedule2565.ptx"/>
+  </article>
+
+</pretext>

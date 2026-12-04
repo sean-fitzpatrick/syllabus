@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude" xml:lang="en-US">
+
+  <docinfo>
+    <initialism>M1560</initialism>
+    <directories  external="../assets"/>
+  </docinfo>
+
+  <article xml:id="calculus-outline">
+    <title>Syllabus for Math 1560, Calculus I, sections A and B</title>
+
+    <xi:include href="./frontmatter.ptx"/>
+    <xi:include href="./common.ptx"/>
+    <xi:include href="./description1560.ptx"/>
+    <xi:include href="./grading1560.ptx"/>
+    <xi:include href="./welcome.ptx"/>
+    <xi:include href="./success.ptx"/>      
+    <xi:include href="./help.ptx"/>
+    <xi:include href="./policies.ptx"/>
+    <xi:include href="./outcomes1560.ptx"/>
+    <xi:include href="./schedule1560.ptx"/>
+  </article>
+
+</pretext>

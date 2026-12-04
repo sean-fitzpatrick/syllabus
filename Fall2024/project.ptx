@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<project ptx-version="2">
+  <targets>
+    <target name="1560web" format="html" source="1560syllabus.ptx" publication="publication.ptx"/>
+    <target name="2575web" format="html" source="2575syllabus.ptx" publication="publication.ptx"/>
+    <target name="1560print" format="pdf" source="1560syllabus.ptx" publication="publication.ptx"/>
+    <target name="2575print" format="pdf" source="2575syllabus.ptx" publication="publication.ptx"/>
+  </targets>
+</project>

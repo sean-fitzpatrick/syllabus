@@ -1,0 +1,1237 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<pretext>
+
+  <docinfo>
+    <brandlogo url="http://www.uleth.ca/artsci/math-computer-science/" source="fiatlux.jpg" />
+    <initialism>M1560</initialism>
+  </docinfo>
+
+  <article xml:id="calculus-outline">
+    <title>Syllabus for Math 1560, Calculus I, sections A and B</title>
+
+    <frontmatter label="frontmatter">
+      <bibinfo>
+        <author>
+                <personname>Sean Fitzpatrick</personname>
+                <department>
+                  <line>Department of Mathematics and Computer Science</line>
+                  <line>Faculty of Arts and Sciences</line>
+                </department>
+                <institution>University of Lethbridge</institution>
+                <email>sean.fitzpatrick@uleth.ca</email>
+            </author>
+            <date>Fall 2024</date>
+      </bibinfo>
+
+      <titlepage>
+          <titlepage-items/>
+      </titlepage>
+
+    </frontmatter>
+
+    <section xml:id="sec-basic-info">
+      <title>Essential Information</title>
+      
+      <p>
+        We begin with a list of the essential (and mandatory) details for the course:
+        <dl>
+          <li>
+            <title>Course Instructor</title>
+            <p>
+              Dr. Sean Fitzpatrick
+            </p>
+            <p>
+              <em>Contact:</em> <url href="mailto:sean.fitzpatrick@uleth.ca" visual="sean.fitzpatrick@uleth.ca">via email</url>
+            </p>
+            <p>
+              <em>Office:</em> UH C540
+            </p>
+            <p>
+              <em>Student hours:</em> Monday 1:30 <ndash/> 3:30 pm, Tuesday and Thursday 9:30 <ndash/> 11:30 am and Wednesday 
+              <url href="https://calendly.com/dr-sean-fitzpatrick" visual="calendly.com/dr-sean-fitzpatrick">by appointment</url>.
+            </p>
+            <p>
+              Any exceptions to this schedule will be announced on Moodle.
+            </p>
+          </li>
+          <li>
+            <title>Course Website:</title>
+            <p>
+              <url href="https://moodle.uleth.ca" visual="moodle.uleth.ca">via Moodle</url>
+            </p>
+          </li>
+          <li>
+            <title>Course Textbook</title>
+            <p>
+              <pubtitle>APEX Calculus</pubtitle>, by Hartman <etal/>
+              <url href="https://opentext.uleth.ca/apex-standard/part-calculus-I.html" visual="opentext.uleth.ca/apex-standard">Available online</url>,
+              at no cost.
+            </p>
+
+            <p>
+              <init>PDF</init> versions of the book are also available to download,
+              in both <url href="https://opentext.uleth.ca/PDF/APEX-1560-colour.pdf" visual="opentext.uleth.ca/PDF/APEX-1560-colour.pdf">colour</url>
+              and <url href="https://opentext.uleth.ca/PDF/APEX-1560-print.pdf" visual="opentext.uleth.ca/PDF/APEX-1560-print.pdf">black and white</url>.
+              You are free to print these if you would prefer a hard copy.
+            </p>
+          </li>
+          <li>
+            <title>Class Meetings</title>
+            <p>
+              <ul>
+                <li>
+                  <title>Math 1560A</title>
+                  <p>
+                    Tuesday, Thursday, and Friday at 2 pm in SA 6008
+                  </p>
+                </li>
+                <li>
+                  <title>Math 1560B</title>
+                  <p>
+                    Tuesday, Thursday, and Friday at 8 am in SA 6008
+                  </p>
+                </li>
+              </ul>
+            </p>
+
+            <p>
+              First day of class is Thursday, September 5th
+            </p>
+          </li>
+          <li>
+            <title>Tutorial Instructors</title>
+            <p>
+              Sean Legge, together with graduate and undergraduate TAs
+            </p>
+            <p>
+              <em>Contact:</em> <url href="mailto:sean.legge@uleth.ca" visual="sean.legge@uleth.ca">via email</url>
+            </p>
+          </li>
+          <li>
+            <title>Tutorial Meetings</title>
+            <p>
+              <ul>
+                <li>
+                  <title>Tutorial 1</title>
+                  <p>
+                    Friday at 9 am in UH C756
+                  </p>
+                </li>
+                <li>
+                  <title>Tutorial 2</title>
+                  <p>
+                    Friday at 10 am in UH C756
+                  </p>
+                </li>
+                <li>
+                  <title>Tutorial 3</title>
+                  <p>
+                    Friday at 1 pm in UH C756
+                  </p>
+                </li>
+                <li>
+                  <title>Tutorial 4</title>
+                  <p>
+                    Friday at 3 pm in UH C756
+                  </p>
+                </li>
+              </ul>
+            </p>
+          </li>
+          <li>
+            <title>Course Description</title>
+            <p>
+              (As per the Academic Calendar. See <xref ref="section-course-description"/> for a more useful description.)
+            </p>
+            <blockquote>
+              <p>
+                Functions. Limits. Continuity. Differentiation and integration of polynomial, rational, 
+                root, trigonometric, exponential, and logarithmic functions. Inverse functions, 
+                including inverse trigonometric functions. Applications of derivatives, 
+                including linear approximations and Taylor polynomials. Curve sketching, optimization, 
+                and related rates. Anti-derivatives. Definite integrals and Fundamental Theorem of Calculus. 
+                Change of variables.
+              </p>
+            </blockquote>            
+          </li>
+        </dl>
+      </p>
+    </section>
+
+    <section xml:id="section-introduction">
+      <title>Welcome!</title>
+
+      <paragraphs xml:id="uleth-welcome">
+        <title>Welcome to the University of Lethbridge</title>
+        <p>
+          Oki, and welcome to the University of Lethbridge. Our University's Blackfoot name is Iniskim, meaning Sacred 
+          Buffalo Stone. The University of Lethbridge acknowledges and deeply appreciates the Siksikaitsitapii peoples'
+          connection to their traditional territory. We, as people living and benefiting from Blackfoot Confederacy 
+          traditional territory, honour the traditions of people who have cared for this land since time immemorial. We 
+          recognize the diverse population of Indigenous Peoples who attend the University of Lethbridge and the 
+          contributions these Indigenous Peoples have made in shaping and strengthening the University community in the 
+          past, present, and in the future.
+        </p>
+        <p>
+          Most of your courses, including this one, will be facilitated using the
+          <url href="https://moodle.uleth.ca" visual="moodle.uleth.ca">Moodle</url> learning management system.
+          You'll want to spend time as soon as you can familiarizing yourself with your course Moodle pages,
+          and plan to check each one on a daily basis.
+        </p>
+        <p>
+          Don't hesitate to reach out if you have questions.
+          (See <xref ref="section-communication">Section</xref> for details on how to get in touch.)
+          If you have questions that are not related to the course,
+          you can ask those too, and we'll try to answer, or to direct you to someone who can.
+        </p>
+        <p>
+          There's some
+          <url href="https://www.uleth.ca/services-for-students/what-do-i-do-if" visual="www.uleth.ca/services-for-students/what-do-i-do-if">great general advice for first year students</url>
+          on the U of L website, including links to Academic Advising and advice on study skills from the Student Success Centre.
+          Other resources can be found on the University's
+          <url href="https://www.uleth.ca/services-for-students/health-safety" visual="www.uleth.ca/services-for-students/health-safety">Health and Safety website</url>.
+        </p>
+      </paragraphs>
+
+      <paragraphs xml:id="course-welcome">
+        <title>Welcome to Math 1560, Calculus I</title>
+               
+        <p>
+          I'm glad you've chosen to embark on this journey through a mathematical classic.
+          (If you're here against your will, I'm still happy to have you join us.)
+        </p>
+        
+        <p>
+          Some of you might be worried about doing well in this course.
+          Perhaps you were told that fewer than half of students enrolled in calculus pass the course.
+          I can assure you this is false. (Unless you consider an A to be a pass. And even then<ellipsis/>)
+        </p>
+
+        <p>
+          If you took calculus in high school, this course might be a little different.
+          There is more focus on theory and concepts than procedures (this is a common theme in university).
+          I hope there will also be a lot more time spent on discussion and activities,
+          and less time spent listening to me drone on about calculus.
+        </p>
+
+        <p>
+          (If you were really hoping to spend the semester listening to me drone on about calculus,
+          you're in luck! I recorded myself doing just that a few years ago.
+          Those videos are embedded throughout the textbook,
+          or you can go binge them on my <url href="https://www.youtube.com/channel/UCNTQSJzbc90IjFJjlCIQpGQ" visual="www.youtube.com/channel/UCNTQSJzbc90IjFJjlCIQpGQ">YouTube channel</url>.)
+        </p>
+      </paragraphs>
+    </section>
+
+    <section xml:id="sec-howto">
+      <title>Navigating the Course (a short how-to guide)</title>
+      
+      <p>
+        Doing well in calculus doesn't require any special talent.
+        It mostly requires good organization, a bit of perserverance, and knowing when to ask for help.
+        (See <xref ref="section-help"/> for ways to get help.)
+      </p>
+
+      <p>
+        We try to keep the workload fairly consistent throughout the semester,
+        which may be unlike other courses that tend to ramp up toward a midterm or big assignment.
+        Figure out what needs to be done each week, set aside time to get it done, and stick to your schedule.
+      </p>
+
+      <paragraphs>
+        <title>Online homework</title>
+        
+        <p>
+          Online homework is assigned every week.
+          Your answers are graded automatically by the computer,
+          you get immediate feedback on whether or not your answer is correct,
+          and you usually get unlimited attempts to get a question right if you make a mistake on your first try.
+          (Multiple choice questions are a notable exeception to this policy.)
+        </p>
+
+        <p>
+          One of the best things you can do is to start the online homework right away.
+          The exercises will be more useful to you if you work on them at the same time that you are seeing similar problems in class,
+          and/or in the textbook.
+        </p>
+
+        <p>
+          Doing the problems early gives you plenty of time to ask for help on the ones you get stuck on,
+          and doing a few each night is much less stressful than leaving them all for an hour before the homework is due.
+        </p>
+      </paragraphs>
+
+      <paragraphs>
+        <title>Class meetings</title>
+        
+        <p>
+          Our Tuesday and Thursday meetings will involve a lot of hands-on work and discussion.
+          You'll be working in groups to solve problems, while I (and a couple of TAs)
+          move through the room to answer questions.
+        </p>
+
+        <p>
+          How you prepare for these classes probably depends on your personality.
+          Some will find it useful to use class as a way to determine what topics need further study after class.
+          Some will want to prepare before class, because they don't want to be stumped in front of their peers.
+        </p>
+
+        <p>
+          Friday classes will be a mix of Q&amp;A and review,
+          since you also have your tutorial on Friday, and one problem solving class in a day seems like enough.
+        </p>
+      </paragraphs>
+
+      <paragraphs>
+        <title>Using the textbook</title>
+
+        <p>
+          Reading a textbook (especially for a technical subject like mathematics) is a skill you have to learn and practice.
+          A math book can't be read like a novel. It requires some effort and interaction.
+        </p>
+
+        <p>
+          Some general suggestions:
+          <ol>
+            <li>
+              <p>
+                On your first pass through a section, just scan. Skip the explanatory text.
+                Make a note of the significant parts, like definitions and theorems.
+                (You may even want to keep a notebook where you record all the definitions and theorems for yourself.)
+              </p>
+            </li>
+            <li>
+              <p>
+                Next, read the content of the definitions and theorems.
+                Do you understand what they're saying? (On first glance, it's quite likely that you don't.)
+                Now you can read the surrounding explanatory text, to see if it sheds any light.
+              </p>
+            </li>
+            <li>
+              <p>
+                Next, move on to the examples.
+                At this point you might know what the definitions and examples <em>say</em>,
+                but this doesn't mean you know how they are <em>used</em>.
+                The examples will help illustrate this.
+              </p>
+
+              <p>
+                In the HTML version of the book, the solutions to each example are initially hidden.
+                Write down the problem in the example, and see if you can solve it yourself.
+                Don't worry if you get stuck. Just make a reasonable attempt.
+                Now you're ready to look at the solution, and see how it compares to your attempt.
+                If your results differ from the results in the solution, stop and think.
+                See if you can see where you went wrong.
+              </p>
+
+              <p>
+                Note that many examples have two types of solution: written, and video.
+                You can pick whichever format works better for you.
+              </p>
+            </li>
+            <li>
+              <p>
+                Finally, try some of the exercises.
+                If you find that you're getting most problems in an exercise group correct,
+                it's probably safe to skip ahead to the next exercise group.
+              </p>
+              <p>
+                If you find that you're getting them wrong,
+                go back into the section and look for a similar example.
+              </p>
+              <p>
+                You can also look for similar problems in the online homework.
+              </p>
+            </li>
+          </ol>
+        </p>
+      </paragraphs>
+
+      <p>
+        One last bit of advice would be to find a study group.
+        You will learn more by sharing (and critiquing) ideas with classmates,
+        and meeting regularly will help you stay on track with your homework.
+      </p>
+    </section>
+      
+    <section xml:id="section-help">
+      <title>Getting Help</title>
+
+      <p>
+        It is normal <mdash/> in fact, one might say <em>expected</em> <mdash/>
+        that you will need help with understanding the material at some point during the course.
+        (There's a reason the university pays to keep all these instructors around.)
+      </p>
+
+      <p>
+        The easiest place to ask for help is during class!
+        Both lectures and tutorials will involve small group discussion,
+        with an instructor and TAs circulating through the room.
+        Put up your hand, and we'll come over as soon as we can.
+      </p>
+
+      <p>
+        There are also ways to ask for help outside of class.
+      </p>
+
+      <paragraphs>
+        <title>Student Hours</title>
+        
+        <p>
+          Student hours (sometimes called office hours) are times set aside by the course instructor
+          to be available to the students in the course.
+          You can come for help with the course material, to ask more general questions,
+          or simply to introduce yourself.          
+        </p>
+
+        <p>
+          Our class are big, so it's unlikely that I'll get to know everyone during class time.
+          But it's worth your time to make sure that your instructors get to know you!
+          At some point in the future, you'll find yourself looking for a reference:
+          for a job, a scholarship, or perhaps for graduate school.
+          If I've never had a conversation with you outside of class,
+          chances are the best I can write in a letter will be,
+          <q>I can confirm that this person took Calculus with me in Fall 2024. They earned a A in the course.</q>
+          Chances are that you'd want someone writing a letter to be able to say a bit more about you.
+        </p>
+      </paragraphs>
+      
+      <paragraphs>
+        <title>Campuswire discussion forum</title>
+        <p>
+          We use <url href="https://campuswire.com/" visual="campuswire.com">Campuswire</url>
+          as an online homework Q&amp;A forum. Instructions on how to sign up will be posted on Moodle.
+        </p>
+
+        <p>
+          Campuswire has some nice features, including support for mathematical notation,
+          easy uploading of screenshots, and the ability to remain anonymous to your peers when asking a question.
+        </p>
+      </paragraphs>
+    </section>
+
+    <section xml:id="section-course-description">
+      <title>Course description</title>
+      <p>
+        Math 1560, Calculus I, is a first course in calculus,
+        covering limits, derivatives, and integrals of functions of one variable.
+      </p>
+      <p>
+        We do not assume that you took calculus in high school,
+        but we do assume that you're familiar with algebra, functions, and trigonometry.
+      </p>
+      <p>
+        We'll be dealing with all your favourite functions from high school:
+        polynomials, logarithms, exponentials, even trigonometric functions.
+      </p>
+      <p>
+        <ul>
+          <li><term>Limits</term> tell us about the value of a function near a point.
+          A limit is simulataneously approximate and precise. In fact, most of calculus could be described as <q>the art of precise approximation</q></li>
+          <li><term>Derivatives</term> tell us about how a function is <em>changing</em> near a point.
+          Most rates of change in the sciences, from speed to population growth, are quantified using derivatives.</li>
+          <li><term>Integrals</term> will be defined in the context of calculating area,
+          but they also appear whenever aggregates or averages are being considered.</li>
+        </ul>
+        Both derivatives and integrals are defined using limits, and the two are related in a (possibly) surprising way.
+      </p>
+
+      <p>
+        The course will follow the order of the textbook. We cover everything,
+        with the following exceptions:
+        <ol>
+          <li>
+            <p>
+              We do not cover Section 1.2, on the precise definition of the limit.
+            </p>
+          </li>
+          <li>
+            <p>
+              Sections 4.1 (Newton's method) and 5.5 (numerical integration)
+              will not be covered in class, or on the tests.
+              You will, however, be introduced to these concepts in tutorial,
+              as part of a compute-based lab assignment.
+            </p>
+          </li>
+          <li>
+            <p>
+              Section 2.2 (interpretations of the derivative)
+              is recommended reading for conceptual understanding,
+              but won't be covered directly in class.
+            </p>
+          </li>
+          <li>
+            <p>
+              Section 3.2 (Mean Value Theorem) will be discussed,
+              since it is needed to explain some of the results in Chapter 3,
+              but it won't be assessed on homework or tests.
+            </p>
+          </li>
+        </ol>
+      </p>
+
+      <p>
+        The remainder of the content is divided into four units:
+        <ul>
+          <li>
+            <p>
+              <alert>Unit 1</alert>: Sections 1.1, 1.3, 1.4, 1.5, 1.6, and 2.1
+            </p>
+          </li>
+          <li>
+            <p>
+              <alert>Unit 2</alert>: Sections 2.3, 2.4, 2.5, 2.6, 2.7, and 3.1
+            </p>
+          </li>
+          <li>
+            <p>
+              <alert>Unit 3</alert>: Sections 3.3, 3.4, 3.5, 4.2, 4.3, and 4.4
+            </p>
+          </li>
+          <li>
+            <p>
+              <alert>Unit 4</alert>: Sections 4.5, 5.1, 5.2, 5.3, 5.4, and 6.1
+            </p>
+          </li>
+        </ul>
+      </p>
+
+      <p>
+        Each unit will begin with a <term>Readiness Assurance Process (RAT)</term>.
+        This process is designed for you to assess whether or not you are familiar with the prerequisites needed for a unit.
+        It takes the form of an in-class quiz with two parts:
+        you first take the quiz individually, and then you re-take the quiz with a group.
+      </p>
+
+      <p>
+        A small part of your grade will be earned by completing each RAT,
+        but it is participation-based. It does not depend on the score you receive on the quiz.
+      </p>
+
+      <p>
+        Each unit will end with a unit test, which will be written in the <alert>Testing Centre</alert>.
+        The tests will consist of a short Moodle quiz (primarily multiple-choice)
+        and one or two written-response long answer questions.
+        You will be able to complete the written questions on the attendance sheet provided by the Testing Centre.
+      </p>
+    </section>
+      
+    <section xml:id="sec-grading">
+      <title>Assessments and Grading</title>
+      <p>
+        Traditionally Math 1560 has been a mostly skills-focused course:
+        the focus was on learning how to compute limits and derivatives,
+        and the tests mostly checked your proficiency in these skills.
+        Our course will still cover these skills, through the online homework and tutorials.
+        However, tests will focus more on conceptual understanding and problem solving,
+        and our activities during class will be geared toward this approach.
+      </p>
+      
+      <p>
+        The various graded components of the course are explained below.
+        <dl>
+          <li>
+            <title>Tutorials (18%)</title>
+            <p>
+              Every tutorial will involve an assignment to be completed.
+              You will be encouraged to work on these problems (and submit) in groups.
+              Evaluation will be strictly <em>formative</em>:
+              you will receive feedback on the work that you submit,
+              and a grade of 1 or 2.
+            </p>
+            <p>
+              A grade of 2 indicates that you have done the work correctly,
+              or that any errors are minor, and don't indicate misunderstanding.
+              A grade of 1 indicates that you've made mistakes that need to be corrected.
+              We will do our best to return your feedback prior to the next tutorial.
+              If you received a grade of 1, you will then have an opportunity to submit corrections.
+              This can be done on paper, or during office hours.
+              Successful submission of corrections will increase your grade from 1 to 2.
+            </p>
+            <p>
+              Some of the tutorials will take the form of <em>lab assignments</em>.
+              These will be computer-based, in the form of a <em>Jupyter notebook</em>.
+              Each notebook will walk you through using Python to complete computational calculus tasks.
+              No programming experience is required: we provide the code;
+              you just have to run it and observe what happens.
+            </p>
+          </li>
+          <li>
+            <title>Online Homework (16%)</title>
+            <p>
+              The homework, like tutorial,
+              will focus on building fluency with the computational procedures of calculus.
+              You can expect a new problem set every week.
+              Homework will be delivered through the <term>WeBWorK</term> online homework system.
+              See <xref ref="sec-technology"/> for details.
+            </p>
+
+            <p>
+              Online homework will be due every <alert>Tuesday</alert> at 11:59 pm,
+              beginning with Homework 1 on September 17th.
+            </p>
+          </li>
+
+          <li>
+            <title>Readiness assurance tests (6%)</title>
+            <p>
+              The readiness assurance tests (RATs) are intended as a diagnostic tool,
+              to ensure you're aware of what prerequisite material is expected for a unit,
+              and whether or not you're familiar with that material.
+            </p>
+            <p>
+              Readiness assurance tests will take place in class on September 6th,
+              September 27th, October 18th, and November 8th.
+              There will also be a <q>syllabus quiz</q> on the first day of class using the same format as the RATs.
+              The syllabus quiz does not count toward your grade.
+            </p>
+            <p>
+              You will receive full credit for completing each RAT,
+              regardless of your score on the test.
+            </p>
+          </li>
+
+          <li>
+            <title>Unit Tests (30%)</title>
+            <p>
+              Each of the four units will conclude with a test.
+              The tests will take place in the <alert>Testing Centre</alert>.
+              Each test will have several multiple choice questions,
+              which will focus primarily on conceptual understanding,
+              and two written questions, which will be completed on the Testing Centre
+              attendance sheet, and collected by Testing Centre staff.
+            </p>
+
+            <p>
+              Each test will be available over a three-day window, as follows:
+              <ul>
+                <li>
+                  <title>Test 1</title>
+                  <p>
+                    Oct. 1, 9 am to Oct. 3, 9 pm
+                  </p>
+                </li>
+                <li>
+                  <title>Test 2</title>
+                  <p>
+                    Oct. 22, 9 am to Oct. 24, 9 pm
+                  </p>
+                </li>
+                <li>
+                  <title>Test 3</title>
+                  <p>
+                    Nov. 19, 9 am to Nov. 21, 9 pm
+                  </p>
+                </li>
+                <li>
+                  <title>Test 4</title>
+                  <p>
+                    Dec. 3, 9 am to Dec. 5, 9 pm
+                  </p>
+                </li>
+              </ul>
+            </p>
+          </li>
+
+          <li>
+            <title>Final exam (30%)</title>
+            <p>
+              There will be a standard, cumulative final exam during the exam period.
+              The exam will be in person, but you will be allowed to bring a formula sheet and a calculator.
+            </p>
+            <p>
+              Final exams are scheduled by the Registrar's Office toward the end of September.
+              I will post an announcement on Moodle once the exam timetable is available.
+            </p>
+          </li>
+        </dl>
+      </p>
+      <p>
+        Each of the grade components above will be assigned a numerical score.
+        These will be added to get a score out of 100.
+        Your score out of 100 is converted into a letter grade according to the following table.
+      </p>
+      <table xml:id="table-lettergrade">
+        <title>Conversion of percentage scores to letter grades in Math 1560</title>
+        <tabular>
+          <col right="minor"/><col/>
+          <row>
+            <cell>A+</cell><cell>98-100</cell>
+          </row>
+          <row>
+            <cell>A</cell><cell>92-97</cell>
+          </row>
+          <row>
+            <cell>A-</cell><cell>89-91</cell>
+          </row>
+          <row>
+            <cell>B+</cell><cell>86-88</cell>
+          </row>
+          <row>
+            <cell>B</cell><cell>80-85</cell>
+          </row>
+          <row>
+            <cell>B-</cell><cell>77-79</cell>
+          </row>
+          <row>
+            <cell>C+</cell><cell>74-76</cell>
+          </row>
+          <row>
+            <cell>C</cell><cell>68-73</cell>
+          </row>
+          <row>
+            <cell>C-</cell><cell>65-67</cell>
+          </row>
+          <row>
+            <cell>D+</cell><cell>60-64</cell>
+          </row>
+          <row>
+            <cell>D</cell><cell>50-59</cell>
+          </row>
+          <row>
+            <cell>F</cell><cell>0-49</cell>
+          </row>
+        </tabular>
+      </table>
+      
+      <paragraphs xml:id="grading-policies">
+        <title>Other grading policies</title>
+        <p>
+          <ul>
+            <li>
+              <title>Due dates</title>
+              <p>
+                Homework due dates are flexible,
+                and provided primarily for your benefit, to help with planning.
+                (A course without deadlines can be a disaster for those who procrastinate.)
+              </p>
+              <p>
+                A due date extension request form will be available via Moodle.
+                If you need more time to complete an assessment, simply fill out the form.
+                Unless you are contacted to say otherwise, you can assume that your request has been granted.
+              </p>
+            </li>
+            <li>
+              <title>Revisions</title>
+              <p>
+                For both unit tests and tutorial assignments,
+                you will be invited to submit revisions for any incorrect work.
+                Revisions must be submitted within <alert>one week</alert> of receiving your feedback.
+                Tutorial revisions can be handed in during the following week's tutorial.
+                On any tutorial assignment, satisfactory revisions will raise your score to 100%.
+              </p>
+              <p>
+                For test revisions, there will be a submission form available on Moodle.
+                You may choose any <alert>one</alert> question on which you did not receive full marks,
+                and submit a revision to your work.
+                Note that you cannot revise a question that was left blank.
+                There must be original work on which you received feedback for you to submit a revision.
+              </p>
+              <p>
+                Your revision must contain not only corrected work,
+                but also a reflection on your original work:
+                <ul>
+                  <li>
+                    <p>
+                      What was incorrect on your previous attempt?
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      What factors contributed to getting the question wrong?
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      What have you learned in the meantime that changed your understanding of the question?
+                    </p>
+                  </li>
+                </ul>
+              </p>
+              <p>
+                Your grade on the revised attempt will replace your original grade on that question.
+              </p>
+              <p>
+                Note that you will not be able to submit revisions for the fourth test,
+                since we will not be able to have feedback returned to you before the end of the semester,
+                and we cannot ask for term work to be submitted during the exam period.
+              </p>
+            </li>
+            <li>
+              <title>Dropping lowest grades</title>
+              <p>
+                For unit tests and RATs, your lowest grade will be dropped.
+                For tutorials, and online homework, your lowest two grades will be dropped.
+                If you are unable to write one of the tests during the scheduled test window,
+                please let me know and I will try to reschedule it for you.
+                If you miss a test completely, it will count as the lowest grade that is dropped.
+              </p>
+            </li>
+          </ul>
+        </p>
+      </paragraphs>
+    </section>
+
+    <section xml:id="section-communication">
+      <title>Communication</title>
+      <p>
+        The following communication channels are available in this course:
+        <ol>
+          <li>
+            <title>Forums</title>
+            <p>
+              There will be a primary course Q&amp;A forum using <url href="https://campuswire.com/c/GE9D3AEF8/feed" visual="campuswire.com/c/GE9D3AEF8/feed">Campuswire</url>.
+              A registration link and PIN code will be provided on Moodle.
+              If you do not want to use your U of L email, we can send you an invite to a different address.
+            </p>
+            <p>
+              Some reasons we like Campuswire:
+              <ol>
+                <li>
+                  <p>
+                    Students can choose to remain anonymous (to their peers) when asking a question.
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    You can set up chat rooms, either public or private, dedicated to specific topics.
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    You can create a <em>live room</em> with support for video chat.
+                  </p>
+                </li>
+              </ol>
+            </p>
+            <p>
+              The Campuswire forum should be your primary communication channel.
+              In particular, any questions about homework and course content should be asked on Campuswire,
+              since I can reply there with mathematical notation.
+              You will also get a much faster reply on the forum than you will from email.
+            </p>
+            <p>
+              There is one exception: in our WeBWorK online homework system,
+              there is an <q>Email Instructor</q> button you can click to send feedback.
+              This is useful if you think there's an error in the question,
+              or if you've tried it several times and can't figure out why you're wrong.
+              See <xref ref="sec-technology"/> for details.
+            </p>
+          </li>
+          <li>
+            <title>Email</title>
+            <p>
+              You can email your instructors for questions that aren't related to course content.
+              For example, if you have to miss class, or a test, you can email us to let us know.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </section>
+    <section xml:id="sec-technology">
+      <title>Online homework</title>
+      <p>
+        Online homework is delivered via WeBWorK.
+        WeBWorK is an open source homework system that I maintain on a local server.
+        This service is provided to you free of charge, and your data never leaves campus.
+        <fn>Okay, this is not entirely true. Since faculty sometimes work from home,
+        your data does travel from campus to my house via the university VPN.</fn>
+      </p>
+      <p>
+        The value of WeBWorK is that questions are automatically graded,
+        providing you with immediate feedback on your work.
+        This is an excellent source of guided practice.
+        <alert>Note:</alert> WeBWorK sends grades to Moodle once every 24 hours.
+        Don't expect to be able to complete an assignment and <em>immediately</em> see the results on Moodle.
+      </p>
+      <p>
+        <em>To access WeBWorK</em>: simply click the relevant link in Moodle.
+        You will be signed in automatically <mdash/> there is no user name or password.
+        But keep in mind that if your session times out due to inactivity,
+        you have to return to Moodle to log in again.
+      </p>
+      <p>
+        <em>Submitting answers</em>: WeBWorK has an automatic preview feature.
+        The mathematics in your answer will be rendered as you type.
+        (You can turn this off in the user settings if you don't like it.)
+        If everything looks good, click the Submit button.
+        The system will immediately respond with <q>Correct</q> or <q>Incorrect</q>.
+        If your answer is correct, there is nothing more to do: your answer has been recorded,
+        and you have credit for that problem.
+        If your answer is incorrect, you get to try again.
+        (<em>Exception</em>: you typically do not get unlimited attempts for true/false and multiple choice questions.)
+      </p>
+      <p>
+        <em>Other notes</em>:
+        <ul>
+          <li>
+            <p>
+              Some questions are <q>scaffolded</q> <mdash /> there are multiple parts,
+              and you need to complete one part before being allowed to access the next.
+              For these, you want to click the Preview Answers button, rather than Submit,
+              to check your work and move on to the next step.
+            </p>
+          </li>
+          <li>
+            <p>
+              If you need to include scientific units in an answer,
+              the automatic equation rendering can cause trouble.
+              There's a little tool bar on the right hand side that lets you switch to <em>text mode</em> to enter units.
+            </p>
+          </li>
+          <li>
+            <p>
+              At the bottom of each page is an <q>Email Instructor</q> button.
+              If you are stuck on a problem, or if you think there is an error in the programming (it happens!)
+              you can use this to let me know.
+              WeBWorK will send me an email with your message,
+              along with a link to the exact version of the problem you were working on.
+              Often I can figure out where you're going wrong by looking at your answer.
+            </p>
+            <p>
+              Please <em>do not</em> use the email button to ask me how to solve a problem.
+              That's what the discussion forum is for.
+              It should only be used afer you've made several attempts at the problem,
+              or if you see an error message of some sort.
+            </p>
+          </li>
+        </ul>
+      </p>
+      <p>
+        Finally, some general advice: WeBWorK is not a new addition for the online environment.
+        I've used it for awhile. The students who do well in this course are the ones who start their problem sets early.
+        Please do not wait until the due date to begin: it leaves you no time to ask questions!
+        The most effective way to use WeBWorK is to read the relevant portion of the textbook,
+        try the problems, and then ask for help on the ones you're stuck on.
+      </p>
+      <p>
+        Oh, and please do not wait until you've made 50 unsuccessful attempts at a problem to ask for help.
+        If you haven't figured out a question after 5 or 6 attempts, set it aside, and come back to it a bit later.
+        If you still can't figure it out, go the discussion forum.
+      </p>
+    </section>
+
+    <section xml:id="sec-policies">
+      <title>Course policies (an FAQ)</title>
+      <p>
+        This section deals with questions about accommodations, missed tests,
+        and other exceptional (yet common) cases.
+      </p>
+      <p>
+        <ol>
+          <li>
+            <title>What calculator should I buy?</title>
+            <p>
+              Unless you already own one, or need it for another class, don't waste your money on a graphing calculator.
+              There are websites/apps like <url href="https://www.desmos.com/" visual="desmos.com">Desmos</url>
+              that are free, and much more powerful (and user-friendly) than a graphing calculator.
+            </p>
+            <p>
+              For tests and the final exam, any <alert>non-graphing</alert> calculator will be permitted.
+            </p>
+          </li>
+          <li>
+            <title>This week is super busy and I don't think I can finish the homework on time. Can I have an extension?</title>
+            <p>
+              Yes. There's a form for that, provided on Moodle.
+              I don't need to know why you need the extension; just what you want extended,
+              when you want it extended to, and whether you need anything from me to help complete the work.
+            </p>
+          </li>
+          <li>
+            <title>I'm really not comfortable talking to other people. What can I do?</title>
+            <p>
+              The group discussions are a learning tool, with a lot of very good evidence to support their effectiveness.
+              But they are an alternative to lecture, and not part of the assessment.
+              If you can learn better by working on your own, you can.
+              You might find that the classes are not as useful to you, but the textbook is a great resource,
+              and you can always meet during office hours to ask questions one-on-one.
+            </p>
+          </li>
+          <li>
+            <title>What happens if I get sick?</title>
+            <p>
+              First and foremost, do not come to class!
+              I'll do my best to be accommodating of any illness that interrupts your studies.
+              There is no need to provide details of the illness.
+              If you miss a week or more of work, please get in touch to make a plan for catching up.
+              One of the biggest challenges in math is that once you fall behind,
+              it's difficult to catch up on your own.
+            </p>
+          </li>
+          <li>
+            <title>What exactly does academic honesty mean?</title>
+            <p>
+              In short, that any work you represent as your own, is your own.
+              Much of your work can be done in groups, but not all of it.
+              I will assume that you have access to a calculator,
+              including online software that gives you step-by-step solutions.
+            </p>
+            <p>
+              Use of these tools is acceptable, but take care that you are not overly reliant on them.
+              What is not acceptable is having someone else do your work for you.
+              This includes tutors, classmates, friends, family members, and online <q>homework help</q> sites.
+              If you submit work that somebody else did for you,
+              you are committing an academic offence.
+            </p>
+            <p>
+              If you have someone else write a test or exam for you, not only have you committed an academic offense,
+              but the person impersonating you is at risk of criminal fraud charges under Canadian law.
+            </p>
+            <p>
+              Penalties for academic dishonesty are outlined in the
+              <url href="https://www.uleth.ca/policy/resources/student-discipline-policy-academic-offences-undergraduate-students" visual="www.uleth.ca/policy/resources/student-discipline-policy-academic-offences-undergraduate-students">Academic Calendar</url>.
+              Depending on the severity of the offence, penalties for a first offence can range from a grade of zero on an assessment,
+              to an F in the courses.
+              Academic offences are also reported to the Dean of Arts &amp; Sciences.
+              They keep a record of each offence, and students with multiple offences can be subject to supplementary discipline.
+            </p>
+          </li>
+          <li>
+            <title>Does that mean I'm not allowed to get help with my homework?</title>
+            <p>
+              Not at all! Working with classmates on your homework is a great way to learn.
+              But keep in mind that your course instructors will be available for help,
+              free of charge. (OK, maybe not free of charge, but you've already paid for it with your tuition.)
+              We will be responding on the discussion forum regularly,
+              There will be time to ask questions in every class, and there will be online office hours.
+              The Student Success Centre will also be running free help sessions (details TBA).
+            </p>
+            <p>
+              Some of you may still decide to pay for tutoring, and that's fine.
+              But you have a duty to disclose sources of help on an assignment,
+              and the individual tests are still tests, even if you won't have someone watching over your shoulder.
+            </p>
+            <p>
+              You should probably avoid the various paid <q>homework help</q> websites.
+              Most of these don't offer help. They offer worked solutions for a price.
+              Getting those solutions won't help with your understanding.
+              More importantly, the people working for these sites are paid (poorly) per solution,
+              and they often provide incorrect and/or badly written work.
+              ChatGPT is not much better (at least, not yet).
+            </p>
+          </li>
+          <li>
+            <title>I missed a test! What do I do? Do I get a zero?</title>
+            <p>
+              First, contact us as soon as possible for any missed test.
+              There are <em>four</em> tests, and I only count your best <em>three</em> towards your grade.
+              As long as you only miss one test, there is no penalty.
+              This is true regardless of your reason for missing the test.
+            </p>
+          </li>
+          <li>
+            <title>What if I really wanted to write that test?</title>
+            <p>
+              Inform us of this when you contact us to explain your absence.
+              There's no guarantee that we can schedule a makeup test, but we'll try.
+              You're more likely to get a makeup test if you've contacted us in advance.
+            </p>
+          </li>
+          <li>
+            <title>What about the final exam?</title>
+            <p>
+              If you are unable to write the final exam, you will need to contact Academic Advising.
+              They are responsible for authorizing rescheduling of exams.
+              Usually if you miss an exam due to illness, an incomplete grade is recorded.
+              You will write a makeup exam at a later date, at which point your grade will be updated.
+            </p>
+          </li>
+          <li>
+            <title>Do I need a doctor's note?</title>
+            <p>
+              No. This wastes health care resources and your time.
+              (That was my answer before the pandemic, and it's doubly so now.)
+              Just email me to say you were sick.
+              However, if you miss more than one test due to illness,
+              we'll need to meet to discuss how to adjust your grade.
+            </p>
+          </li>
+          <li>
+            <title>I receive learning accommodations. What arrangements can I make?</title>
+            <p>
+              First, make sure that you have registered with the University's
+              <url href="https://www.ulethbridge.ca/accessible-learning-centre" visual="www.ulethbridge.ca/accessible-learning-centre">Accessible Learning Centre</url>.
+              No need to let me know: they notify me of every student with accommodations.
+            </p>
+
+            <p>
+              If there are any adjustments I can make
+              to facilitate your learning, please do not hesitate to get in touch with me.
+              All students deserve an equal opportunity to learn.
+              Note that the <init>HTML</init> textbook is designed with accessibility in mind,
+              and should work with screen readers.
+            </p>
+          </li>
+          <li>
+            <title>Life intervened and I can't keep up this week. What do I do?</title>
+            <p>
+              Send me an email. Extensions are usually granted as long as they're granted ahead of time.
+              Online homework extensions need to be in place before solutions become available.
+              Book an appointment with me as soon as you feel like you're falling behind and I'll do my best to get you up to speed.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </section>
+    <section xml:id="section-outcomes">
+      <title>Learning outcomes for Math 1560</title>
+      <p>
+        This page outlines the list of competencies each student is expected to achieve in Math 1560.
+        There are five <q>big themes,</q> corresponding to the five chapters of the textbook.
+        (The number following each outcome below indicates the corresponding textbook section.)
+        The online homework, tutorial assignments, and tests are all designed to help you achieve these outcomes.
+      </p>
+
+      <p>
+        By the end of the course, you should be able to:
+        <ul marker="">
+          <li>
+            <p>
+              Chapter 1: Limits and continuity
+              <ol>
+                <li>Explain the concept of a limit using graphical and numerical information. (1.1)</li>
+                <li>Apply limit laws in an abstract setting (explicit functions not given). (1.3)</li>
+                <li>Use algebraic (or trigonometric) manipulation to evaluate limits. (1.3)</li>
+                <li>Algebraically and graphically determine one-sided limits of piecewise-defined functions. (1.4)</li>
+                <li>Use correct notation throughout a limit calculation.(1.3, 1.4)</li>
+                <li>Explain the meaning of continuity, both precisely and intuitively. (1.5)</li>
+                <li>State and apply the <term>Intermediate Value Theorem</term>. (1.5)</li>
+                <li>Evaluate limits involving infinity and determine asymptotic behaviour of a function. (1.6)</li>
+              </ol>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Chapter 2: Derivatives
+              <ol>
+                <li>State and apply the limit definition of the derivative. (2.1)</li>
+                <li>Explain the meaning of the derivative in terms of rates of change. (2.1,2.2)</li>
+                <li>State and apply derivative rules (sum, constant, power, product, quotient). (2.3, 2.4)</li>
+                <li>Calculate derivatives using the chain rule. (2.5)</li>
+                <li>Use implicit and logarithmic differentiation. (2.6)</li>
+                <li>Work with inverse functions and their derivatives. (2.7)</li>
+              </ol>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Chapter 3: Graphical behaviour of functions
+              <ol>
+                <li>Determine maximum and minimum values of a continuous function on a closed interval. (3.1)</li>
+                <li>Identify and classify critical points (3.1, 3.3)</li>
+                <li>Explain the relationship between the first derivative and the shape of a graph. (3.3)</li>
+                <li>Use the second derivative to determine concavity, and understand its significance. (3.4)</li>
+                <li>Produce an accurate sketch of the graph of a function without the use of technology. (3.5)</li>
+              </ol>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Chapter 4: Applications of the derivative
+              <ol>
+                <li>Solve word problems involving related rates of change. (4.2)</li>
+                <li>Solve word problems involving optimization. (4.3)</li>
+                <li>Use linear approximations to estimate function values. (4.4)</li>
+                <li>Compute the Taylor polynomial of a function to a specified degree. (4.5)</li>
+              </ol>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Chapter 5: Integration
+              <ol>
+                <li>Compute antiderivatives and solve initial value problems. (5.1)</li>
+                <li>Know and apply properties of definite integrals. (5.2)</li>
+                <li>Explain the Riemann sum definition of the integral, and use it to approximate an integral. (5.3)</li>
+                <li>Use Part I of the <init>FTC</init> to compute derivatives of functions defined as integrals. (5.4)</li>
+                <li>Use Part II of the <init>FTC</init> to evaluate simple definite integrals. (5.4)</li>
+                <li>Use the method of substitution to evaluate definite and indefinite integrals. (6.1)</li>
+                <li>Set up and evaluate a definite integral to compute area between curves. (5.4)</li>
+              </ol>
+            </p>
+          </li>
+        </ul>
+      </p>
+    </section>
+    <section xml:id="section-schedule">
+      <title>Course schedule</title>
+        <p>
+          I will attempt to follow the schedule below,
+          bearing in mind that some adjustments are always needed
+          Numbers below refer to textbook sections.
+        </p>
+
+        <p>
+          The abbreviation <q>HW&amp;EG</q> refers to a class used to go over homework and examples.
+        </p>
+
+        <p>
+          A tutorial is marked as a <q>lab</q> if there is a computer component.
+          <q>RAP</q> refers to the Readiness Assurance Process days.
+        </p>
+
+        <p>
+          Online homework assignments will be due Tuesday.
+          Tests will open Tuesdays at 9 am
+          and close Thursdays at 9 pm.
+          Opening dates for tests will be Oct. 1, Oct. 22, Nov. 19, and Dec. 3.
+        </p>
+
+
+        <table xml:id="table-schedule">
+          <title>Schedule for Fall 2024</title>
+          <tabular>
+            <row bottom="major">
+              <cell>Week</cell><cell>Tuesday</cell><cell>Thursday</cell><cell>Friday (class)</cell><cell>Friday (tutorial)</cell>
+            </row>
+            <row>
+              <cell>Sept. 4<ndash/>6</cell><cell></cell><cell>Introduction</cell><cell>RAP 1</cell><cell>Lab: intro</cell>
+            </row>
+            <row>
+              <cell>Sept. 9<ndash/>13</cell><cell>1.1, 1.3</cell><cell>1.4</cell><cell>HW&amp;EG</cell><cell>Limits</cell>
+            </row>
+            <row>
+              <cell>Sept. 16<ndash/>20</cell><cell>1.5</cell><cell>1.6</cell><cell>HW&amp;EG</cell><cell>Continuity and infinity</cell>
+            </row>
+            <row>
+              <cell>Sept. 23<ndash/>27</cell><cell>2.1</cell><cell>2.3</cell><cell>RAP 2</cell><cell>Lab: derivatives</cell>
+            </row>
+            <row>
+              <cell>Oct. 1<ndash/>4</cell><cell>2.4</cell><cell>2.5</cell><cell>HW&amp;EG</cell><cell>Derivatives</cell>
+            </row>
+            <row>
+              <cell>Oct. 7<ndash/>11</cell><cell>2.6</cell><cell>2.7</cell><cell>HW&amp;EG</cell><cell>Implicit and inverse</cell>
+            </row>
+            <row>
+              <cell>Oct. 15<ndash/>18</cell><cell>3.1</cell><cell>3.3</cell><cell>RAP 3</cell><cell>Extrema and critical points</cell>
+            </row>
+            <row>
+              <cell>Oct. 21<ndash/>25</cell><cell>3.4</cell><cell>3.5</cell><cell>HW&amp;EG</cell><cell>Lab: graphing and Newton's method</cell>
+            </row>
+            <row>
+              <cell>Oct. 28<ndash/>Nov. 1</cell><cell>4.2</cell><cell>4.3</cell><cell>HW&amp;EG</cell><cell>Word problems</cell>
+            </row>
+            <row>
+              <cell>Nov. 4<ndash/>8</cell><cell>4.4</cell><cell>4.5</cell><cell>RAP 4</cell><cell>Approximations</cell>
+            </row>
+            <row>
+              <cell>Nov. 18<ndash/>22</cell><cell>5.1</cell><cell>5.2</cell><cell>HW&amp;EG</cell><cell>Lab: approximation and integration</cell>
+            </row>
+            <row>
+              <cell>Nov. 25<ndash/>29</cell><cell>5.3</cell><cell>5.4</cell><cell>HW&amp;EG</cell><cell>Using the FTC</cell>
+            </row>
+            <row>
+              <cell>Dec. 2<ndash/>6</cell><cell>6.1</cell><cell>Review</cell><cell>No class</cell><cell>Review</cell>
+            </row>
+          </tabular>
+        </table>
+    </section>
+  </article>
+
+</pretext>

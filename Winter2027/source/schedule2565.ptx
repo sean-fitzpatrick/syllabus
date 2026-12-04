@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<section xml:id="2565-schedule">
+      <title>Course schedule</title>
+        <p>
+          We will attempt to follow the schedule below,
+          bearing in mind that some adjustments are always needed
+          Numbers below refer to textbook sections.
+        </p>
+
+        <p>
+          There is a reading assignment due every Monday at 11:55 pm,
+          beginning January 11th
+          There is a homework assignment due every Friday at 11:55 pm,
+          beginning January 15th.
+          (There are no assignments due during Reading Week.)
+        </p>
+
+        <table xml:id="table-schedule-2565">
+          <title>Schedule for Winter 2027</title>
+          <tabular>
+            <row bottom="major" header="yes">
+              <cell>Week</cell><cell>Tuesday</cell><cell>Thursday</cell>
+            </row>
+            <row>
+              <cell>Jan. 6 - 8</cell><cell>N/A</cell><cell>Intro and review</cell>
+            </row>
+            <row>
+              <cell>Jan. 11 - 15</cell><cell>6.1</cell><cell>6.2, 6.3</cell>
+            </row>
+            <row>
+              <cell>Jan. 18 - 22</cell><cell>6.4</cell><cell>6.5</cell>
+            </row>
+            <row>
+              <cell>Jan. 25 - 29</cell><cell>7.1</cell><cell>7.2</cell>
+            </row>
+            <row>
+              <cell>Feb. 1 - 5</cell><cell>7.3</cell><cell>7.4</cell>
+            </row>
+            <row>
+              <cell>Feb. 8 - 12</cell><cell>Test 1</cell><cell>8.1</cell>
+            </row>
+            <row>
+              <cell>Feb. 22 - 26</cell><cell>8.2, 8.3</cell><cell>8.4</cell>
+            </row>
+            <row>
+              <cell>Mar. 1 - 5</cell><cell>9.1</cell><cell>9.2, 9.3</cell>
+            </row>
+            <row>
+              <cell>Mar. 8 - 12</cell><cell>9.4</cell><cell>9.5</cell>
+            </row>
+            <row>
+              <cell>Mar. 15 - 19</cell><cell>9.6</cell><cell>9.7</cell>
+            </row>
+            <row>
+              <cell>Mar. 22 - 26</cell><cell>Test 2</cell><cell>10.2, 10.3</cell>
+            </row>
+            <row>
+              <cell>Mar. 29 - Apr. 2</cell><cell>10.4</cell><cell>10.5</cell>
+            </row>
+            <row>
+              <cell>Apr. 5 - 9</cell><cell>11.1, 11.2</cell><cell>11.3</cell>
+            </row>
+          </tabular>
+        </table>
+    </section>

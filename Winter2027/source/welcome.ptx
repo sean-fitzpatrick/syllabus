@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<section xml:id="section-welcome">
+  <title>Welcome!</title>
+  <paragraphs>
+    <title>Welcome to the University of Lethbridge</title>
+    <p>
+      Oki, and welcome to the University of Lethbridge. Our University's Blackfoot name is Iniskim, meaning Sacred 
+      Buffalo Stone. The University of Lethbridge acknowledges and deeply appreciates the Siksikaitsitapii peoples' 
+      connection to their traditional territory. We, as people living and benefiting from Blackfoot Confederacy 
+      traditional territory, honour the traditions of people who have cared for this land since time immemorial. We 
+      recognize the diverse population of Indigenous Peoples who attend the University of Lethbridge and the 
+      contributions these Indigenous Peoples have made in shaping and strengthening the University community in the 
+      past, present, and in the future.
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Welcome to the course!</title>        
+    
+    <p component="3410">
+      Welcome to Math 3410, Linear Algebra.
+      Although it doesn't take up as much space in our list of course offerings as Calculus,
+      Linear Algebra is arguably the more useful subject,
+      in this era of computer graphics and big data.
+    </p>
+
+    <p component="3200">
+      Welcome to Math 3200, Geometry.
+      Geometry is an ancient subject, which has been around about as long as agriculture.
+      The literal translation of the name is <q>Earth measurement</q>.
+      The material we will study ranges from the ancient (Euclid and Ancient Greece)
+      to the relatively recent (linear algebra and modern geometry date from the late 19th century).
+      I hope we'll be able to have fun exploring it together.
+    </p>
+
+    <p component="2090">
+      Welcome to Math 2090, Number Systems.
+      This course is intended for students who do not have a strong background in mathematics,
+      and who typically will take no other courses in mathematics at the university level.
+      Most students who take the course are in Education,
+      and thinking about teaching at the elementary level.
+      Because of this, education-related themes will appear throughout the course.
+    </p>
+        
+    <p component="1560">
+      I'm glad you've chosen to embark on this journey through a mathematical classic.
+      (If you're here against your will, I'm still happy to have you join us.)
+    </p>
+    
+    <p component="1560">
+      We assume that everyone in this course has taken some sort of high school pre-calculus
+      class that covered things like polynomials, algebra, functions, graphs, logarithms, and trigonometry.
+      We do <em>not</em> assume you have previously seen calculus.
+      You don't have to be a genius to do well in thise course,
+      but you do have to be willing to put in some work and develop some basic time management skills.
+    </p>
+
+    <p component="1560">
+      If you took calculus in high school, this course might be a little different.
+      There is more focus on theory and concepts than procedures (this is a common theme in university).
+      I hope there will also be a lot more time spent on discussion and activities,
+      and less time spent listening to me drone on about calculus.
+    </p>
+
+    <p component="1560">
+      (If you were really hoping to spend the semester listening to me drone on about calculus,
+      you're in luck! I recorded myself doing just that a few years ago.
+      Those videos are embedded throughout the textbook,
+      or you can go binge them on my <url href="https://www.youtube.com/channel/UCNTQSJzbc90IjFJjlCIQpGQ" visual="www.youtube.com/channel/UCNTQSJzbc90IjFJjlCIQpGQ">YouTube channel</url>.)
+    </p>
+
+    <p>
+      There are many of us in this class, coming from many different backgrounds and situations.
+      I want my classroom to be as inclusive as possible.
+      If the <q>default settings</q> for the class don't work for you,
+      please don't hesitate to ask for accommodation.
+    </p>
+    
+    <p>
+      As usual, everything you need to know for the course will flow through our
+      <url href="https://moodle.uleth.ca" visual="moodle.uleth.ca">Moodle</url> learning management system.
+      Make sure you check in regularly to keep on top of what's happening in the course.
+    </p>
+    
+    <p>
+      Don't hesitate to reach out if you have questions.
+      I'll do my best to answer all of your course-related questions as quickly as possible.
+      If you have questions that are not related to the course,
+      you can ask those too, and I'll try to answer, or to direct you to someone who can.
+    </p>
+
+    <p>
+      There's some
+      <url href="https://www.uleth.ca/services-for-students/what-do-i-do-if" visual="www.uleth.ca/services-for-students/what-do-i-do-if">great general advice for first year students</url>
+      on the U of L website, including links to Academic Advising and advice on study skills from the Student Success Centre.
+      Other resources can be found on the University's
+      <url href="https://www.uleth.ca/services-for-students/health-safety" visual="www.uleth.ca/services-for-students/health-safety">Health and Safety website</url>.
+    </p>
+  </paragraphs>
+</section>

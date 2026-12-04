@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<section xml:id="section-schedule">
+      <title>Course schedule</title>
+        <p>
+          I will attempt to follow the schedule below,
+          bearing in mind that some adjustments are always needed
+          Numbers below refer to textbook sections.
+        </p>
+
+        <p>
+          In the table below, <q>IC</q> refers to an in-class assignment,
+          and <q>CQ</q> refers to a concept quiz.
+          There is a reading assignment due every Monday at 11:55 pm,
+          beginning September 14th.
+          There is a homework assignment due every Saturday at 11:55 pm,
+          beginning September 19th.
+          (There are no assignments due during the Fall break.)
+        </p>
+
+        <table xml:id="table-schedule">
+          <title>Schedule for Fall 2026</title>
+          <tabular>
+            <col width="25%"/>
+            <col width="25%"/>
+            <col width="25%"/>
+            <col width="25%"/>
+            <row bottom="major" header="yes">
+              <cell>Tuesday</cell><cell>Wednesday</cell><cell>Thursday</cell><cell>Friday</cell>
+            </row>
+            <row valign="top" bottom="minor">
+              <cell></cell>
+              <cell>
+                <p>Sept. 9</p>
+                <p>1560B: intro, 1.1</p>
+                <p>Tut 1,2: Review</p>
+              </cell>
+              <cell>
+                <p>Sept. 10</p>
+                <p>1560A: intro, 1.1</p>
+                <p>Tut 3,4: Review</p>
+              </cell>
+              <cell>
+                <p>Sept. 11</p>
+                <p>1560B: 1.3, IC<nbsp/>1</p>
+              </cell>
+            </row>
+            <row valign="top" bottom="minor">
+              <cell>
+                <p>Sept. 15</p>
+                <p>1560A: 1.3, IC<nbsp/>1</p>
+              </cell>
+              <cell>
+                <p>Sept. 16</p>
+                <p>1560B: 1.4, 1.5, IC<nbsp/>2</p>
+                <p>Tut 1,2: 1.1, 1.3</p>
+              </cell>
+              <cell>
+                <p>Sept. 17</p>
+                <p>1560A: 1.4, 1.5, IC<nbsp/>2</p>
+                <p>Tut 3,4: 1.1, 1.3</p>
+              </cell>
+              <cell>
+                <p>Sept. 18</p>
+                <p>1560B: 1.6, CQ<nbsp/>1</p>
+              </cell>
+            </row>
+            <row valign="top" bottom="minor">
+              <cell>
+                <p>Sept. 22</p>
+                <p>1560A: 1.6, CQ<nbsp/>1</p>
+              </cell>
+              <cell>
+                <p>Sept. 23</p>
+                <p>1560B: 2.1, IC<nbsp/>3</p>
+                <p>Tut 1,2: 1.4-1.6</p>
+              </cell>
+              <cell>
+                <p>Sept. 24</p>
+                <p>1560A: 2.1, IC<nbsp/>3</p>
+                <p>Tut 3,4: 1.4-1.6</p>
+              </cell>
+              <cell>
+                <p>Sept. 25</p>
+                <p>1560B: 2.3, IC<nbsp/>4</p>
+              </cell>
+            </row>
+            <row valign="top" bottom="minor">
+              <cell>
+                <p>Sept. 29</p>
+                <p>1560A: 2.3, IC<nbsp/>4</p>
+              </cell>
+              <cell>
+                <p>Sept. 30</p>
+                <p>No class</p>
+                <p>No tutorial</p>
+              </cell>
+              <cell>
+                <p>Oct. 1</p>
+                <p>1560A: Test 1</p>
+                <p>No tutorial</p>
+              </cell>
+              <cell>
+                <p>Oct. 2</p>
+                <p>1560B: Test 1</p>
+              </cell>
+            </row>
+            <row valign="top" bottom="minor">
+              <cell>
+                <p>Oct. 6</p>
+                <p>1560A: 2.4, CQ<nbsp/>2</p>
+              </cell>
+              <cell>
+                <p>Oct. 7</p>
+                <p>1560B: 2.4, CQ<nbsp/>2</p>
+                <p>Tut 1,2: 2.1, 2.3</p>
+              </cell>
+              <cell>
+                <p>Oct. 8</p>
+                <p>1560A: 2.5, IC<nbsp/>5</p>
+                <p>Tut 3,4: 2.1, 2.3</p>
+              </cell>
+              <cell>
+                <p>Oct. 9</p>
+                <p>1560B: 2.5, IC<nbsp/>5</p>
+              </cell>
+            </row>
+            <row valign="top" bottom="minor">
+              <cell>
+                <p>Oct. 13</p>
+                <p>1560A: 2.6, IC<nbsp/>6</p>
+              </cell>
+              <cell>
+                <p>Oct. 14</p>
+                <p>1560B: 2.6, IC<nbsp/>6</p>
+                <p>Tut 1,2: 2.4, 2.5</p>
+              </cell>
+              <cell>
+                <p>Oct. 15</p>
+                <p>1560A: 2.7, CQ<nbsp/>3</p>
+                <p>Tut 3,4: 2.4, 2.5</p>
+              </cell>
+              <cell>
+                <p>Oct. 16</p>
+                <p>1560B: 2.7, CQ<nbsp/>3</p>
+              </cell>
+            </row>
+            <row valign="top" bottom="minor">
+              <cell>
+                <p>Oct. 20</p>
+                <p>1560A: 3.1, IC<nbsp/>7</p>
+              </cell>
+              <cell>
+                <p>Oct. 21</p>
+                <p>1560B: 3.1, IC<nbsp/>7</p>
+                <p>Tut 1,2: 2.6, 2.7</p>
+              </cell>
+              <cell>
+                <p>Oct. 22</p>
+                <p>1560A: 3.3, 3.4, IC<nbsp/>8</p>
+                <p>Tut 3,4: 2.6, 2.7</p>
+              </cell>
+              <cell>
+                <p>Oct. 23</p>
+                <p>1560B: 3.3, 3.4, IC<nbsp/>8</p>
+              </cell>
+            </row>
+            <row valign="top" bottom="minor">
+              <cell>
+                <p>Oct. 27</p>
+                <p>1560A: Test 2</p>
+              </cell>
+              <cell>
+                <p>Oct. 28</p>
+                <p>1560B: Test 2</p>
+                <p>Tut 1,2: 3.1, 3.3, 3.4</p>
+              </cell>
+              <cell>
+                <p>Oct. 29</p>
+                <p>1560A: 4.2, CQ<nbsp/>4</p>
+                <p>Tut 3,4: 3.1, 3.3, 3.4</p>
+              </cell>
+              <cell>
+                <p>Oct. 30</p>
+                <p>1560B: 4.2, CQ<nbsp/>4</p>
+              </cell>
+            </row>
+            <row valign="top" bottom="minor">
+              <cell>
+                <p>Nov. 3</p>
+                <p>1560A: 4.3, IC<nbsp/>9</p>
+              </cell>
+              <cell>
+                <p>Nov. 4</p>
+                <p>1560B: 4.3, IC<nbsp/>9</p>
+                <p>Tut 1,2: 4.2, 4.3</p>
+              </cell>
+              <cell>
+                <p>Nov. 5</p>
+                <p>1560A: 4.4, IC<nbsp/>10</p>
+                <p>Tut 3,4: 4.2, 4.3</p>
+              </cell>
+              <cell>
+                <p>Nov. 6</p>
+                <p>1560B: 4.4, IC<nbsp/>10</p>
+              </cell>
+            </row>
+            <row valign="top" bottom="minor">
+              <cell>
+                <p>Nov. 17</p>
+                <p>1560A: 4.5, CQ<nbsp/>5</p>
+              </cell>
+              <cell>
+                <p>Nov. 18</p>
+                <p>1560B: 4.5, CQ<nbsp/>5</p>
+                <p>Tut 1,2: 4.4, 4.5</p>
+              </cell>
+              <cell>
+                <p>Nov. 19</p>
+                <p>1560A: 5.1, IC<nbsp/>11</p>
+                <p>Tut 3,4: 4.4, 4.5</p>
+              </cell>
+              <cell>
+                <p>Nov. 20</p>
+                <p>1560B: 5.1, IC<nbsp/>11</p>
+              </cell>
+            </row>
+            <row valign="top" bottom="minor">
+              <cell>
+                <p>Nov. 24</p>
+                <p>1560A: Test 3</p>
+              </cell>
+              <cell>
+                <p>Nov. 25</p>
+                <p>1560B: Test 3</p>
+                <p>Tut 1,2: 5.1</p>
+              </cell>
+              <cell>
+                <p>Nov. 26</p>
+                <p>1560A: 5.2, IC<nbsp/>12</p>
+                <p>Tut 3,4: 5.1</p>
+              </cell>
+              <cell>
+                <p>Nov. 27</p>
+                <p>1560B: 5.2, IC<nbsp/>12</p>
+              </cell>
+            </row>
+            <row valign="top" bottom="minor">
+              <cell>
+                <p>Dec. 1</p>
+                <p>1560A: 5.3, CQ<nbsp/>6</p>
+              </cell>
+              <cell>
+                <p>Dec. 2</p>
+                <p>1560B: 5.3, CQ<nbsp/>6</p>
+                <p>Tut 1,2: 5.2, 5.3</p>
+              </cell>
+              <cell>
+                <p>Dec. 3</p>
+                <p>1560A: 5.4, IC<nbsp/>13</p>
+                <p>Tut 3,4: 5.2, 5.3</p>
+              </cell>
+              <cell>
+                <p>Dec. 4</p>
+                <p>1560B: 5.4, IC<nbsp/>13</p>
+              </cell>
+            </row>
+            <row valign="top" bottom="minor">
+              <cell>
+                <p>Dec. 8</p>
+                <p>1560A: 6.1</p>
+              </cell>
+              <cell>
+                <p>Dec. 9</p>
+                <p>1560B: 6.1</p>
+              </cell>
+              <cell>
+              </cell>
+              <cell>
+              </cell>
+            </row>
+          </tabular>
+        </table>
+    </section>

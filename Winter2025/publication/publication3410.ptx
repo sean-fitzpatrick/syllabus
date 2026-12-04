@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<publication>
+  <!-- directories are relative to the main source PreTeXt file -->
+  <source>
+    <directories external="../assets" generated="../generated-assets"/>
+    <version include="3410"/>
+  </source>
+  <latex>
+    <page>
+      <geometry>letterpaper,total={420pt,9in}</geometry>
+    </page>
+  </latex>
+</publication>

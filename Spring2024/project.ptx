@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<project ptx-version="2">
+  <targets>
+    <target name="3410web" format="html" source="3410syllabus.ptx" output-dir="Math3410"/>
+    <target name="3410print" format="pdf" source="3410syllabus.ptx" output-dir="Math3410"/>
+    <target name="3200web" format="html" source="3200syllabus.ptx" output-dir="Math3200"/>
+    <target name="3200print" format="pdf" source="3200syllabus.ptx" output-dir="Math3200"/>
+  </targets>
+</project>

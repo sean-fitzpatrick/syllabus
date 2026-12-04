@@ -1,0 +1,767 @@
+%********************************************%
+%*       Generated from PreTeXt source      *%
+%*       on 2021-04-27T13:16:29-06:00       *%
+%*   A recent stable commit (2020-08-09):   *%
+%* 98f21740783f166a773df4dc83cab5293ab63a4a *%
+%*                                          *%
+%*         https://pretextbook.org          *%
+%*                                          *%
+%********************************************%
+%% We elect to always write snapshot output into <job>.dep file
+\RequirePackage{snapshot}
+\documentclass[oneside,10pt,]{article}
+%% Custom Preamble Entries, early (use latex.preamble.early)
+%% Default LaTeX packages
+%%   1.  always employed (or nearly so) for some purpose, or
+%%   2.  a stylewriter may assume their presence
+\usepackage{geometry}
+%% Some aspects of the preamble are conditional,
+%% the LaTeX engine is one such determinant
+\usepackage{ifthen}
+%% etoolbox has a variety of modern conveniences
+\usepackage{etoolbox}
+\usepackage{ifxetex,ifluatex}
+%% Raster graphics inclusion
+\usepackage{graphicx}
+%% Color support, xcolor package
+%% Always loaded, for: add/delete text, author tools
+%% Here, since tcolorbox loads tikz, and tikz loads xcolor
+\PassOptionsToPackage{usenames,dvipsnames,svgnames,table}{xcolor}
+\usepackage{xcolor}
+%% begin: defined colors, via xcolor package, for styling
+%% end: defined colors, via xcolor package, for styling
+%% Colored boxes, and much more, though mostly styling
+%% skins library provides "enhanced" skin, employing tikzpicture
+%% boxes may be configured as "breakable" or "unbreakable"
+%% "raster" controls grids of boxes, aka side-by-side
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+\tcbuselibrary{breakable}
+\tcbuselibrary{raster}
+%% We load some "stock" tcolorbox styles that we use a lot
+%% Placement here is provisional, there will be some color work also
+%% First, black on white, no border, transparent, but no assumption about titles
+\tcbset{ bwminimalstyle/.style={size=minimal, boxrule=-0.3pt, frame empty,
+colback=white, colbacktitle=white, coltitle=black, opacityfill=0.0} }
+%% Second, bold title, run-in to text/paragraph/heading
+%% Space afterwards will be controlled by environment,
+%% independent of constructions of the tcb title
+%% Places \blocktitlefont onto many block titles
+\tcbset{ runintitlestyle/.style={fonttitle=\blocktitlefont\upshape\bfseries, attach title to upper} }
+%% Spacing prior to each exercise, anywhere
+\tcbset{ exercisespacingstyle/.style={before skip={1.5ex plus 0.5ex}} }
+%% Spacing prior to each block
+\tcbset{ blockspacingstyle/.style={before skip={2.0ex plus 0.5ex}} }
+%% xparse allows the construction of more robust commands,
+%% this is a necessity for isolating styling and behavior
+%% The tcolorbox library of the same name loads the base library
+\tcbuselibrary{xparse}
+%% Hyperref should be here, but likes to be loaded late
+%%
+%% Inline math delimiters, \(, \), need to be robust
+%% 2016-01-31:  latexrelease.sty  supersedes  fixltx2e.sty
+%% If  latexrelease.sty  exists, bugfix is in kernel
+%% If not, bugfix is in  fixltx2e.sty
+%% See:  https://tug.org/TUGboat/tb36-3/tb114ltnews22.pdf
+%% and read "Fewer fragile commands" in distribution's  latexchanges.pdf
+\IfFileExists{latexrelease.sty}{}{\usepackage{fixltx2e}}
+%% Text height identically 9 inches, text width varies on point size
+%% See Bringhurst 2.1.1 on measure for recommendations
+%% 75 characters per line (count spaces, punctuation) is target
+%% which is the upper limit of Bringhurst's recommendations
+\geometry{letterpaper,total={380pt,9.0in}}
+%% Custom Page Layout Adjustments (use latex.geometry)
+%% This LaTeX file may be compiled with pdflatex, xelatex, or lualatex executables
+%% LuaTeX is not explicitly supported, but we do accept additions from knowledgeable users
+%% The conditional below provides  pdflatex  specific configuration last
+%% begin: engine-specific capabilities
+\ifthenelse{\boolean{xetex} \or \boolean{luatex}}{%
+%% begin: xelatex and lualatex-specific default configuration
+\ifxetex\usepackage{xltxtra}\fi
+%% realscripts is the only part of xltxtra relevant to lualatex 
+\ifluatex\usepackage{realscripts}\fi
+%% end:   xelatex and lualatex-specific default configuration
+}{
+%% begin: pdflatex-specific default configuration
+%% We assume a PreTeXt XML source file may have Unicode characters
+%% and so we ask LaTeX to parse a UTF-8 encoded file
+%% This may work well for accented characters in Western language,
+%% but not with Greek, Asian languages, etc.
+%% When this is not good enough, switch to the  xelatex  engine
+%% where Unicode is better supported (encouraged, even)
+\usepackage[utf8]{inputenc}
+%% end: pdflatex-specific default configuration
+}
+%% end:   engine-specific capabilities
+%%
+%% Fonts.  Conditional on LaTex engine employed.
+%% Default Text Font: The Latin Modern fonts are
+%% "enhanced versions of the [original TeX] Computer Modern fonts."
+%% We use them as the default text font for PreTeXt output.
+%% Automatic Font Control
+%% Portions of a document, are, or may, be affected by defined commands
+%% These are perhaps more flexible when using  xelatex  rather than  pdflatex
+%% The following definitions are meant to be re-defined in a style, using \renewcommand
+%% They are scoped when employed (in a TeX group), and so should not be defined with an argument
+\newcommand{\divisionfont}{\relax}
+\newcommand{\blocktitlefont}{\relax}
+\newcommand{\contentsfont}{\relax}
+\newcommand{\pagefont}{\relax}
+\newcommand{\tabularfont}{\relax}
+\newcommand{\xreffont}{\relax}
+\newcommand{\titlepagefont}{\relax}
+%%
+\ifthenelse{\boolean{xetex} \or \boolean{luatex}}{%
+%% begin: font setup and configuration for use with xelatex
+%% Generally, xelatex is necessary for non-Western fonts
+%% fontspec package provides extensive control of system fonts,
+%% meaning *.otf (OpenType), and apparently *.ttf (TrueType)
+%% that live *outside* your TeX/MF tree, and are controlled by your *system*
+%% (it is possible that a TeX distribution will place fonts in a system location)
+%%
+%% The fontspec package is the best vehicle for using different fonts in  xelatex
+%% So we load it always, no matter what a publisher or style might want
+%%
+\usepackage{fontspec}
+%%
+%% begin: xelatex main font ("font-xelatex-main" template)
+%% Latin Modern Roman is the default font for xelatex and so is loaded with a TU encoding
+%% *in the format* so we can't touch it, only perhaps adjust it later
+%% in one of two ways (then known by NFSS names such as "lmr")
+%% (1) via NFSS with font family names such as "lmr" and "lmss"
+%% (2) via fontspec with commands like \setmainfont{Latin Modern Roman}
+%% The latter requires the font to be known at the system-level by its font name,
+%% but will give access to OTF font features through optional arguments
+%% https://tex.stackexchange.com/questions/470008/
+%% where-and-how-does-fontspec-sty-specify-the-default-font-latin-modern-roman
+%% http://tex.stackexchange.com/questions/115321
+%% /how-to-optimize-latin-modern-font-with-xelatex
+%%
+%% end:   xelatex main font ("font-xelatex-main" template)
+%% begin: xelatex mono font ("font-xelatex-mono" template)
+%% (conditional on non-trivial uses being present in source)
+%% end:   xelatex mono font ("font-xelatex-mono" template)
+%% begin: xelatex font adjustments ("font-xelatex-style" template)
+%% end:   xelatex font adjustments ("font-xelatex-style" template)
+%%
+%% Extensive support for other languages
+\usepackage{polyglossia}
+%% Set main/default language based on pretext/@xml:lang value
+%% document language code is "en-US", US English
+%% usmax variant has extra hypenation
+\setmainlanguage[variant=usmax]{english}
+%% Enable secondary languages based on discovery of @xml:lang values
+%% Enable fonts/scripts based on discovery of @xml:lang values
+%% Western languages should be ably covered by Latin Modern Roman
+%% end:   font setup and configuration for use with xelatex
+}{%
+%% begin: font setup and configuration for use with pdflatex
+%% begin: pdflatex main font ("font-pdflatex-main" template)
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+%% end:   pdflatex main font ("font-pdflatex-main" template)
+%% begin: pdflatex mono font ("font-pdflatex-mono" template)
+%% (conditional on non-trivial uses being present in source)
+%% end:   pdflatex mono font ("font-pdflatex-mono" template)
+%% begin: pdflatex font adjustments ("font-pdflatex-style" template)
+%% end:   pdflatex font adjustments ("font-pdflatex-style" template)
+%% end:   font setup and configuration for use with pdflatex
+}
+%% Micromanage spacing, etc.  The named "microtype-options"
+%% template may be employed to fine-tune package behavior
+\usepackage{microtype}
+%% Symbols, align environment, commutative diagrams, bracket-matrix
+\usepackage{amsmath}
+\usepackage{amscd}
+\usepackage{amssymb}
+%% allow page breaks within display mathematics anywhere
+%% level 4 is maximally permissive
+%% this is exactly the opposite of AMSmath package philosophy
+%% there are per-display, and per-equation options to control this
+%% split, aligned, gathered, and alignedat are not affected
+\allowdisplaybreaks[4]
+%% allow more columns to a matrix
+%% can make this even bigger by overriding with  latex.preamble.late  processing option
+\setcounter{MaxMatrixCols}{30}
+%%
+%%
+%% Division Titles, and Page Headers/Footers
+%% titlesec package, loading "titleps" package cooperatively
+%% See code comments about the necessity and purpose of "explicit" option.
+%% The "newparttoc" option causes a consistent entry for parts in the ToC 
+%% file, but it is only effective if there is a \titleformat for \part.
+%% "pagestyles" loads the  titleps  package cooperatively.
+\usepackage[explicit, newparttoc, pagestyles]{titlesec}
+%% The companion titletoc package for the ToC.
+\usepackage{titletoc}
+%% begin: customizations of page styles via the modal "titleps-style" template
+%% Designed to use commands from the LaTeX "titleps" package
+\pagestyle{plain}
+%% end: customizations of page styles via the modal "titleps-style" template
+%%
+%% Create globally-available macros to be provided for style writers
+%% These are redefined for each occurence of each division
+\newcommand{\divisionnameptx}{\relax}%
+\newcommand{\titleptx}{\relax}%
+\newcommand{\subtitleptx}{\relax}%
+\newcommand{\shortitleptx}{\relax}%
+\newcommand{\authorsptx}{\relax}%
+\newcommand{\epigraphptx}{\relax}%
+%% Create environments for possible occurences of each division
+%% Environment for a PTX "section" at the level of a LaTeX "section"
+\NewDocumentEnvironment{sectionptx}{mmmmmm}
+{%
+\renewcommand{\divisionnameptx}{Section}%
+\renewcommand{\titleptx}{#1}%
+\renewcommand{\subtitleptx}{#2}%
+\renewcommand{\shortitleptx}{#3}%
+\renewcommand{\authorsptx}{#4}%
+\renewcommand{\epigraphptx}{#5}%
+\section[{#3}]{#1}%
+\label{#6}%
+}{}%
+%% Environment for a PTX "subsection" at the level of a LaTeX "subsection"
+\NewDocumentEnvironment{subsectionptx}{mmmmmm}
+{%
+\renewcommand{\divisionnameptx}{Subsection}%
+\renewcommand{\titleptx}{#1}%
+\renewcommand{\subtitleptx}{#2}%
+\renewcommand{\shortitleptx}{#3}%
+\renewcommand{\authorsptx}{#4}%
+\renewcommand{\epigraphptx}{#5}%
+\subsection[{#3}]{#1}%
+\label{#6}%
+}{}%
+%%
+%% Styles for six traditional LaTeX divisions
+\titleformat{\part}[display]
+{\divisionfont\Huge\bfseries\centering}{\divisionnameptx\space\thepart}{30pt}{\Huge#1}
+[{\Large\centering\authorsptx}]
+\titleformat{\chapter}[display]
+{\divisionfont\huge\bfseries}{\divisionnameptx\space\thechapter}{20pt}{\Huge#1}
+[{\Large\authorsptx}]
+\titleformat{name=\chapter,numberless}[display]
+{\divisionfont\huge\bfseries}{}{0pt}{#1}
+[{\Large\authorsptx}]
+\titlespacing*{\chapter}{0pt}{50pt}{40pt}
+\titleformat{\section}[hang]
+{\divisionfont\Large\bfseries}{\thesection}{1ex}{#1}
+[{\large\authorsptx}]
+\titleformat{name=\section,numberless}[block]
+{\divisionfont\Large\bfseries}{}{0pt}{#1}
+[{\large\authorsptx}]
+\titlespacing*{\section}{0pt}{3.5ex plus 1ex minus .2ex}{2.3ex plus .2ex}
+\titleformat{\subsection}[hang]
+{\divisionfont\large\bfseries}{\thesubsection}{1ex}{#1}
+[{\normalsize\authorsptx}]
+\titleformat{name=\subsection,numberless}[block]
+{\divisionfont\large\bfseries}{}{0pt}{#1}
+[{\normalsize\authorsptx}]
+\titlespacing*{\subsection}{0pt}{3.25ex plus 1ex minus .2ex}{1.5ex plus .2ex}
+\titleformat{\subsubsection}[hang]
+{\divisionfont\normalsize\bfseries}{\thesubsubsection}{1em}{#1}
+[{\small\authorsptx}]
+\titleformat{name=\subsubsection,numberless}[block]
+{\divisionfont\normalsize\bfseries}{}{0pt}{#1}
+[{\normalsize\authorsptx}]
+\titlespacing*{\subsubsection}{0pt}{3.25ex plus 1ex minus .2ex}{1.5ex plus .2ex}
+\titleformat{\paragraph}[hang]
+{\divisionfont\normalsize\bfseries}{\theparagraph}{1em}{#1}
+[{\small\authorsptx}]
+\titleformat{name=\paragraph,numberless}[block]
+{\divisionfont\normalsize\bfseries}{}{0pt}{#1}
+[{\normalsize\authorsptx}]
+\titlespacing*{\paragraph}{0pt}{3.25ex plus 1ex minus .2ex}{1.5em}
+%%
+%% Styles for five traditional LaTeX divisions
+\titlecontents{part}%
+[0pt]{\contentsmargin{0em}\addvspace{1pc}\contentsfont\bfseries}%
+{\Large\thecontentslabel\enspace}{\Large}%
+{}%
+[\addvspace{.5pc}]%
+\titlecontents{chapter}%
+[0pt]{\contentsmargin{0em}\addvspace{1pc}\contentsfont\bfseries}%
+{\large\thecontentslabel\enspace}{\large}%
+{\hfill\bfseries\thecontentspage}%
+[\addvspace{.5pc}]%
+\dottedcontents{section}[3.8em]{\contentsfont}{2.3em}{1pc}%
+\dottedcontents{subsection}[6.1em]{\contentsfont}{3.2em}{1pc}%
+\dottedcontents{subsubsection}[9.3em]{\contentsfont}{4.3em}{1pc}%
+%%
+%% Begin: Semantic Macros
+%% To preserve meaning in a LaTeX file
+%%
+%% \mono macro for content of "c", "cd", "tag", etc elements
+%% Also used automatically in other constructions
+%% Simply an alias for \texttt
+%% Always defined, even if there is no need, or if a specific tt font is not loaded
+\newcommand{\mono}[1]{\texttt{#1}}
+%%
+%% Following semantic macros are only defined here if their
+%% use is required only in this specific document
+%%
+%% Used to markup initialisms, text or titles
+\newcommand{\initialism}[1]{\textsc{\MakeLowercase{#1}}}
+\DeclareRobustCommand{\initialismintitle}[1]{\texorpdfstring{#1}{#1}}
+%% Used for warnings, typically bold and italic
+\newcommand{\alert}[1]{\textbf{\textit{#1}}}
+%% Used for inline definitions of terms
+\newcommand{\terminology}[1]{\textbf{#1}}
+%% Style of a title on a list item, for ordered and unordered lists
+%% Also "task" of exercise, PROJECT-LIKE, EXAMPLE-LIKE
+\newcommand{\lititle}[1]{{\slshape#1}}
+%% End: Semantic Macros
+%% Localize LaTeX supplied names (possibly none)
+\renewcommand*{\abstractname}{Abstract}
+%% For improved tables
+\usepackage{array}
+%% Some extra height on each row is desirable, especially with horizontal rules
+%% Increment determined experimentally
+\setlength{\extrarowheight}{0.2ex}
+%% Define variable thickness horizontal rules, full and partial
+%% Thicknesses are 0.03, 0.05, 0.08 in the  booktabs  package
+\newcommand{\hrulethin}  {\noalign{\hrule height 0.04em}}
+\newcommand{\hrulemedium}{\noalign{\hrule height 0.07em}}
+\newcommand{\hrulethick} {\noalign{\hrule height 0.11em}}
+%% We preserve a copy of the \setlength package before other
+%% packages (extpfeil) get a chance to load packages that redefine it
+\let\oldsetlength\setlength
+\newlength{\Oldarrayrulewidth}
+\newcommand{\crulethin}[1]%
+{\noalign{\global\oldsetlength{\Oldarrayrulewidth}{\arrayrulewidth}}%
+\noalign{\global\oldsetlength{\arrayrulewidth}{0.04em}}\cline{#1}%
+\noalign{\global\oldsetlength{\arrayrulewidth}{\Oldarrayrulewidth}}}%
+\newcommand{\crulemedium}[1]%
+{\noalign{\global\oldsetlength{\Oldarrayrulewidth}{\arrayrulewidth}}%
+\noalign{\global\oldsetlength{\arrayrulewidth}{0.07em}}\cline{#1}%
+\noalign{\global\oldsetlength{\arrayrulewidth}{\Oldarrayrulewidth}}}
+\newcommand{\crulethick}[1]%
+{\noalign{\global\oldsetlength{\Oldarrayrulewidth}{\arrayrulewidth}}%
+\noalign{\global\oldsetlength{\arrayrulewidth}{0.11em}}\cline{#1}%
+\noalign{\global\oldsetlength{\arrayrulewidth}{\Oldarrayrulewidth}}}
+%% Single letter column specifiers defined via array package
+\newcolumntype{A}{!{\vrule width 0.04em}}
+\newcolumntype{B}{!{\vrule width 0.07em}}
+\newcolumntype{C}{!{\vrule width 0.11em}}
+%% tcolorbox to place tabular outside of a sidebyside
+\tcbset{ tabularboxstyle/.style={bwminimalstyle,} }
+\newtcolorbox{tabularbox}[3]{tabularboxstyle, left skip=#1\linewidth, width=#2\linewidth,}
+%% More flexible list management, esp. for references
+%% But also for specifying labels (i.e. custom order) on nested lists
+\usepackage{enumitem}
+%% hyperref driver does not need to be specified, it will be detected
+%% Footnote marks in tcolorbox have broken linking under
+%% hyperref, so it is necessary to turn off all linking
+%% It *must* be given as a package option, not with \hypersetup
+\usepackage[hyperfootnotes=false]{hyperref}
+%% configure hyperref's  \url  to match listings' inline verbatim
+\renewcommand\UrlFont{\small\ttfamily}
+%% Hyperlinking active in electronic PDFs, all links solid and blue
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,filecolor=blue,urlcolor=blue}
+\hypersetup{pdftitle={Math 2090 Course Outline}}
+%% If you manually remove hyperref, leave in this next command
+%% This will allow LaTeX compilation, employing this no-op command
+\providecommand\phantomsection{}
+%% Division Numbering: Chapters, Sections, Subsections, etc
+%% Division numbers may be turned off at some level ("depth")
+%% A section *always* has depth 1, contrary to us counting from the document root
+%% The latex default is 3.  If a larger number is present here, then
+%% removing this command may make some cross-references ambiguous
+%% The precursor variable $numbering-maxlevel is checked for consistency in the common XSL file
+\setcounter{secnumdepth}{3}
+%%
+%% AMS "proof" environment is no longer used, but we leave previously
+%% implemented \qedhere in place, should the LaTeX be recycled
+\newcommand{\qedhere}{\relax}
+%%
+%% A faux tcolorbox whose only purpose is to provide common numbering
+%% facilities for most blocks (possibly not projects, 2D displays)
+%% Controlled by  numbering.theorems.level  processing parameter
+\newtcolorbox[auto counter, number within=section]{block}{}
+%%
+%% This document is set to number PROJECT-LIKE on a separate numbering scheme
+%% So, a faux tcolorbox whose only purpose is to provide this numbering
+%% Controlled by  numbering.projects.level  processing parameter
+\newtcolorbox[auto counter, number within=section]{project-distinct}{}
+%% A faux tcolorbox whose only purpose is to provide common numbering
+%% facilities for 2D displays which are subnumbered as part of a "sidebyside"
+\makeatletter
+\newtcolorbox[auto counter, number within=tcb@cnt@block, number freestyle={\noexpand\thetcb@cnt@block(\noexpand\alph{\tcbcounter})}]{subdisplay}{}
+\makeatother
+%%
+%% tcolorbox, with styles, for FIGURE-LIKE
+%%
+%% tableptx: 2-D display structure
+\tcbset{ tableptxstyle/.style={bwminimalstyle, middle=1ex, blockspacingstyle, coltitle=black, bottomtitle=2ex, titlerule=-0.3pt, fonttitle=\blocktitlefont} }
+\newtcolorbox[use counter from=block]{tableptx}[3]{title={{\textbf{Table~\thetcbcounter}\space#1}}, phantomlabel={#2}, unbreakable, parbox=false, tableptxstyle, }
+%% listptx: 2-D display structure
+\tcbset{ listptxstyle/.style={middle=1ex, blockspacingstyle, colback=white, colbacktitle=white, coltitle=black, colframe=black, titlerule=-0.3pt, toprule at break=-0.3pt, bottomrule at break=-0.3pt, sharp corners, fonttitle=\blocktitlefont} }
+\newtcolorbox[use counter from=block]{listptx}[3]{title={{\textbf{List~\thetcbcounter}\space#1}}, phantomlabel={#2}, breakable, parbox=false, listptxstyle, }
+%%
+%% xparse environments for introductions and conclusions of divisions
+%%
+%% introduction: in a structured division
+\NewDocumentEnvironment{introduction}{m}
+{\notblank{#1}{\noindent\textbf{#1}\space}{}}{\par\medskip}
+%%
+%% tcolorbox, with styles, for miscellaneous environments
+%%
+%% paragraphs: the terminal, pseudo-division
+%% We use the lowest LaTeX traditional division
+\titleformat{\subparagraph}[runin]{\normalfont\normalsize\bfseries}{\thesubparagraph}{1em}{#1}
+\titlespacing*{\subparagraph}{0pt}{3.25ex plus 1ex minus .2ex}{1em}
+\NewDocumentEnvironment{paragraphs}{mm}
+{\subparagraph*{#1}\hypertarget{#2}{}}{}
+%% If tikz has been loaded, replace ampersand with \amp macro
+%% Custom Preamble Entries, late (use latex.preamble.late)
+%% Begin: Author-provided packages
+%% (From  docinfo/latex-preamble/package  elements)
+%% End: Author-provided packages
+%% Begin: Author-provided macros
+%% (From  docinfo/macros  element)
+%% Plus three from MBX for XML characters
+
+\newcommand{\lt}{<}
+\newcommand{\gt}{>}
+\newcommand{\amp}{&}
+%% End: Author-provided macros
+%% Title page information for article
+\title{Math 2090 Course Outline}
+\author{Sean Fitzpatrick\\
+University of Lethbridge
+}
+\date{Summer 2021}
+\begin{document}
+%% Target for xref to top-level element is document start
+\hypertarget{x:article:number-systems-syllabus}{}
+\maketitle
+\thispagestyle{empty}
+\begin{abstract}
+This is a math course for students who wouldn't otherwise take a math course. In particular, it is meant for anyone whose past relationship with math was less than ideal, and who wants to get on better terms with the subject. It is intended in particular for Education students who anticipate a career as an elementary school teacher. Whatever your major, you'll find yourself some day in a room full of ten year olds, trying to get them excited about fractions. Our goal in this course is to help ease any anxieties you may have, to ensure that those anxieties don't get passed along to the kids in your classroom.%
+\end{abstract}
+%
+%
+\typeout{************************************************}
+\typeout{Section 1 Introduction to Math 2090}
+\typeout{************************************************}
+%
+\begin{sectionptx}{Introduction to Math 2090}{}{Introduction to Math 2090}{}{}{x:section:section-introduction}
+\begin{introduction}{}%
+Welcome to Math 2090, Number Systems. This course is intended for students who do not have a strong background in mathematics, and who typically will take no other courses in mathematics at the university level. Most students who take the course are in Education, and thinking about teaching at the elementary level. Because of this, education-related themes will appear throughout the course.%
+\par
+There are many of us in this class, coming from many different backgrounds and situations. If the ``default settings'' for the class don't work for you, please don't hesitate to ask for accommodation. Not everyone has reliable high speed internet. Not everyone is able to attend scheduled classes without work\slash{}family\slash{}life getting in the way. But everyone deserves a fulfilling, enjoyable learning experience in each class.%
+\par
+We begin with some introductions: to the university, to the staff, and to the course.%
+\end{introduction}%
+%
+%
+\typeout{************************************************}
+\typeout{Subsection 1.1 Welcome to the University of Lethbridge}
+\typeout{************************************************}
+%
+\begin{subsectionptx}{Welcome to the University of Lethbridge}{}{Welcome to the University of Lethbridge}{}{}{x:subsection:subsec-welcome}
+Oki, and welcome to the University of Lethbridge. Our University’s Blackfoot name is Iniskim, meaning Sacred Buffalo Stone. The University of Lethbridge acknowledges and deeply appreciates the Siksikaitsitapii peoples’ connection to their traditional territory. We, as people living and benefiting from Blackfoot Confederacy traditional territory, honour the traditions of people who have cared for this land since time immemorial. We recognize the diverse population of Aboriginal peoples who attend the University of Lethbridge and the contributions these Aboriginal peoples have made in shaping and strengthening the University community in the past, present, and in the future.%
+\par
+Everything you need to know for the course will flow through our \href{https://moodle.uleth.ca}{Moodle} learning management system. Make sure you check in regularly to keep on top of what's happening in the course. (Possibly the hardest part of learning online is keeping track of deadlines.)%
+\par
+Don't hesitate to reach out if you have questions. I'll do my best to answer all of your course-related questions as quickly as possible. If you have questions that are not related to the course, you can ask those too, and I'll try to answer, or to direct you to someone who can. Some resources can be found on the University's \href{https://www.uleth.ca/services-for-students/health-safety}{Health and Safety website}.%
+\end{subsectionptx}
+%
+%
+\typeout{************************************************}
+\typeout{Subsection 1.2 Course staff and contact information}
+\typeout{************************************************}
+%
+\begin{subsectionptx}{Course staff and contact information}{}{Course staff and contact information}{}{}{x:subsection:subsec-staff}
+Math 2090 is running for Summer 2021 as a blended course. We will meet twice each week. Officially there is a ``lecture'' and a ``tutorial'' but the distinction between the two may often be blurred. Classes run every Tuesday and Thursday, beginning on Tuesday, May 4th, and ending on Thursday, June 10th.%
+\par
+My name is \href{http://www.cs.uleth.ca/\~fitzpat}{Sean Fitzpatrick}. I can be reached via email at \href{mailto:sean.fitzpatrick@uleth.ca}{sean.fitzpatrick@uleth.ca}.%
+\par
+\alert{Office hours:} I'll do my best to arrive a few minutes early for class. If you do too, that's a great time to get in some questions (or attempt to influence the content of that day's lesson). Individual office hour appointments can be booked using \terminology{Calendly}. Details for this will be provided on Moodle, once I've met with you, and figured out what times work best for everyone.%
+\end{subsectionptx}
+%
+%
+\typeout{************************************************}
+\typeout{Subsection 1.3 Course description}
+\typeout{************************************************}
+%
+\begin{subsectionptx}{Course description}{}{Course description}{}{}{x:subsection:subsec-course-description}
+This course was originally developed by Shelly Wismath (now Dean of Liberal Education) as a course for future elementary school teachers. The topics have varied from year to year, but some themes have persisted:%
+\begin{itemize}[label=\textbullet]
+\item{}A look at how numbers are represented in different historical and cultural contexts.%
+\item{}Hands-on work with different types of arithmetic, including numbers in bases other than 10, and modular (``clock'') arithmetic.%
+\item{}Fundamentals of arithmetic, including rules of algebra, fractions, and prime numbers.%
+\item{}Some simple (but real) applications.%
+\end{itemize}
+%
+\par
+We will look at each of these topics. We will also discuss the Alberta Education curriculum for mathematics in K-6 (some version of it), and we will spend time talking about how to make mathematics a more inclusive and welcoming space.%
+\par
+To the extent this is possible online, we will try to make a lot of the learning hands-on, and in groups.%
+\end{subsectionptx}
+%
+%
+\typeout{************************************************}
+\typeout{Subsection 1.4 Course structure}
+\typeout{************************************************}
+%
+\begin{subsectionptx}{Course structure}{}{Course structure}{}{}{x:subsection:pars-online}
+The course is set up with synchronous meetings (via Zoom) every Tuesday and Thursday morning. Class meetings will be used primarily for discussion and activities. I will try to minimize the amount of time I spend presenting content, although there will always be opportunities to ask for clarification and examples.%
+\par
+I hope that you can all make it to these meetings. It's also understandable if you can't. Bad internet. Bosses who don't understand that online classes still have, well, classes. Maybe you have to share your computer with your little brother. Maybe travel restrictions mean that when class meets, it's 2 am where you are.%
+\par
+I'll do my best to also support asynchronous learning when needed. Lots can be done on your own time, even if you do make it to class. In class discussion will be supplemented by online discussion forums. (There will be a lot of that, actually.) Assessments like assignments, quizzes, and presentations are meant to be done in class, and done in groups. If we have three or more students who would prefer the option of doing the course asynchronously, I will work with you to figure out how you can do the in class work out of class.%
+\par
+In \hyperref[x:subsection:subsec-grading]{Subsection~{\xreffont\ref{x:subsection:subsec-grading}}} you're going to see that there are lots of pieces to your grade. And yes, most of them have deadlines. But don't worry! Most of those pieces are small: designed to be done in class, or to take up no more than an hour or so of your time. Learning any kind of math is a marathon, not a sprint. So I'm giving you a little bit to do every day. Keep at it, and you'll do well. (Also, many deadlines are flexible, so don't hesitate to ask if you need more time.)%
+\end{subsectionptx}
+\end{sectionptx}
+%
+%
+\typeout{************************************************}
+\typeout{Section 2 Essential course information}
+\typeout{************************************************}
+%
+\begin{sectionptx}{Essential course information}{}{Essential course information}{}{}{x:section:sec-essentials}
+\begin{introduction}{}%
+This section covers essential course information, including the meeting times, textbook, and grading scheme.%
+\end{introduction}%
+%
+%
+\typeout{************************************************}
+\typeout{Subsection 2.1 Course website}
+\typeout{************************************************}
+%
+\begin{subsectionptx}{Course website}{}{Course website}{}{}{x:subsection:subsec-website}
+The primary course website is \href{https://moodle.uleth.ca}{Moodle}. On Moodle, you can expect to find:%
+\par
+%
+\begin{enumerate}
+\item{}Links to important resources, like this syllabus, and the textbook.%
+\item{}Links to key course activities, like discussion forums.%
+\item{}Details about your grades and assessments.%
+\item{}A daily topics schedule. (Usually this would be a weekly schedule, but in summer session, a day is a week!)%
+\end{enumerate}
+%
+\par
+As you learn to navigate online learning (and as I learn how to guide you), the weekly topics schedules will be key to staying on top of your course material. Every week you can expect to receive details on readings, videos, homework, and assessments, as well as information on what will be taking place in class, and how to access those classes.%
+\end{subsectionptx}
+%
+%
+\typeout{************************************************}
+\typeout{Subsection 2.2 Scheduled classes}
+\typeout{************************************************}
+%
+\begin{subsectionptx}{Scheduled classes}{}{Scheduled classes}{}{}{x:subsection:subsec-meetings}
+We meet every Tuesday and Thursday, in three hour blocks. Three hours of uninterrupted Zoom sounds pretty awful, so I'll try to break things up a bit. Times below are suggestions and will probably vary considerably.%
+\par
+%
+\begin{itemize}[label=\textbullet]
+\item{}9:00 \textemdash{} 9:30: review of readings. (General class discussion)%
+\item{}9:30 \textemdash{} 10:00: a quick math lesson.%
+\item{}10:00 \textemdash{} 10:30: Q\&A, or coffee break, as needed.%
+\item{}10:30 \textemdash{} 11:00: presentations (sometimes by me, sometimes by you)%
+\item{}11:00 \textemdash{} 11:45: hands-on work (quizzes, assignments, etc.\@)%
+\end{itemize}
+%
+\par
+For the first couple of weeks, I'll provide the activities during the last part of class. (This is technically our ``tutorial'' portion.) Later in the term, I hope we will have some groups interested in taking the lead on some of these activities.%
+\end{subsectionptx}
+%
+%
+\typeout{************************************************}
+\typeout{Subsection 2.3 Course textbook}
+\typeout{************************************************}
+%
+\begin{subsectionptx}{Course textbook}{}{Course textbook}{}{}{x:subsection:sec-textbook}
+\href{https://lethbridge.verbacompare.com/comparison?id=144821}{Mathematics for Human Flourishing}, by Francis Su.%
+\par
+The primary textbook for the class is arguably not a textbook. It's not a free\slash{}open resource either, but in this case I'm willing to break with my usual policy, because it's an excellent book, and one that I think will give you a perspective on mathematics you haven't encountered before. You can expect to be asked to read (and report on) on chapter of Francis Su's book before each class.%
+\par
+The book should be available through the campus bookstore, but you can also find it in various formats (including e-book) through online retailers.%
+\par
+For mathematical content, we will refer to the book \href{http://pressbooks-dev.oer.hawaii.edu/math111/}{Mathematics for Elementary Teachers}, by Michelle Manes. This book \emph{is} a free \initialism{OER} textbook. You can access it online, and the bookstore will print you a copy if desired. (For most students, I think online access will be sufficient.)%
+\par
+Other resources will be provided on Moodle.%
+\end{subsectionptx}
+%
+%
+\typeout{************************************************}
+\typeout{Subsection 2.4 Grading scheme}
+\typeout{************************************************}
+%
+\begin{subsectionptx}{Grading scheme}{}{Grading scheme}{}{}{x:subsection:subsec-grading}
+Our assessment principles this year:%
+\par
+%
+\begin{itemize}[label=\textbullet]
+\item{}No big high stakes assessments: lots of little ones instead.%
+\item{}More concepts, and less rote computation. (That's what this course is about anyway.)%
+\item{}Classes (the synchronous part) will be used for work, not lecture. (Nobody wants to sit though a 3 hour Zoom lecture, including your instructor.)%
+\item{}Group work is good for you. (Even if you don't always like it!)%
+\item{}No single assessment should ever tank your grade, and you should be able to learn from your mistakes.%
+\end{itemize}
+%
+\par
+With that last point in mind, we will \alert{not} use weighted categories for grading. There are categories, yes. But grade items in any category will earn you points, and your grade will depend only on the total points acquired, and not the categories they come from. (This is a \emph{cumulative} grading scheme.)%
+\par
+Some activities, like presentations and papers, are one and done. For others, like quizzes and assignments, you'll have an opportunity to revise and resubmit your work once you've received feedback.%
+\par
+The various graded components of the course are explained below. At first it will seem like there's a lot to do! But most items are small, and many can be done during class time.%
+\par
+%
+\begin{description}
+\item[{Journal entries}]There will be a journal forum on Moodle, where you will be asked to write a short reflection after each class. Some days I may assign a topic, but most days you'll be free to reflect on whatever seems appropriate: what you thought of that day's class, the readings, what you liked (or didn't), what you found difficult, etc.%
+\item[{Discussion forums}]There will be two or three different forum types. One will be for discussion of the readings. Another will be for sharing of resources you found online. We may also have a third forum for asking about the math done in class.%
+\item[{Quizzes and Assignments}]These will cover the mathematical content in the course, and will be done in class. Assignments will be done in groups. Quizzes will be done individually, but there will also be an opportunity to discuss each quiz as a group. Any quiz or assignment can be revised and resubmitted for additional credit.%
+\item[{Presentations}]In the past, a highlight of Math 2090 was seeing students present on topics, and even lead activities. (Activities have included everything from worksheets to relay races!) For several of the topics we discuss, I will leave some of the details to students. One topic where we traditionally have students present is the K-6 curriculum.%
+\item[{Paper or project}]There is often room for one individual end-of-term paper or project. This could be a researched essay, or something practical or creative.%
+\item[{Final exam}]The final exam will cover the mathematical topics introduced during the course, but it's not as scary as it sounds. Many of you will be in a position where you don't need a particularly high exam score to earn the grade you want.%
+\end{description}
+%
+\begin{tableptx}{\textbf{List of point values for activities}}{x:table:table-points}{}%
+\centering%
+{\tabularfont%
+\begin{tabular}{lcc}
+Activity&Max point value (per item)&Max point value (total)\tabularnewline\hrulethin
+Forum posts&10&600\tabularnewline[0pt]
+Journal entries&15&180\tabularnewline[0pt]
+Quizzes&20&120\tabularnewline[0pt]
+Assignments&30&150\tabularnewline[0pt]
+Presentations&50&150\tabularnewline[0pt]
+Paper\slash{}Project&150&150\tabularnewline[0pt]
+Final exam&250&250
+\end{tabular}
+}%
+\end{tableptx}%
+\begin{tableptx}{\textbf{Conversion of points to letter grades}}{x:table:table-lettergrade}{}%
+\centering%
+{\tabularfont%
+\begin{tabular}{lllllllllll}\hrulethin
+A+&A&A-&B+&B&B-&C+&C&C-&D+&D\tabularnewline\hrulethin
+1500&1300&1200&1100&1000&950&900&850&800&750&700\tabularnewline\hrulethin
+\end{tabular}
+}%
+\end{tableptx}%
+\end{subsectionptx}
+\end{sectionptx}
+%
+%
+\typeout{************************************************}
+\typeout{Section 3 Technology elements}
+\typeout{************************************************}
+%
+\begin{sectionptx}{Technology elements}{}{Technology elements}{}{}{x:section:sec-technology}
+\begin{introduction}{}%
+To facilitate online teaching, our course will rely on several technological solutions. This section provides details on navigating the technology.%
+\end{introduction}%
+%
+%
+\typeout{************************************************}
+\typeout{Subsection 3.1 OneNote}
+\typeout{************************************************}
+%
+\begin{subsectionptx}{OneNote}{}{OneNote}{}{}{x:subsection:subsec-onenote}
+IT provides us with a OneNote \emph{class notebook}. This is a OneNote notebook that includes sections where I can share content with you (read only), as well as a personal section for each student (accessible only by you and me), and a \emph{collaboration space} that can be used for group work.%
+\par
+You will need to use your U of L account to sign into Office 365. Once you do, you can access our class notebook from a web browser, the desktop program, or the mobile app.%
+\par
+I will probably ask you to do your quizzes and assignments using OneNote. If you have a tablet device, it can be quite convenient to work directly in OneNote, but you can also import content from elsewhere. (This includes simply working on paper and pasting in a photograph of your work.)%
+\par
+For assignments, I will set each group up with a section in the collaboration space that only members of the group can access.%
+\end{subsectionptx}
+%
+%
+\typeout{************************************************}
+\typeout{Subsection 3.2 Crowdmark}
+\typeout{************************************************}
+%
+\begin{subsectionptx}{Crowdmark}{}{Crowdmark}{}{}{x:subsection:subsec-crowdmark}
+We may not need Crowdmark for this course. But just in case I'm wrong about this, here are some details. For ease of reference, I've placed \href{http://www.cs.uleth.ca/\~fitzpat/crowdmark.html}{advice for using Crowdmark} on a separate page.%
+\par
+Basic advice:%
+\begin{itemize}[label=\textbullet]
+\item{}Start each question on a clean sheet of paper.%
+\item{}Use a scanner, or a scanning app on your smartphone. PDF is best, but JPG and PNG files are also supported.%
+\item{}When you submit, make sure your pages are in order, and rotated correctly.%
+\end{itemize}
+%
+\end{subsectionptx}
+%
+%
+\typeout{************************************************}
+\typeout{Subsection 3.3 Zoom and other video}
+\typeout{************************************************}
+%
+\begin{subsectionptx}{Zoom and other video}{}{Zoom and other video}{}{}{x:subsection:subsec-zoom}
+Classes and tutorials will meet using Zoom. This is the officially supported meeting app for U of L classes, so you'll very quickly become familiar with (and tired of) Zoom.%
+\par
+We will \emph{not} use Zoom for ``content delivery''. This is the job of the textbook and the prerecorded videos. Those videos are embedded into the textbook, so you can watch them as you read. Alternatively, you can subscribe to \href{https://www.youtube.com/channel/UCNTQSJzbc90IjFJjlCIQpGQ}{my channel on YouTube}.%
+\begin{listptx}{\textbf{Zoom guidelines and etiquette}}{x:list:zoom-guidelines}{}%
+%
+\begin{itemize}[label=\textbullet]
+\item{}Sign on using your U of L email and your proper name. I'm hoping to be able to put you into ``breakout rooms'' using pre-assigned groups. This will not work if your name doesn't match what's on the class list.%
+\item{}Please \alert{do} mute your microphone when everyone is together in the main room. You can unmute if you want to ask a question.%
+\item{}Please \alert{don't} mute your microphone while in a breakout room. (With reasonable exceptions: some of you might be in noisy environments, such as a construction site, or a house with kids.)%
+\item{}About cameras. I will never require you to turn your camera on. Some of you may have very good reasons why you do not want to turn your camera on, and some of you may not even have a camera to turn on. But if you are willing to turn your camera on, it does help me, since I can use the visual cues you provide to tell if you understand what we're discussing.%
+\par
+When you are working with your group, in a breakout room, please consider turning on your camera, even if you otherwise don't. It makes it much easier to work as a group if you can see each other.%
+\end{itemize}
+\end{listptx}%
+\begin{listptx}{\textbf{Asking questions during class}}{x:list:zoom-questions}{}%
+%
+\begin{enumerate}
+\item{}Using the chat box in Zoom. This is probably most useful to quickly ask for clarification on something I just said.%
+\item{}Using your voice! There is a ``raise hand'' feature if you don't want to interrupt, but it's often perfectly reasonable to interrupt, especially if you notice me getting something wrong!%
+\end{enumerate}
+\end{listptx}%
+\begin{paragraphs}{Group work in Zoom.}{g:paragraphs:idp1}%
+During most Zoom sessions, you will be put into smaller breakout rooms to work on problems. Breakout rooms are not recorded, and I cannot actively monitor the breakout rooms \textemdash{} these are essentially private working sessions for your group. I \emph{do} have the ability to join a breakout room temporarily, but will only do so when invited. If you need my help during a breakout session, there is an ``Ask for help'' button you can use to get my attention.%
+\par
+You will be encouraged to use Microsoft OneNote to collaborate with your group. OneNote lets you type notes, insert photos, and use handwriting, if you have a touch-enabled device. Unlike the Zoom chat and whiteboard features, your OneNote notebook will remain available after class for you to refer to. See \hyperref[x:subsection:subsec-onenote]{Subsection~{\xreffont\ref{x:subsection:subsec-onenote}}} for more details.%
+\end{paragraphs}%
+\begin{paragraphs}{Recording.}{x:paragraphs:pars-recording}%
+First of all: I do not intend to record entire Zoom meetings. I will record parts of class where I am presenting an example or exercise. When I do, I will set up Zoom to record only me, and whatever I am presenting. Any videos I record will be uploaded to Moodle using the \terminology{YuJa} platform, and will not be shared outside of that system.%
+\par
+Please be aware that it is an \alert{academic offence} to record a class, or anyone in it, without prior authorization. If all members of a breakout room agree to having someone record your discussion, this is fine. When are in the ``main room'' of Zoom, recording is not permitted.%
+\end{paragraphs}%
+\end{subsectionptx}
+\end{sectionptx}
+%
+%
+\typeout{************************************************}
+\typeout{Section 4 Course policies (an FAQ)}
+\typeout{************************************************}
+%
+\begin{sectionptx}{Course policies (an FAQ)}{}{Course policies (an FAQ)}{}{}{x:section:sec-policies}
+This section deals with questions about accommodations, missed tests, and other exceptional (yet common) cases.%
+\par
+%
+\begin{enumerate}
+\item{}\lititle{Is there a class code of conduct?}\par%
+Yes. This class is designed to provide an inclusive space for all students, including those who have previously been made to feel like they don't belong in a math class. I expect everyone to treat their classmates with dignity and respect. I expect interactions during group work and in-class presentations to be mutually supportive, and never judgemental. In short, be kind.%
+\item{}\lititle{I don't think I can attend the classes regularly. Can I still take the course?}\par%
+Short answer: yes. I recognize that not all students have access to the same technology. If your home internet is unreliable, attending Zoom sessions could be a challenge. If you can't attend synchronous sessions, I will arrange alternatives for graded work done asynchronously. I will also try to connect you with other students in the same situation, so that you still have a group you can work with.%
+\item{}\lititle{What happens if I get sick?}\par%
+I'll do my best to be accommodating of any illness that interrupts your studies. There is no need to provide details of the illness. If you miss a week or more of work, please get in touch to make a plan for catching up. One of the biggest challenges in math is that once you fall behind, it's difficult to catch up on your own.%
+\item{}\lititle{What exactly does academic honesty mean?}\par%
+In short, that any work you represent as your own, is your own. Much of your work can be done in groups, but not all of it. Using online tools like GeoGebra and Desmos is great, and something you might want to use in your own classroom some day.%
+\par
+Use of these tools is acceptable, but take care that you are not overly reliant on them. What is not acceptable is having someone else do your work for you. This includes tutors, classmates, friends, family members, and online ``homework help'' sites. If someone else is doing your work for you, whether or not you're paying them, you are committing an academic offence.%
+\par
+Penalties for academic dishonesty are outlined in the \href{https://www.uleth.ca/policy/resources/student-discipline-policy-academic-offences-undergraduate-students}{Academic Calendar}. Depending on the severity of the offence, penalties for a first offence can range from a grade of zero on an assessment, to an F in the courses. Academic offences are also reported to the Dean of Arts \& Sciences. They keep a record of each offence, and students with multiple offences can be subject to supplementary discipline.%
+\item{}\lititle{I missed a test! What do I do? Do I get a zero?}\par%
+I will try to make alternate arrangements for any in class assessments you're unable to do in person. Just make sure you contact me \initialism{ASAP} to sort things out.%
+\item{}\lititle{Do I need a doctor's note?}\par%
+No. This wastes health care resources and your time. (That was my answer before the pandemic, and it's doubly so now.) Just email me to say you were sick. However, if you miss more than one test due to illness, we'll need to meet to discuss how to adjust your grade.%
+\item{}\lititle{I receive learning accommodations. What arrangements can I make?}\par%
+First, make sure that you have registered with the University's \href{https://www.uleth.ca/ross/accommodated-learning-centre}{Accommodated Learning Centre}. No need to let me know: they notify me of every student with accommodations.%
+\par
+Some accommodations will look a bit different this year, but exam accommodations such as extra time are still possible.%
+\par
+If there are any adjustments I can make to facilitate your learning, please do not hesitate to get in touch with me. All students deserve an equal opportunity to learn. Note that the \initialism{HTML} textbook is designed with accessibility in mind, and should work with screen readers. However, I regret that we have not had the time (or paid help) necessary to add elements such as alt-text descriptions for images. It's on the to-do list, but that list is long, and growing.%
+\item{}\lititle{Life intervened and I can't keep up this week. What do I do?}\par%
+Send me an email. Extensions are usually granted as long as they're granted ahead of time. Online homework extensions need to be in place before solutions become available. Book an appointment with me as soon as you feel like you're falling behind and I'll do my best to get you up to speed.%
+\end{enumerate}
+%
+\end{sectionptx}
+\end{document}

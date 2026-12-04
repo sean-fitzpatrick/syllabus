@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<project ptx-version="2">
+  <targets>
+    <target name="1560web" format="html" source="1560syllabus.ptx" publication="publication1560.ptx"/>
+    <target name="1560print" format="pdf" source="1560syllabus.ptx" publication="publication1560.ptx"/>
+    <target name="2565web" format="html" source="2565syllabus.ptx" publication="publication2565.ptx"/>
+    <target name="2565print" format="pdf" source="2565syllabus.ptx" publication="publication2565.ptx"/>
+    <target name="1560scorm" format="html" source="1560syllabus.ptx" publication="publication1560.ptx" compression="scorm"/>
+    <target name="2090web" format="html" source="2090syllabus.ptx" publication="publication2090.ptx"/>
+    <target name="2090print" format="pdf" source="2090syllabus.ptx" publication="publication2090.ptx"/>
+    <target name="3600web" format="html" source="3600syllabus.ptx" publication="publication3600.ptx"/>
+    <target name="3600print" format="pdf" source="3600syllabus.ptx" publication="publication3600.ptx"/>
+    <target name="3850web" format="html" source="3850syllabus.ptx" publication="publication3850.ptx"/>
+    <target name="3850print" format="pdf" source="3850syllabus.ptx" publication="publication3850.ptx"/>
+  </targets>
+</project>

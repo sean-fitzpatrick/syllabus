@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<pretext>
+
+  <docinfo>
+    <brandlogo url="http://www.uleth.ca/artsci/math-computer-science/" source="fiatlux.jpg" />
+    <!-- <initialism>M1560</initialism> -->
+  </docinfo>
+
+  <article xml:id="webwork-instructions">
+    <title>WeBWorK instructions for University of Lethbridge</title>
+
+    <p>
+      The way that you add WeBWorK links to your Moodle course has changed.
+      Moodle (like every other LMS) no longer allows a URL-based custom tool link
+      using the older LTI 1.1 protocol.
+    </p>
+
+    <p>
+      Our WeBWorK server has been updated to support the newer LTI 1.3 protocol.
+      This supports a lot of new features that weren't possible with LTI 1.1,
+      but since the goal here is to make sure you can continue with business as usual,
+      we won't explore those here.
+    </p>
+
+    <p>
+      The main thing to address is the fact that the way you add WeBWorK content to your course has changed.
+      Here are the new steps:
+      <ol>
+        <li>
+          <p>
+            Log into Moodle, and make a note of the course ID number for the course you're using with WeBWorK:
+          </p>
+
+          <image source="course-number.png">
+            <shortdescription>A Moodle URL in the address bar of a web browser, showing the course number at the end of the URL</shortdescription>
+          </image>
+        </li>
+        <li>
+          <p>
+            Now, log into the WeBWorK course you want to associate with your Moodle course.
+            Click on the Course Configuration link in the left-hand menu,
+            and then on the LTI tab, which should be the last tab on the right:
+          </p>
+
+          <image source="LTI-link.png">
+            <shortdescription>A WeBWorK course configuration page, showing the location of the LTI button</shortdescription>
+          </image>
+
+          <p>
+            In the <q>LMS Context ID</q> box, enter the number of your Moodle course from the previous step.
+            Note that if you want to create links for each of your WeBWorK assignments,
+            you should set the grade mode to <q>Homework</q> in the drop-down menu.
+            If you would rather have only one link, change the grade mode to <q>Course</q>.
+          </p>
+
+          <image source="enter-id.png">
+            <shortdescription>The WeBWorK LTI configuration page, showing the box where the course ID should be entered.</shortdescription>
+          </image>
+
+          <p>
+            Note that with the Homework grade mode, each assignment on WeBWorK will get its own entry in your Moodle gradebook.
+            With the Course grade mode, WeBWorK will only report a single aggregate score.
+            If you want to use both homework assignments and quizzes, you should choose the Homework grade mode.
+          </p>
+        </li>
+
+        <li>
+          <p>
+            Now, return to Moodle. (The next steps assume you have created at least one assignment in WeBWorK at this point.)
+            Turn editing on, and click one of the <q>Add an activity or resource</q> buttons.
+            From the menu of tools, click on the <q>All</q> tab (assuming the WeBWorK tool is not added to your favourites),
+            and select the <alert>WeBWorK 1.3</alert> tool. Note that the old WeBWorK tool is still there.
+            These instructions will also work with that tool, but using the newer 1.3 protocol is recommended.
+          </p>
+
+          <image source="tool-select.png">
+            <shortdescription>The external tool selection menu in Moodle</shortdescription>
+          </image>
+        </li>
+
+        <li>
+          <p>
+            On the next page <em>do not</em> fill out a tool name or any other information.
+            Instead, click on the <term>Select Content</term> button.
+          </p>
+
+          <image source="select-content.png">
+            <shortdescription>The LTI tool configuration page for the WeBWorK tool, showing the select content button.</shortdescription>
+          </image>
+
+          <p>
+            Click on this button, and you should see a list of all the assignments and quizzes you've created in WeBWorK so far.
+            If you want to add everything, just click the <q>Select all sets</q> button.
+            Once you have the assignments you want, click on the <q>Submit Choices</q> button.
+          </p>
+
+          <image source="make-selections.png">
+            <shortdescription>The content selection page in Moodle for the WeBWorK 1.3 tool</shortdescription>
+          </image>
+        </li>
+
+        <li>
+          <p>
+            This will automatically generate WeBWorK links in Moodle for all of your WeBWorK assignments,
+            and these should also be added to the gradebook.
+            The last thing you need to do is to simply drag these new links to the locations where you want them in Moodle.
+            You can also edit your gradebook if you want to place your homework sets into their own category in the gradebook.
+          </p>
+        </li>
+      </ol>
+    </p>
+  </article>
+
+</pretext>

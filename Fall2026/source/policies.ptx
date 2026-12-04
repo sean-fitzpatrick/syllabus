@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+    <section xml:id="sec-policies">
+      <title>Course policies (an FAQ)</title>
+      <p>
+        This section deals with questions about accommodations, missed tests,
+        and other exceptional (yet common) cases.
+      </p>
+      <p>
+        <ol>
+          <li>
+            <title>Is there a class code of conduct?</title>
+            <p>
+              Yes. This class is designed to provide an inclusive space for all students,
+              including those who have previously been made to feel like they don't belong in a math class.
+              I expect everyone to treat their classmates with dignity and respect.
+              I expect interactions during group work and in-class presentations to be mutually supportive,
+              and never judgemental. In short, be kind.
+            </p>
+          </li>
+          <li>
+            <title>Can I email you if I have a question?</title>
+            <p>
+              If it's about homework or course material,
+              I would prefer that you ask in class or during student hours.
+              Otherwise, yes. In particular, please feel free to get in touch about scheduling conflicts,
+              learning accommodations, <etc/>
+            </p>
+            <p>
+              You don't need to let me know every time you miss a class.
+              If your question might require a longer answer,
+              it's probably better if you ask me in person, in my office.
+            </p>
+          </li>
+          <li component="1560">
+            <title>What calculator should I buy?</title>
+            <p>
+              Unless you already own one, or need it for another class, don't waste your money on a graphing calculator.
+              There are websites/apps like <url href="https://www.desmos.com/" visual="desmos.com">Desmos</url>
+              that are free, and much more powerful (and user-friendly) than a graphing calculator.
+            </p>
+            <p>
+              For tests and the final exam, any <alert>non-graphing</alert> calculator will be permitted.
+            </p>
+          </li>
+          <li>
+            <title>This week is super busy and I don't think I can finish the homework on time. Can I have an extension?</title>
+            <p>
+              Yes. I grade each homework and reading assignment twice:
+              once the morning after it's due, and again a week later.
+              If you're more than a week behind you will need to come see me.
+            </p>
+          </li>
+          <li>
+            <title>What happens if I get sick?</title>
+            <p>
+              First and foremost, do not come to class and make everyone else sick!
+              I'll do my best to be accommodating of any illness that interrupts your studies.
+              There is no need to provide details of the illness.
+              If you miss a week or more of work, please get in touch to make a plan for catching up.
+              One of the biggest challenges in math is that once you fall behind,
+              it's difficult to catch up on your own.
+            </p>
+          </li>
+          <li>
+            <title>What exactly does academic honesty mean?</title>
+            <p>
+              In short, that any work you represent as your own, is your own.
+              Much of your work can be done in groups, but not all of it.
+              I will assume that you have access to a calculator,
+              including online software that gives you step-by-step solutions.
+            </p>
+            <p>
+              Use of these tools while practicing is acceptable, but take care that you are not overly reliant on them.
+              What is not acceptable is having someone else do your work for you.
+              This includes tutors, classmates, friends, family members, online <q>homework help</q> sites.
+              If you submit work that somebody else did for you,
+              you are committing an academic offence.
+            </p>
+            <p>
+              If you have someone else write a test or exam for you, not only have you committed an academic offense,
+              but the person impersonating you is at risk of criminal fraud charges under Canadian law.
+            </p>
+            <p>
+              Penalties for academic dishonesty are outlined in the
+              <url href="https://www.ulethbridge.ca/policy/resources/new-student-code-conduct-policy" visual="www.ulethbridge.ca/policy/resources/new-student-code-conduct-policy">New student code of conduct</url>.
+              Depending on the severity of the offence, penalties for a first offence can range from a grade of zero on an assessment,
+              to an F in the course.
+              Academic offences are also reported to the Dean of Arts &amp; Sciences.
+              They keep a record of each offence, and students with multiple offences can be subject to supplementary discipline.
+            </p>
+          </li>
+          <li>
+            <title>Do <q>acceptable online tools</q> include the use of AI?</title>
+            <p>
+              If you are just doing extra practice and nobody better is around to talk to,
+              you can use AI to check your work.
+              If you use AI to do your homework (for marks) you're committing an academic offence.
+            </p>
+
+            <p>
+              In either case, you're mostly cheating yourself.
+              One thing researchers learned about AI is that it is very effective at circumventing critical thinking,
+              and reducing learning.
+            </p>
+
+            <p>
+              The point of everything you do in a university class is the process, not the outcome.
+              The process is where learning takes place. If you hand it off to someone (or something) else,
+              you're depriving yourself of that learning opportunity.
+            </p>
+
+            <p>
+              One place where AI use is particularly obvious (and counterproductive)
+              is the written answer reading questions.
+              The point of these is for you to think about a concept,
+              and occasionally get feedback on your thoughts.
+              You get full marks for <em>literally any</em> reasonable attempt at answering,
+              so there is no point in using AI to try to craft the best possible answer.
+            </p>
+          </li>
+          <li>
+            <title>Does that mean I'm not allowed to get help with my homework?</title>
+            <p>
+              Not at all! Working with classmates on your homework is a great way to learn.
+              But keep in mind that your course instructors will be available for help,
+              free of charge. (OK, maybe not free of charge, but you've already paid for it with your tuition.)
+              We will be responding on the discussion forum regularly,
+              There will be time to ask questions in every class, and there will be online office hours.
+              The Student Success Centre will also be running free help sessions (details TBA).
+            </p>
+            <p>
+              Some of you may still decide to pay for tutoring, and that's fine.
+              But you have a duty to disclose sources of help on an assignment,
+              and the individual tests are still tests, even if you won't have someone watching over your shoulder.
+            </p>
+            <p>
+              You should probably avoid the various paid <q>homework help</q> websites.
+              Most of these don't offer help. They offer worked solutions for a price.
+              Getting those solutions won't help with your understanding.
+              More importantly, the people working for these sites are paid (poorly) per solution,
+              and they often provide incorrect and/or badly written work.
+              ChatGPT is not much better (at least, not yet).
+            </p>
+          </li>
+          <li>
+            <title>I missed a test! What do I do? Do I get a zero?</title>
+            <p>
+              First, contact us as soon as possible for any missed test.
+              There are <em>four</em> tests, and I only count your best <em>three</em> towards your grade.
+              As long as you only miss one test, there is no penalty.
+              This is true regardless of your reason for missing the test.
+            </p>
+          </li>
+          <li>
+            <title>What if I really wanted to write that test?</title>
+            <p>
+              Inform us of this when you contact us to explain your absence.
+              There's no guarantee that we can schedule a makeup test, but we'll try.
+              You're more likely to get a makeup test if you've contacted us in advance.
+            </p>
+          </li>
+          <li>
+            <title>What about the final exam?</title>
+            <p>
+              If you are unable to write the final exam, you will need to contact Academic Advising.
+              They are responsible for authorizing rescheduling of exams.
+              Usually if you miss an exam due to illness, an incomplete grade is recorded.
+              You will write a makeup exam at a later date, at which point your grade will be updated.
+            </p>
+          </li>
+          <li>
+            <title>Do I need a doctor's note?</title>
+            <p>
+              No. This wastes health care resources and your time.
+              (That was my answer before the pandemic, and it's doubly so now.)
+              Just email me to say you were sick.
+              However, if you miss more than one test due to illness,
+              we'll need to meet to discuss how to adjust your grade.
+            </p>
+          </li>
+          <li>
+            <title>I receive learning accommodations. What arrangements can I make?</title>
+            <p>
+              First, make sure that you have registered with the University's
+              <url href="https://www.ulethbridge.ca/accessible-learning-centre" visual="www.ulethbridge.ca/accessible-learning-centre">Accessible Learning Centre</url>.
+              No need to let me know: they notify me of every student with accommodations.
+            </p>
+
+            <p>
+              If there are any adjustments I can make
+              to facilitate your learning, please do not hesitate to get in touch with me.
+              All students deserve an equal opportunity to learn.
+              Note that the <init>HTML</init> textbook is designed with accessibility in mind,
+              and should work with screen readers.
+            </p>
+          </li>
+          <li>
+            <title>Life intervened and I can't keep up this week. What do I do?</title>
+            <p>
+              Send me an email. Extensions are usually granted as long as they're granted ahead of time.
+              Online homework extensions need to be in place before solutions become available.
+              Book an appointment with me as soon as you feel like you're falling behind and I'll do my best to get you up to speed.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </section>

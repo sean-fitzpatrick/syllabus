@@ -1,0 +1,588 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<pretext>
+
+  <docinfo>
+    <brandlogo url="https://www.uleth.ca/artsci/math-computer-science/" source="UofL_Symbol_RGB_Yellow.svg" />
+    <initialism>M3600</initialism>
+  </docinfo>
+
+  <article xml:id="calculus-outline">
+    <title>Syllabus for Math 3600, Differential Equations I</title>
+
+    <frontmatter label="frontmatter">
+      <bibinfo>
+        <author>
+          <personname>Sean Fitzpatrick</personname>
+          <department>
+            <line>Department of Mathematics and Computer Science</line>
+            <line>Faculty of Arts and Sciences</line>
+          </department>
+          <institution>University of Lethbridge</institution>
+          <email>sean.fitzpatrick@uleth.ca</email>
+        </author>
+        <date>Fall 2025</date>
+      </bibinfo>
+      <titlepage>
+        <titlepage-items/>
+      </titlepage>
+    </frontmatter>
+
+    <section xml:id="sec-basic-info">
+      <title>Essential Information</title>
+      
+      <p>
+        We begin with a list of the essential (and mandatory) details for the course:
+        <dl>
+          <li>
+            <title>Course Instructor</title>
+            <p>
+              Dr. Sean Fitzpatrick
+            </p>
+            <p>
+              <em>Contact:</em> <url href="mailto:sean.fitzpatrick@uleth.ca" visual="sean.fitzpatrick@uleth.ca">via email</url>
+            </p>
+            <p>
+              <em>Office:</em> UH C540
+            </p>
+            <p>
+              <em>Student hours:</em>
+              <ul>
+                <li>
+                  <p>
+                    Drop-in: Monday 1:00 <ndash/> 2:00 pm; Tuesday and Thursday 1:00 <ndash/> 3:00 pm
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    <url href="https://calendly.com/dr-sean-fitzpatrick" visual="calendly.com/dr-sean-fitzpatrick">By appointment</url>:
+                    Tuesday and Thursday 10:00 am <ndash/> 12:00 pm
+                  </p>
+                </li>
+              </ul>
+            </p>
+            <p>
+              Any exceptions to this schedule will be announced on Moodle.
+            </p>
+          </li>
+          <li>
+            <title>Course Website:</title>
+            <p>
+              <url href="https://moodle.uleth.ca" visual="moodle.uleth.ca">via Moodle</url>
+            </p>
+          </li>
+          <li>
+            <title>Course Textbook</title>
+            
+            <p>
+              Our primary textbook will be <em>Notes on Diffy Qs: Differential Equations for Engineers</em>,
+              by  Jiří Lebl. There are a few relevant links:
+              <ul>
+                <li>
+                  <p>
+                    <url href="https://www.jirka.org/diffyqs/" visual="jirka.org/diffyqs/">Textbook home page</url>
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    <url href="https://www.jirka.org/diffyqs/html/diffyqs.html" visual="jirka.org/diffyqs/html/">HTML textbook</url>
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    <url href="https://web.uvic.ca/~tbazett/diffyqs/diffyqs.html" visual="web.uvic.ca/~tbazett/diffyqs/">Trefor Bazett's UVic version</url> (with videos)
+                  </p>
+                </li>
+              </ul>
+            </p>
+
+            <p>
+              An additional reference is 
+              <url href="https://judsonbooks.org/odeproject/odeproject-html/odeproject.html" visual="judsonbooks.org/odeproject/odeproject-html/"><em>The ODEs Project</em></url>,
+              by Tom Judson. In particular, we will make use of some of his project pages for the assignments.
+            </p>
+          </li>
+          <li>
+            <title>Class Meetings</title>
+            <p>
+              Monday and Wednesday at 9:00 am in SA7212.
+            </p>
+
+            <p>
+              First day of class is Monday, September 8th.
+            </p>
+          </li>
+          <li>
+            <title>Course Description</title>
+            <p>
+              (As per the Academic Calendar. See <xref ref="section-course-description"/> for a more useful description.)
+            </p>
+            <blockquote>
+              <p>
+                First order ordinary differential equations. Second and higher order ordinary differential equations. 
+                Linear systems of ordinary differential equations. Qualitative theory of ordinary differential equations. 
+                Applications. Series solutions. Singular point expansions. Elementary linear difference equations.
+              </p>
+            </blockquote>            
+          </li>
+        </dl>
+      </p>
+    </section>
+
+    <section xml:id="section-introduction">
+      <title>Introduction to Math 3600</title>
+      <p>
+        Oki, and welcome to the University of Lethbridge. Our University's Blackfoot name is Iniskim, meaning Sacred 
+        Buffalo Stone. The University of Lethbridge acknowledges and deeply appreciates the Siksikaitsitapii peoples'
+        connection to their traditional territory. We, as people living and benefiting from Blackfoot Confederacy 
+        traditional territory, honour the traditions of people who have cared for this land since time immemorial. We 
+        recognize the diverse population of Indigenous Peoples who attend the University of Lethbridge and the 
+        contributions these Indigenous Peoples have made in shaping and strengthening the University community in the 
+        past, present, and in the future.
+      </p>
+      <p>
+        Most of your courses, including this one, will be facilitated using the
+        <url href="https://moodle.uleth.ca" visual="moodle.uleth.ca">Moodle</url> learning management system.
+        You'll want to spend time as soon as you can familiarizing yourself with your course Moodle pages,
+        and plan to check each one on a daily basis.
+      </p>
+      <p>
+        Don't hesitate to reach out if you have questions.
+        If you have questions that are not related to the course,
+        you can ask those too, and we'll try to answer, or to direct you to someone who can.
+      </p>
+    </section>
+
+    <section xml:id="section-course-description">
+      <title>Course description</title>
+      <p>
+        Math 3600 is a first course in differential equations.
+        Differential equations arise throughout science and engineering;
+        any time something is changing, there is probably a differential equation involved.
+        This course is very closely related to calculus,
+        and will rely in particular on skills like evaluating integrals and manipulating power series.
+      </p>
+      <p>
+        In this course, we focus on different types of <term>ordinary</term> differential equations;
+        that is, differential equations involving on independent variable and one dependent variable,
+        or systems of such equations.
+        (Differential equations with several independent variables are called <term>partial</term> differential equations;
+        you meet these in Math 3650.)
+      </p>
+      <p>
+        We will cover analytic methods for solving common types of first- and second-order differential equations,
+        as well as systems of differential equations.
+        Traditionally, differential equations was a bit of an engineering-style <q>cookbook</q> course,
+        with a laundry list of different types of equations, and methods for solving them.
+        However, most people who need to solve differential equations on the job these days are doing so numerically,
+        not analytically. Although numerical methods are not officially part of Math 3600,
+        we will take some time to consider numerical and qualitative methods that are part of a modern course in differential equations.
+      </p>
+      <p>
+        I will try to demonstrate use of technology for solving differential equations where appropriate,
+        but it won't be a primary focus of the course.
+      </p>
+    </section>
+
+    <section xml:id="sec-grading">
+      <title>Assessment and grading</title>
+      
+      <image source="good-news.png" width="60%">
+        <shortdescription>Professor Farnsworth from Futurama at a blackboard, announcing Good news, everyone!</shortdescription>
+      </image>
+
+      <p>
+        Since this is my first run with Math 3600, we'll stick with a fairly routine grading scheme:
+        homework, quizzes, assignments, and an exam. Details are as follows:
+      </p>
+
+      <p>
+        <dl>
+          <li>
+            <title>Homework (20%)</title>           
+            
+            <p>
+              There will be weekly online homework assignments, delivered via WeBWorK.
+              Homework will be due on Thursday.
+            </p>
+          </li>
+
+          <li>
+            <title>Assignments (20%)</title>
+            
+            <p>
+              There will be three written assignments, based on the projects in Tom Judson's book.
+              Assignments can be done in groups.
+              The assignments will be due on the last Friday of each month (September, October, and November).
+            </p>
+          </li>
+
+          <li>
+            <title>Quizzes (30%)</title>
+            <p>
+              Every other week, we will do a short quiz in class (about 30 minutes).
+              Quizzes will take place on Wednesdays.
+            </p>
+          </li>
+
+          <li>
+            <title>Final exam (30%)</title>
+            <p>
+              It's a final exam.
+            </p>
+          </li>
+        </dl>
+      </p>
+
+      <p>
+        Each of the grade components above will be assigned a numerical score.
+        These will be added to get a score out of 100.
+        Your score out of 100 is converted into a letter grade according to the following table.
+      </p>
+      <table xml:id="table-lettergrade">
+        <title>Conversion of percentage scores to letter grades in Math 1560</title>
+        <tabular>
+          <col right="minor"/><col/>
+          <row>
+            <cell>A+</cell><cell>96-100</cell>
+          </row>
+          <row>
+            <cell>A</cell><cell>90-95</cell>
+          </row>
+          <row>
+            <cell>A-</cell><cell>87-89</cell>
+          </row>
+          <row>
+            <cell>B+</cell><cell>84-86</cell>
+          </row>
+          <row>
+            <cell>B</cell><cell>79-83</cell>
+          </row>
+          <row>
+            <cell>B-</cell><cell>76-78</cell>
+          </row>
+          <row>
+            <cell>C+</cell><cell>73-75</cell>
+          </row>
+          <row>
+            <cell>C</cell><cell>68-72</cell>
+          </row>
+          <row>
+            <cell>C-</cell><cell>65-67</cell>
+          </row>
+          <row>
+            <cell>D+</cell><cell>60-64</cell>
+          </row>
+          <row>
+            <cell>D</cell><cell>50-59</cell>
+          </row>
+          <row>
+            <cell>F</cell><cell>0-49</cell>
+          </row>
+        </tabular>
+      </table>
+      
+      <paragraphs xml:id="grading-policies">
+        <title>Other grading policies</title>
+        <p>
+          <ul>
+            <li>
+              <title>Due dates</title>
+              <p>
+                Homework due dates are flexible,
+                and provided primarily for your benefit, to help with planning.
+                (A course without deadlines can be a disaster for those who procrastinate.)
+                Online homework will be set up with a <em>reduced scoring period</em>.
+                Problems completed before the due date receive full credit.
+                Problems completed during the reduced scoring period get a 5%
+                <fn>Why 5%, you ask? Because it is the smallest penalty that WeBWorK will let me assign.</fn> penalty.
+              </p>
+
+              <p>
+                Unless you have made arrangements with me due to exceptional circumstances,
+                work that is more than one week late will not be graded.
+              </p>
+            </li>
+              
+            <li>
+              <title>Dropping lowest grades</title>
+              <p>
+                I will drop your lowest quiz grade (so your best five out of six will count).
+                Generally, if you miss a quiz, it will count as the one that gets dropped.
+                I will also drop one assignment, and one homework set.
+              </p>
+            </li>
+          </ul>
+        </p>
+      </paragraphs>
+    </section>
+
+    
+    <section xml:id="sec-policies">
+      <title>Course policies (an FAQ)</title>
+      <p>
+        This section deals with questions about accommodations, missed tests,
+        and other exceptional (yet common) cases.
+      </p>
+      <p>
+        <ol>
+          <li>
+            <title>This week is super busy and I don't think I can finish the homework on time. Can I have an extension?</title>
+            <p>
+              Yes.
+            </p>
+          </li>
+          
+          <li>
+            <title>What happens if I get sick?</title>
+            <p>
+              First and foremost, do not come to class and make everyone else sick!
+              I'll do my best to be accommodating of any illness that interrupts your studies.
+              There is no need to provide details of the illness.
+              If you miss a week or more of work, please get in touch to make a plan for catching up.
+              One of the biggest challenges in math is that once you fall behind,
+              it's difficult to catch up on your own.
+            </p>
+
+            <p>
+              If you're staying home to avoid spreading illness to others (thank you!),
+              but well enough to attend class, I'll try to provide you with a video link via Teams or Zoom.
+            </p>
+          </li>
+
+          <li>
+            <title>What exactly does academic honesty mean?</title>
+            <p>
+              In short, that any work you represent as your own, is your own.
+              Much of your work can be done in groups, but not all of it.
+              I will assume that you have access to a calculator,
+              including online software that gives you step-by-step solutions.
+            </p>
+            <p>
+              Use of these tools while practicing is acceptable, but take care that you are not overly reliant on them.
+              What is not acceptable is having someone else do your work for you.
+              This includes tutors, classmates, friends, family members, online <q>homework help</q> sites.
+              If you submit work that somebody else did for you,
+              you are committing an academic offence.
+            </p>
+            <p>
+              If you have someone else write a test or exam for you, not only have you committed an academic offense,
+              but the person impersonating you is at risk of criminal fraud charges under Canadian law.
+            </p>
+            <p>
+              Penalties for academic dishonesty are outlined in the
+              <url href="https://www.ulethbridge.ca/policy/resources/new-student-code-conduct-policy" visual="www.ulethbridge.ca/policy/resources/new-student-code-conduct-policy">New student code of conduct</url>.
+              Depending on the severity of the offence, penalties for a first offence can range from a grade of zero on an assessment,
+              to an F in the course.
+              Academic offences are also reported to the Dean of Arts &amp; Sciences.
+              They keep a record of each offence, and students with multiple offences can be subject to supplementary discipline.
+            </p>
+          </li>
+          <li>
+            <title>Do <q>acceptable online tools</q> include the use of AI?</title>
+            <p>
+              If you are just doing extra practice and nobody better is around to talk to,
+              you can use AI to check your work.
+              If you use AI to do your homework (for marks) you're committing an academic offence.
+            </p>
+
+            <p>
+              In either case, you're mostly cheating yourself.
+              One thing researchers learned about AI is that it is very effective at circumventing critical thinking,
+              and reducing learning.
+            </p>
+
+            <p>
+              The point of everything you do in a university class is the process, not the outcome.
+              The process is where learning takes place. If you hand it off to someone (or something) else,
+              you're depriving yourself of that learning opportunity.
+            </p>
+
+          </li>
+          
+          <li>
+            <title>Does that mean I'm not allowed to get help with my homework?</title>
+            <p>
+              Not at all! Working with classmates on your homework is a great way to learn.
+              But keep in mind that your course instructors will be available for help,
+              free of charge. (OK, maybe not free of charge, but you've already paid for it with your tuition.)
+              We will be responding on the discussion forum regularly,
+              There will be time to ask questions in every class, and there will be online office hours.
+              The Student Success Centre will also be running free help sessions (details TBA).
+            </p>
+            <p>
+              Some of you may still decide to pay for tutoring, and that's fine.
+              But you have a duty to disclose sources of help on an assignment,
+              and the individual tests are still tests, even if you won't have someone watching over your shoulder.
+            </p>
+            <p>
+              You should probably avoid the various paid <q>homework help</q> websites.
+              Most of these don't offer help. They offer worked solutions for a price.
+              Getting those solutions won't help with your understanding.
+              More importantly, the people working for these sites are paid (poorly) per solution,
+              and they often provide incorrect and/or badly written work.
+              ChatGPT is not much better (at least, not yet).
+            </p>
+          </li>
+
+          <li>
+            <title>I missed a quiz! What do I do? Do I get a zero?</title>
+            <p>
+              First, contact us as soon as possible for any missed test.
+              There are <em>four</em> tests, and I only count your best <em>three</em> towards your grade.
+              As long as you only miss one test, there is no penalty.
+              This is true regardless of your reason for missing the test.
+            </p>
+          </li>
+
+          <li>
+            <title>What if I really wanted to write that quiz?</title>
+            <p>
+              Inform us of this when you contact us to explain your absence.
+              There's no guarantee that we can schedule a makeup test, but we'll try.
+              You're more likely to get a makeup test if you've contacted us in advance.
+            </p>
+          </li>
+
+          <li>
+            <title>What about the final exam?</title>
+            <p>
+              If you are unable to write the final exam, you will need to contact Academic Advising.
+              They are responsible for authorizing rescheduling of exams.
+              Usually if you miss an exam due to illness, an incomplete grade is recorded.
+              You will write a makeup exam at a later date, at which point your grade will be updated.
+            </p>
+          </li>
+          <li>
+            <title>Do I need a doctor's note?</title>
+            <p>
+              No. This wastes health care resources and your time.
+              (That was my answer before the pandemic, and it's doubly so now.)
+              Just email me to say you were sick.
+              However, if you miss more than one test due to illness,
+              we'll need to meet to discuss how to adjust your grade.
+            </p>
+          </li>
+
+          <li>
+            <title>I receive learning accommodations. What arrangements can I make?</title>
+            <p>
+              First, make sure that you have registered with the University's
+              <url href="https://www.ulethbridge.ca/accessible-learning-centre" visual="www.ulethbridge.ca/accessible-learning-centre">Accessible Learning Centre</url>.
+              No need to let me know: they notify me of every student with accommodations.
+            </p>
+
+            <p>
+              If there are any adjustments I can make
+              to facilitate your learning, please do not hesitate to get in touch with me.
+              All students deserve an equal opportunity to learn.
+              Note that the <init>HTML</init> textbook is designed with accessibility in mind,
+              and should work with screen readers.
+            </p>
+          </li>
+
+          <li>
+            <title>Life intervened and I can't keep up this week. What do I do?</title>
+            <p>
+              Send me an email, and I'll help you out as best I can.
+              Book an appointment with me as soon as you feel like you're falling behind and I'll do my best to get you up to speed.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </section>
+    
+    <section xml:id="section-schedule">
+      <title>Course schedule</title>
+        <p>
+          We will follow the schedule below as closely as possible.
+          Some variations will inevitably occur; see Moodle for the most up-to-date information.
+        </p>
+
+        <table xml:id="table-schedule">
+          <title>Schedule for Fall 2025</title>
+          <tabular>
+            <row bottom="major">
+              <cell>Date</cell><cell>Topic</cell><cell>Readings in Lebl</cell><cell>Readings in Judson</cell>
+            </row>
+            <row>
+              <cell>Sept. 8</cell><cell>Introduction</cell><cell>0.1-0.3</cell><cell>1.1</cell>
+            </row>
+            <row>
+              <cell>Sept. 10</cell><cell>Review</cell><cell>1.1, 1.3, 1.4</cell><cell>1.3, 1.5</cell>
+            </row>
+            <row>
+              <cell>Sept. 15</cell><cell>Exact &amp; Bernouli eq'ns</cell><cell>1.5, 1.8</cell><cell>N/A</cell>
+            </row>
+            <row>
+              <cell>Sept. 17</cell><cell>Quiz 1, slope fields</cell><cell>1.2</cell><cell>1.3</cell>
+            </row>
+            <row>
+              <cell>Sept. 22</cell><cell>Autonomous eq'ns</cell><cell>1.6</cell><cell>1.7</cell>
+            </row>
+            <row>
+              <cell>Sept. 24</cell><cell>Existence and uniqueness</cell><cell>1.2</cell><cell>1.6</cell>
+            </row>
+            <row>
+              <cell>Sept. 29</cell><cell>Second-order equations</cell><cell>2.1,2.2</cell><cell>4.1</cell>
+            </row>
+            <row>
+              <cell>Oct. 1</cell><cell>Quiz 2, forcing</cell><cell>2.4, 2.5</cell><cell>4.2, 4.3</cell>
+            </row>
+            <row>
+              <cell>Oct. 6</cell><cell>Resonance</cell><cell>2.6</cell><cell>4.4</cell>
+            </row>
+            <row>
+              <cell>Oct. 8</cell><cell>Higher-order equations</cell><cell>2.3</cell><cell>N/A</cell>
+            </row>
+            <row>
+              <cell>Oct. 13</cell><cell>Intro to systems</cell><cell>3.1</cell><cell>2.1</cell>
+            </row>
+            <row>
+              <cell>Oct. 15</cell><cell>Quiz 3, Direction fields</cell><cell>3.1</cell><cell>2.2</cell>
+            </row>
+            <row>
+              <cell>Oct. 20</cell><cell>Linear systems</cell><cell>3.2, 3.3</cell><cell>3.1</cell>
+            </row>
+            <row>
+              <cell>Oct. 22</cell><cell>Eigenvalues</cell><cell>3.4</cell><cell>3.2, 3.3</cell>
+            </row>
+            <row>
+              <cell>Oct. 27</cell><cell>More eigenvalues</cell><cell>3.5 - 3.7</cell><cell>3.4, 3.5</cell>
+            </row>
+            <row>
+              <cell>Oct. 29</cell><cell>Quiz 4, matrix exponential</cell><cell>3.8</cell><cell>3.9</cell>
+            </row>
+            <row>
+              <cell>Nov. 3</cell><cell>Power series</cell><cell>7.1</cell><cell>N/A</cell>
+            </row>
+            <row>
+              <cell>Nov. 5</cell><cell>Series solutions</cell><cell>7.2</cell><cell>N/A</cell>
+            </row>
+            <row>
+              <cell>Nov. 17</cell><cell>More series</cell><cell>7.2</cell><cell>N/A</cell>
+            </row>
+            <row>
+              <cell>Nov. 19</cell><cell>Quiz 5, singular points</cell><cell>7.3</cell><cell>N/A</cell>
+            </row>
+            <row>
+              <cell>Nov. 24</cell><cell>Euler's method</cell><cell>1.7</cell><cell>1.4</cell>
+            </row>
+            <row>
+              <cell>Nov. 26</cell><cell>Linear difference eq'ns</cell><cell>N/A</cell><cell>N/A</cell>
+            </row>
+            <row>
+              <cell>Dec. 3</cell><cell>TBD</cell><cell>N/A</cell><cell>N/A</cell>
+            </row>
+            <row>
+              <cell>Dec. 5</cell><cell>TBD</cell><cell>N/A</cell><cell>N/A</cell>
+            </row>
+            <row>
+              <cell>Dec. 8</cell><cell>Review</cell><cell></cell><cell></cell>
+            </row>
+          </tabular>
+        </table>
+    </section>
+  </article>
+
+</pretext>

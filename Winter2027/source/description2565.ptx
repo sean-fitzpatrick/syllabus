@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<section xml:id="2565-course-description">
+      <title>Course description</title>
+      <p>
+        Math 2565, Accelerated Calculus II, is the second course in the accelerated stream.
+        Math 1565 goes only slightly faster than Math 1560, but Math 2565 really picks up the pace.
+        We cover everything that's in Math 2560, plus the chapter on Sequences and Series,
+        and a little bit of multivariable calculus at the end. 
+        (Basically,we also squeeze in about half of Math 2570.)
+      </p>
+      <p>
+        Math 2565 picks up right where Math 1565 leaves off:
+        we continue with various techniques for finding antiderivatives,
+        to expand our range of integrals that can be handled with the Fundamental Theorem of Calculus.
+        (For the rest, there's always numerical integration.)
+      </p>
+      <p>
+        Once we develop some methods for evaluating integrals,
+        we look at applications of integrals, including area and volume.
+        (We skip the sections on work and fluid forces due to lack of time.)
+        We then move on to differential equations,
+        which provide further opportunities to practice our integration skills.
+      </p>
+      <p>
+        After differential equations, we move on to what most find to be the most challenging part of the course:
+        sequences and series.
+        One of the things that makes it challenging to work with infinite series is that we are used to answering
+        questions where the answer is a number, or a function: our last line ends with an <m>=</m> sign and the answer.
+        But for many series, we won't know what the sum adds up to; all we want to know is whether the sum <em>exists</em>.
+        This requires a very different sort of mathematical reasoning.
+        The payoff is that we will be able to understand <em>power series</em>, and in particular, <em>Taylor series</em>.
+        This is a powerful tool for representing functions that is used a lot in Physics and Engineering.
+      </p>
+      <p>
+        After sequences and series, we look at curves in the plane.
+        We will consider two methods for representing curves: <em>parametric curves</em>, and <em>polar coordinates</em>.
+        Both methods allow us to consider curves that are impossible to produce as the graph of a function.
+      </p>
+      <p>
+        Finally, we end the course with a brief introduction to functions of several variables and partial derivatives.
+      </p>
+    </section>

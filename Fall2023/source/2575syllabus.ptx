@@ -1,0 +1,890 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<pretext>
+
+  <docinfo>
+    <brandlogo url="http://www.uleth.ca/artsci/math-computer-science/" source="fiatlux.jpg" />
+    <initialism>M2575</initialism>
+  </docinfo>
+
+  <article xml:id="calculus-outline">
+    <title>Math 2575 Course Outline</title>
+
+    <frontmatter>
+
+        <titlepage>
+            <author>
+                <personname>Sean Fitzpatrick</personname>
+                <institution>University of Lethbridge</institution>
+            </author>
+            <date>Fall 2023</date>
+        </titlepage>
+
+
+      <!-- <video youtube="p_NyQMvlgZ8" xml:id="video-syllabus-intro"/> -->
+    </frontmatter>
+
+    <section xml:id="section-introduction">
+      <title>Introduction to Math 2575</title>
+      <introduction>
+        <p>
+          Welcome to Math 2575, Accelerated Calculus III.
+          I'm happy to have you here with me as we complete the final semester of calculus.
+          In my opinion, the last chapters in the calculus sequence are the most interesting,
+          so you're in for a treat!
+        </p>
+        <p>
+          There are many of us in this class, coming from many different backgrounds and situations.
+          I want my classroom to be as inclusive as possible.
+          If the <q>default settings</q> for the class don't work for you,
+          please don't hesitate to ask for accommodation.
+          Some accommodations will be universally available,
+          in recognition of the fact that the pandemic is not, in fact, over.
+        </p>
+        <p>
+          We begin with some introductions: to the university, to the staff, and to the course.
+        </p>
+      </introduction>
+
+      <subsection xml:id="subsec-welcome">
+        <title>Welcome to the University of Lethbridge</title>
+        <p>
+          Oki, and welcome to the University of Lethbridge.
+          Our University's Blackfoot name is Iniskim, meaning Sacred Buffalo Stone.
+          The University of Lethbridge acknowledges and deeply appreciates the Siksikaitsitapii peoples' connection to their traditional territory.
+          We, as people living and benefiting from Blackfoot Confederacy traditional territory,
+          honour the traditions of people who have cared for this land since time immemorial.
+          We recognize the diverse population of Aboriginal peoples who attend the University of Lethbridge and the
+          contributions these Aboriginal peoples have made in shaping and strengthening the University community in the
+          past, present, and in the future.
+        </p>
+
+        <p>
+          As usual, everything you need to know for the course will flow through our
+          <url href="https://moodle.uleth.ca">Moodle</url> learning management system.
+          Make sure you check in regularly to keep on top of what's happening in the course.
+          (Possibly the hardest part of learning online is keeping track of deadlines.)
+        </p>
+        <p>
+          Don't hesitate to reach out if you have questions.
+          I'll do my best to answer all of your course-related questions as quickly as possible.
+          (See <xref ref="section-communication">Section</xref> for details on how to get in touch.)
+          If you have questions that are not related to the course,
+          you can ask those too, and I'll try to answer, or to direct you to someone who can.
+          Some resources can be found on the University's
+          <url href="https://www.uleth.ca/services-for-students/health-safety">Health and Safety website</url>.
+        </p>
+      </subsection>
+      <subsection xml:id="subsec-staff">
+        <title>Course staff and contact information</title>
+        <p>
+          My name is <url href="http://www.cs.uleth.ca/~fitzpat">Sean Fitzpatrick</url>.
+          I can be reached via email at
+          <url href="mailto:sean.fitzpatrick@uleth.ca">sean.fitzpatrick@uleth.ca</url>.
+        </p>
+        <p>
+          <alert>Office hours:</alert> you are not going to get everything you need during class time.
+          I will be available throughout the week for consultation,
+          either one-on-one, or in small groups.
+          Monday through Thursday, you can book appointments using Calendly.
+          You'll find the links for booking appointments on Moodle.
+        </p>
+      </subsection>
+      <subsection xml:id="subsec-course-description">
+        <title>Course description</title>
+        <p>
+          Math 2575 deals with the calculus of vectors, and functions of several variables.
+          We begin with vectors, and vector valued functions, before moving on to several variables,
+          and then finally, combining the two at the end.
+          Just like in one variable, differentiability corresponds to the existence of a linear approximation.
+          We'll then explore multivariable versions of familiar topics,
+          like critical points, extrema, and optimization.
+        </p>
+        <p>
+          Since Math 1410 is a prerequisite for this course,
+          we can do a few things that don't always make it into a standard calculus course.
+          (At many universities, linear algebra is taken <em>after</em> the calculus sequence is complete.)
+          In particular, we'll be able to make better sense of the notion of linear approximation:
+          the linear approximation to a surface is a plane;
+          the linear approximation to a differentiable function is a matrix transformation!
+        </p>
+        <p>
+          We'll then move on to double and triple integrals,
+          and finally, to vector calculus.
+          Most of what we see in the standard curriculum for vector calculus was developed to deal with problems in Physics,
+          and in particular, electrodynamics.
+          Those of you who have done a course or two in Physics will hopefully be able to make some connections.
+        </p>
+      </subsection>
+    </section>
+
+    <section xml:id="sec-essentials">
+      <title>Essential course information</title>
+      <introduction>
+        <p>
+          This section covers essential course information,
+          including the meeting times, textbook, and grading scheme.
+        </p>
+      </introduction>
+      <subsection xml:id="subsec-website">
+        <title>Course website</title>
+        <p>
+          The primary course website is <url href="https://moodle.uleth.ca">Moodle</url>.
+          On Moodle, you can expect to find:
+        </p>
+        <p>
+          <ol>
+            <li>
+              <p>
+                Links to important resources, like this syllabus, and the textbook.
+              </p>
+            </li>
+            <li>
+              <p>
+                Links to key course activities, including the online homework,
+                and the discussion forum. (The links will log you into those services automatically.)
+              </p>
+            </li>
+            <li>
+              <p>
+                Details about your grades and assessments.
+              </p>
+            </li>
+            <li>
+              <p>
+                A weekly topics schedule.
+              </p>
+            </li>
+          </ol>
+        </p>
+        <p>
+          In case there's a day when Moodle isn't working properly and you need access to course materials,
+          you can find some of them (like this syllabus) on my <url href="http://www.cs.uleth.ca/~fitzpat/teaching.html">personal website</url>.
+          The textbook for this course (and many others) is available on our <url href="https://opentext.uleth.ca">Open Textbook Server</url>.
+        </p>
+      </subsection>
+      <subsection xml:id="subsec-meetings">
+        <title>Scheduled classes</title>
+        <p>
+          All of our classes will involve synchronous instruction.
+          If necessary, this will take place online, but we hope to do most of it in person.
+          We meet Monday and Wednesday at 3:00 pm, and the assigned classroom is SA7212.
+          There is also a tutorial, which meets every Friday at 1:30 pm in UHall D632.
+        </p>
+
+        <p>
+          We will be using a <term>team-based learning</term> (TBL) approach for the course.
+          The TBL cycle works as follows:
+          <ol>
+            <li>
+              <p>
+                The course will be divided into 4 units, corresponding to the 4 chapters we expect to cover.
+              </p>
+            </li>
+            <li>
+              <p>
+                The first class of each unit consists of a <q><term>readiness assurance process</term></q>:
+                <ul>
+                  <li>
+                    <p>
+                      You will be given a list of prerequisites needed to understand the unit,
+                      and resources to review those prerequisites.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Class will begin with an <q>indvidiual readiness assurance test</q>.
+                      This will be a multiple choice test to check your understanding of the prerequisite material.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      This test is immediately followed by a <q>team readiness assurance test</q>.
+                      The team test is identical to the individual test, but done in teams.
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Once the team test is complete, teams will be asked to report their results,
+                      and we will discuss any areas where further review might be needed.
+                    </p>
+                  </li>
+                </ul>
+              </p>
+            </li>
+            <li>
+              <p>
+                Note that there are <alert>no marks</alert> associated with the readiness assurance tests.
+                They are strictly diagnostic. However, you will be asked to complete a brief reflection after each one,
+                and you will earn credit (<ie/> free marks) for doing so.
+              </p>
+            </li>
+            <li>
+              <p>
+                The remaining classes for each unit will consist of working on problems in teams.
+                Problems will be presented in class, one at a time.
+                For each problem, there will be time to work on it in teams, followed by time for discussion.
+              </p>
+            </li>
+            <li>
+              <p>
+                In-class problems are again <alert>not for marks</alert>. They replace the usual lecture-based instruction.
+                Students are welcome to use the textbook (and the videos it contains) to prepare in advance,
+                or to review after the fact, but the readiness assurance process and in-class problems are meant to be sufficient for a student to learn the material.
+              </p>
+            </li>
+          </ol>
+        </p>
+      </subsection>
+      <subsection xml:id="sec-textbook">
+        <title>Course textbook</title>
+        <p>
+          Our course textbook is <init>APEX</init> Calculus, by Greg Hartman.
+          This book is an <term>open education resource</term> (<init>OER</init>).
+          That means that the book is fully free, both in terms of cost,
+          your freedom to use and share the book however you see fit.
+        </p>
+        <p>
+          The book is availabe in both <init>HTML</init> and <init>PDF</init> formats.
+          The <url href="https://opentext.uleth.ca/apex-standard/part-calculus-IV.html" visual="opentext.uleth.ca/apex-standard/part-calculus-I.html"><init>HTML</init> version</url> is recommended, 
+          as it has some nice interactive features,
+          and works well on any device, including smartphones.
+          The <init>PDF</init> is available in black and white (if you want to print it)
+          and colour (if you want electronic access to an offline copy of the book).
+        </p>
+      </subsection>
+      <subsection xml:id="subsec-grading">
+        <title>Grading</title>
+        <p>
+          I don't expect you to get everything right on your first attempt.
+          Instead, most work that you submit will be initially graded for feedback only.
+          If your work for a problem doesn't meet the standard for successful completion,
+          you will be allowed to revise it and resubmit.
+        </p>
+
+        <p>
+          Your overall grade will be calculated from the following components,
+          using the indicated weights.
+        </p>
+
+        <p>
+          <dl>
+            <li>
+              <title>Online homework (15%)</title>
+              <p>
+                The homework will focus on building fluency with the computational procedures of calculus.
+                You can expect a new problem set every week.
+                Homework will be delivered through the <term>WeBWorK</term> online homework system.
+                Homework sets will be due each Tuesday, but extensions will usually be granted.
+                (Due dates can be considered as <q>best before</q> dates, as in,
+                it will be best for you if you are done before the indicated date.)
+              </p>
+            </li>
+            <li>
+              <title>Tutorials (15%)</title>
+              <p>
+                In each week without a test, you will complete a short assignment during tutorial.
+                These assignments can be done in groups, and you will be able to ask the tutorial instructor for assistance.
+                Tutorial assignments will be given feedback, and graded as either satisfactory or unsatisfactory.
+                Unsatisfactory tutorial assignments can be revised and resubmitted to receive a satisfactory grade.
+              </p>
+            </li>
+            <li>
+              <title>Readiness assurance tests (10%)</title>
+              <p>
+                As mentioned above, you will not directly receive a mark for the tests administered during
+                the readiness assurance process (RAP).
+                However, after each RAP you will be asked to complete a short reflection that will be graded for completion.
+              </p>
+            </li>
+            <li>
+              <title>Unit tests (30%)</title>
+              <p>
+                At the end of each of the four units, there will be a take-home test.
+                The test will be provided via Crowdmark, and will be available from the end of class on Wednesday
+                until the beginning of tutorial on Friday.
+              </p>
+
+              <p>
+                These tests are open book, but are meant to be completed <em>individually</em>.
+                Resources such as the textbook and your notes are allowed;
+                resources such as your friend, or some guy you paid on the internet, are not.
+                There will be a group test following each individual test,
+                and there is a final exam, so you will not be doing yourself (or your team)
+                any favours if you do not attempt the tests on your own.
+              </p>
+
+              <p>
+                Revisions will also be accepted for any problems you get wrong on the unit tests.
+              </p>
+            </li>
+            <li>
+              <title>Final exam (30%)</title>
+              <p>
+                There will be a traditional final exam in the course, during the exam period.
+                This will be an in-person exam, but it will be open notes.
+              </p>
+            </li>
+          </dl>
+        </p>
+        <p>
+          Each of the grade components above will be assigned a numerical score.
+          These will be added to get a score out of 100.
+          Your score out of 100 is converted into a letter grade according to the following table.
+        </p>
+        <table xml:id="table-lettergrade">
+          <title>Conversion of percentage scores to letter grades in Math 2575</title>
+          <tabular top="minor">
+            <row bottom="minor">
+              <cell>A+</cell><cell>A</cell><cell>A-</cell><cell>B+</cell><cell>B</cell><cell>B-</cell>
+            </row>
+            <row bottom="minor">
+              <cell>97-100</cell><cell>92-96</cell><cell>90-91</cell><cell>86-89</cell><cell>80-85</cell><cell>76-79</cell>
+            </row>
+            <row bottom="minor">
+              <cell>C+</cell><cell>C</cell><cell>C-</cell><cell>D+</cell><cell>D</cell><cell>F</cell>
+            </row>
+            <row bottom="minor">
+              <cell>72-75</cell><cell>65-71</cell><cell>62-64</cell><cell>58-61</cell><cell>50-57</cell><cell>0-49</cell>
+            </row>
+          </tabular>
+        </table>
+      </subsection>
+      <subsection xml:id="grading-policies">
+        <title>Other grading policies</title>
+        <p>
+          <dl>
+            <li>
+              <title>A note on due dates</title>
+              <p>
+                Most due dates are flexible,
+                and provided primarily for your benefit, to help with planning.
+                (A course without deadlines can be a disaster for those who procrastinate.)
+                One exception is the workshop activity before each test.
+                Because we can't begin the peer review portion of the workshop until the submission deadline passes,
+                we have to have a deadline for the activity to proceed.
+              </p>
+              <p>
+                A due date extension request form will be available via Moodle.
+                If you need more time to complete an assessment, simply fill out the form.
+                Unless you are contacted to say otherwise, you can assume that your request has been granted.
+              </p>
+            </li>
+            <li>
+              <title>Revisions</title>
+              <p>
+                For both unit tests and tutorial assignments,
+                you will be invited to submit revisions for any incorrect work.
+                Revisions must be submitted within <alert>one week</alert> of receiving your feedback.
+                Tutorial revisions can be handed in during the following week's tutorial,
+                and satisfactory revisions will raise your tutorial grade to 100%.
+              </p>
+              <p>
+                For test revisions, there will be a submission form available on Moodle.
+                You may either:
+                <ol>
+                  <li>
+                    <p>
+                      Submit a revision for <alert>one</alert> problem,
+                      in which case your revised grade will replace the original score, or
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Submit revisions for all problems,
+                      in which case each correct revision will earn you back 50% of the points originally lost.
+                    </p>
+                  </li>
+                </ol>
+              </p>
+              <p>
+                Your revision must contain not only corrected work,
+                but also a reflection on your original work:
+                <ul>
+                  <li>
+                    <p>
+                      What was incorrect on your previous attempt?
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      What factors contributed to getting the question wrong?
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      What have you learned in the meantime that changed your understanding of the question?
+                    </p>
+                  </li>
+                </ul>
+              </p>
+              <p>
+                Note that you will not be able to submit revisions for the fourth test,
+                since we will not be able to have feedback returned to you before the end of the semester,
+                and we cannot ask for term work to be submitted during the exam period.
+              </p>
+            </li>
+            <li>
+              <title>Dropping lowest grades</title>
+              <p>
+                For tutorials and online homework, your lowest two grades will be dropped.
+                If you are unable to write one of the tests during the scheduled test window,
+                please let me know and I will reschedule it for you.
+              </p>
+            </li>
+          </dl>
+        </p>
+      </subsection>
+    </section>
+
+    <section xml:id="section-communication">
+      <title>Communication</title>
+      <p>
+        The following communication channels are available in this course:
+        <ol>
+          <li>
+            <title>Forums</title>
+            <p>
+              Given the size of this class, we will probably not get much use out of a discussion forum.
+              If there is interest in having this, I can set it up.
+              Otherwise, we should probably be able to take care of most discussion
+              during class time and student hours.
+            </p>
+          </li>
+
+          <li>
+            <title>WeBWorK</title>
+            <p>
+              In our WeBWorK online homework system,
+              there is an <q>Email Instructor</q> button you can click to send feedback.
+              This is useful if you think there's an error in the question,
+              or if you've tried it several times and can't figure out why you're wrong.
+              That email comes with a link I can use to jump directly to your version of the question,
+              and see what answers you've tried.
+            </p>
+          </li>
+          <li>
+            <title>Email</title>
+            <p>
+              You can email me for questions that aren't related to course content.
+              For example, if you have to miss class, or a test, you can email me to let me know.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </section>
+
+    <section xml:id="sec-policies">
+      <title>Course policies (an FAQ)</title>
+      <p>
+        This section deals with questions about accommodations, missed tests,
+        and other exceptional (yet common) cases.
+      </p>
+      <p>
+        <ol>
+          <li>
+            <title>This week is super busy and I don't think I can finish the homework on time. Can I have an extension?</title>
+            <p>
+              Yes. There's a form for that, provided on Moodle.
+              I don't need to know why you need the extension; just what you want extended,
+              when you want it extended to, and whether you need anything from me to help complete the work.
+            </p>
+          </li>
+          <li>
+            <title>I'm really not comfortable with this whole team thing. What can I do?</title>
+            <p>
+              The team-based discussions are a learning tool, with a lot of very good evidence to support their effectiveness.
+              But they are an alternative to lecture, and not part of the assessment.
+              If you can learn better by working on your own, you can.
+              You might find that the classes are not as useful to you, but the textbook is a great resource,
+              and you can always meet during office hours to ask questions one-on-one.
+            </p>
+          </li>
+          <li>
+            <title>What happens if I get sick?</title>
+            <p>
+              I'll do my best to be accommodating of any illness that interrupts your studies.
+              There is no need to provide details of the illness.
+              If you miss a week or more of work, please get in touch to make a plan for catching up.
+              One of the biggest challenges in math is that once you fall behind,
+              it's difficult to catch up on your own.
+            </p>
+
+            <p>
+              If you're staying home to avoid spreading illness to others (thank you!),
+              but well enough to attend class, I'll try to provide you with a video link via Teams or Zoom.
+            </p>
+          </li>
+          <li>
+            <title>What exactly does academic honesty mean?</title>
+            <p>
+              In short, that any work you represent as your own, is your own.
+              Much of your work can be done in groups, but not all of it.
+              I will assume that you have access to a calculator,
+              including online tools (like <url href="https://www.symbolab.com/">Symbolab</url>)
+              that give you step-by-step solutions.
+            </p>
+            <p>
+              Use of these tools is acceptable, but take care that you are not overly reliant on them.
+              What is not acceptable is having someone else do your work for you.
+              This includes tutors, classmates, friends, family members, and online <q>homework help</q> sites.
+              If you submit work that somebody else did for you,
+              you are committing an academic offence.
+            </p>
+            <p>
+              Penalties for academic dishonesty are outlined in the
+              <url href="https://www.uleth.ca/policy/resources/student-discipline-policy-academic-offences-undergraduate-students">Academic Calendar</url>.
+              Depending on the severity of the offence, penalties for a first offence can range from a grade of zero on an assessment,
+              to an F in the courses.
+              Academic offences are also reported to the Dean of Arts &amp; Sciences.
+              They keep a record of each offence, and students with multiple offences can be subject to supplementary discipline.
+            </p>
+          </li>
+          <li>
+            <title>Does that mean I'm not allowed to get help with my homework?</title>
+            <p>
+              Not at all! But keep in mind that your course instructors will be available for help,
+              free of charge. (OK, maybe not free of charge, but you've already paid for it with your tuition.)
+              We will be responding on the discussion forum regularly,
+              There will be time to ask questions in every class, and there will be online office hours.
+              The Student Success Centre will also be running free help sessions (details TBA).
+            </p>
+            <p>
+              Some of you may still decide to pay for tutoring, and that's fine.
+              But you have a duty to disclose sources of help on an assignment,
+              and the individual tests are still tests, even if you won't have someone watching over your shoulder.
+            </p>
+            <p>
+              You should probably avoid the various paid <q>homework help</q> websites.
+              Most of these don't offer help. They offer worked solutions for a price.
+              Getting those solutions won't help with your understanding.
+              More importantly, the people working for these sites are paid (poorly) per solution,
+              and they often provide incorrect and/or badly written work.
+              (We saw plenty of examples of this last Spring, and yes, all those students now have discipline reports on file.)
+            </p>
+          </li>
+          <li>
+            <title>What do I do if I can't write a test during the scheduled time?</title>
+            <p>
+              If you know in advance that you will not be able to write during the test window,
+              let me know, and I'll arrange for an alternate time.
+              If you miss a test due to illness, your test score will be replaced by your exam grade,
+              or the average of your other three tests, whichever is higher.
+            </p>
+          </li>
+          <li>
+            <title>What if I miss the final exam?</title>
+            <p>
+              If you are unable to write the final exam, you will need to contact Academic Advising.
+              They are responsible for authorizing rescheduling of exams.
+              Usually if you miss an exam due to illness, an incomplete grade is recorded.
+              You will write a makeup exam at a later date, at which point your grade will be updated.
+            </p>
+          </li>
+          <li>
+            <title>Do I need a doctor's note?</title>
+            <p>
+              No. This wastes health care resources and your time.
+              Just email me to say you were sick, and spare me the details.
+              However, if you miss more than one test due to illness,
+              we'll need to meet to discuss how to adjust your grade.
+            </p>
+          </li>
+          <li>
+            <title>I receive learning accommodations. What arrangements can I make?</title>
+            <p>
+              First, make sure that you have registered with the University's
+              <url href="https://www.uleth.ca/ross/accommodated-learning-centre">Accommodated Learning Centre</url>.
+              No need to let me know: they notify me of every student with accommodations.
+            </p>
+
+            <p>
+              Some accommodations will look a bit different this year,
+              but exam accommodations such as extra time are still possible.
+            </p>
+
+            <p>
+              If there are any adjustments I can make
+              to facilitate your learning, please do not hesitate to get in touch with me.
+              All students deserve an equal opportunity to learn.
+              Note that the <init>HTML</init> textbook is designed with accessibility in mind,
+              and should work with screen readers.
+              However, I regret that we have not had the time (or paid help) necessary to add elements such as alt-text descriptions for images.
+              It's on the to-do list, but that list is long, and growing.
+            </p>
+          </li>
+          <li>
+            <title>Life intervened and I can't keep up this week. What do I do?</title>
+            <p>
+              Send me an email. Extensions are usually granted as long as they're granted ahead of time.
+              Online homework extensions need to be in place before solutions become available.
+              Book an appointment with me as soon as you feel like you're falling behind and I'll do my best to get you up to speed.
+            </p>
+          </li>
+        </ol>
+      </p>
+    </section>
+        
+    <section xml:id="section-outcomes">
+      <title>Learning outcomes for Math 2575</title>
+      <p>
+        This page outlines the list of competencies each student is expected to achieve in Math 2575.
+        The number following each outcome below indicates the corresponding textbook section.
+        The online homework, tutorial assignments, and tests are all designed to help you achieve these outcomes.
+      </p>
+
+      <p>
+        By the end of the course, you should be able to:
+        <ol marker="A.">
+          <li>
+            <p>
+              General skills
+              <ol marker="1)">
+                <li>
+                  <p>
+                    Communicate mathematical results clearly and effectively
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    Use software to assist with computational aspects of the course
+                  </p>
+                </li>
+              </ol>
+            </p>
+          </li>
+          <li>
+            <p>
+              Chapter 12: Vectors
+              <ol marker="1)">
+                <li>
+                  <p>
+                    Use dot and cross products to compare vectors and construct vectors such as projections and normal vectors
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    Use vectors to describe equations of lines and planes
+                  </p>
+                </li>
+              </ol>
+            </p>
+          </li>
+          <li>
+            <p>
+              Chapter 13: Vector-Valued Functions
+              <ol marker="1)">
+                <li>Understand the relationship between the formula for a vector-valued function and its graph (13.1)</li>
+                <li>Apply the algebra of vectors to vector-valued functions (13.1)</li>
+                <li>Apply concepts of calculus (limit, derivative, antiderivative) to vector-valued functions (13.2)</li>
+                <li>Understand the significance of the derivative of a vector-valued function in terms of tangents (13.2)</li>
+                <li>Use vector-valued functions to describe motion (velocity, acceleration, <etc/>) (13.3)</li>
+                <li>Compute the unit tangent and normal vectors and understand their significance (13.4)</li>
+                <li>Compute the curvature of a vector-valued function (13.5)</li>
+              </ol>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Chapter 14: Differential Calculus in Several Variables
+              <ol marker="1)">
+                <li>Explain what it means for a function of several variables to be differentiable (14.1)</li>
+                <li>Compute and apply the total differential of a function of several variables (14.1)</li>
+                <li>Understand and apply the chain rule for functions of several variables (14.2)</li>
+                <li>Describe the chain rule in terms of matrix multiplication (14.6)</li>
+                <li>Understand the significance of the gradient vector (14.3)</li>
+                <li>Compute the directional derivative of a function of several variables (14.3)</li>
+                <li>Determine the equation of the tangent plane to a surface in three dimensions (14.4)</li>
+                <li>Find and classify critical points for functions of two variables (14.5)</li>
+                <li>Determine the absolute maximum and minimum values of a function subject to a constraint (14.5, 14.7)</li>
+              </ol>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Chapter 15: Integral Calculus in Several Variables
+              <ol marker="1)">
+                <li>Understand the definition and properties of a double integral (15.1, 15.2)</li>
+                <li>Evaluate a double integral by writing it as an iterated integral (15.1)</li>
+                <li>Change the order of integration in a double integral (15.1, 15.2)</li>
+                <li>Evaluate a double integral using polar coordinates (15.3)</li>
+                <li>Use double integrals to compute centre of mass and moments of inertia (15.4)</li>
+                <li>Set up and evaluate a triple integral in rectangular coordinates (15.6)</li>
+                <li>Use cylindrical and spherical coordinates to evaluate a triple integral (15.7)</li>
+                <li>Use a general change of variables to evaluate a double or triple integral (15.8)</li>
+                <li>Determine the best method (or coordinate system) to solve a double or triple integral</li>
+              </ol>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Chapter 16: Vector Calculus
+              <ol marker="1)">
+                <li>Set up and evaluate line integrals of scalar and vector fields (15.1, 15.3)</li>
+                <li>Compute the divergence and curl of a vector field, and interpret their meaning (15.2)</li>
+                <li>Determine if a vector field is conservative, and if so, find a potential function (15.3)</li>
+                <li>Understand and apply the Fundamental Theorem of Calculus for line integrals (15.3)</li>
+                <li>Understand and apply Green's Theorem (15.4)</li>
+                <li>Describe a surface in space using parametric equations (15.5)</li>
+                <li>Compute the surface area of a parametric surface (15.5)</li>
+                <li>Set up and evaluate the integral of a vector field over a surface (15.6)</li>
+                <li>Understand and apply Stokes' Theorem (15.7)</li>
+                <li>Understand and apply the Divergence Theorem (15.7)</li>
+                <li>Compare and contrast the different integral theorems, and the relationships between them</li>
+              </ol>
+            </p>
+          </li>
+        </ol>
+      </p>
+    </section>
+    
+    <section xml:id="section-schedule">
+      <title>Course schedule</title>
+        <p>
+          We will follow the schedule below as closely as possible.
+          Some variations will inevitably occur.
+          In-class problems will be chosen from the indicated sections.
+        </p>
+        
+        <table xml:id="table-schedule">
+          <title>Schedule for Fall 2023</title>
+          <tabular>
+            <col width="30%"/>
+            <col width="30%"/>
+            <col width="40%"/>
+            <row bottom="major">
+              <cell>Monday</cell><cell>Wednesday</cell><cell>Tutorial</cell>
+            </row>
+            <row>
+              <cell></cell>
+              <cell>
+                <p>
+                  Sept. 6: Syllabus, overview.
+                </p>
+              </cell>
+              <cell><p>
+                Review of vectors.
+              </p></cell>
+            </row>
+            <row>
+              <cell><p>
+                Sept. 11: RAP 1
+              </p></cell>
+              <cell><p>
+                Sept. 12: 13.1 and 13.2
+              </p>
+            </cell>
+            <cell><p>
+              Vector-valued functions
+            </p></cell>
+            </row>
+            <row>
+              <cell><p>
+                Sept. 18: 13.3
+              </p></cell>
+              <cell><p>
+                Sept. 20: 13.4
+              </p></cell><cell><p>
+                Motion, unit tangent and normal vectors
+              </p></cell>
+            </row>
+            <row>
+              <cell><p>
+                Sept. 25: 13.5
+              </p></cell>
+              <cell><p>
+                Sept. 27: Ch. 13 wrap-up
+              </p></cell><cell><p>
+                No tutorial
+              </p></cell>
+            </row>
+            <row>
+              <cell><p>
+                Oct. 2: RAP 2
+              </p></cell><cell><p>
+                Oct. 4: 14.1
+              </p>
+            </cell><cell><p>
+              Tangent planes and linear approximation
+            </p></cell>
+            </row>
+            <row>
+              <cell><p>
+                Oct. 9: Thanksgiving
+              </p></cell><cell><p>
+                Oct. 11: 14.2
+              </p></cell><cell><p>
+                Chain rule
+              </p></cell>
+            </row>
+            <row>
+              <cell><p>
+                Oct. 16: 14.3 and 14.4
+              </p></cell><cell><p>
+                Oct. 18: 14.5
+              </p></cell><cell><p>
+                Integration review
+              </p></cell>
+            </row>
+            <row>
+              <cell><p>
+                Oct. 23: RAP 3
+              </p></cell><cell><p>
+                Oct. 25: 15.1 and 15.2
+              </p></cell><cell><p>
+                Double integrals
+              </p></cell>
+            </row>
+            <row>
+              <cell><p>
+                Oct. 30: 15.3
+              </p></cell><cell><p>
+                Nov. 1: 15.6
+              </p></cell><cell><p>
+                Applications of integrals (see 15.4)
+              </p></cell>
+            </row>
+            <row>
+              <cell><p>
+                Nov. 6: 15.7
+              </p></cell><cell><p>
+                Nov. 8: 15.8
+              </p></cell><cell><p>
+                Triple integrals
+              </p></cell>
+            </row>
+            <row>
+              <cell><p>
+                Nov. 20: RAP 4
+              </p></cell><cell><p>
+                Nov. 22: 16.1 and 16.2
+              </p></cell>
+              <cell><p>
+                Divergence, gradient, and curl
+              </p></cell>
+            </row>
+            <row>
+              <cell><p>
+                Nov. 27: 16.3
+              </p></cell><cell><p>
+                Nov. 29: 16.4
+              </p></cell><cell><p>
+                Line integrals
+              </p></cell>
+            </row>
+            <row>
+              <cell><p>
+                Dec. 4: 16.5 and 16.6
+              </p></cell><cell><p>
+                Dec. 6: 16.7
+              </p></cell><cell>No tutorial</cell>
+            </row>
+          </tabular>
+        </table>
+    </section>
+  </article>
+
+</pretext>

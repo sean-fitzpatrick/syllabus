@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+    <section xml:id="sec-howto">
+      <title>Navigating the Course (a short how-to guide)</title>
+      
+      <p>
+        Doing well in calculus doesn't require any special talent.
+        It mostly requires good organization, a bit of perserverance, and knowing when to ask for help.
+        (See <xref ref="section-help"/> for ways to get help.)
+      </p>
+
+      <p>
+        We try to keep the workload fairly consistent throughout the semester,
+        which may be unlike other courses that tend to ramp up toward a midterm or big assignment.
+        Figure out what needs to be done each week, set aside time to get it done, and stick to your schedule.
+      </p>
+
+      <p>
+        There are a few non-mathematical skills that you might lack coming into the course that take time to develop,
+        but will come in handy throughout your education:
+        <ul>
+          <li>
+            <p>
+              Reading the textbook. The way you read a textbook is very different than other books!
+              You should expect to jump around, skim in some places, read deeply in others,
+              and always be willing to pause to ask questions, try examples, <etc/>
+              See below for more details.
+            </p>
+          </li>
+          <li>
+            <p>
+              Managing your time. You are probably going to be annoyed with all the due dates in this course.
+              Yes, there are a lot. But they're designed to reflect a recommended pacing of the course material.
+              Many items (like the reading assignments) are meant to be short (an hour or less),
+              and ideally completed the night (or morning) before you come to class.
+            </p>
+
+            <p>
+              The more you can stay on top of things, or even work ahead, the easier you'll find this course.
+            </p>
+          </li>
+          <li>
+            <p>
+              Studying. Keeping up with the homework should give you some confidence that you can manage the computational problems,
+              but you can expect to be tested on your knowledge of definitions, concepts, theorems, <etc/>.
+              A great way to set yourself up for success is to take notes as you read the book.
+              If something has a heading (like Definition, Theorem, or Key Idea), it is probably something you want to make a note of!
+              When you review your notes, try to come up with examples on your own, and think of where you've seen these things used during class.
+            </p>
+          </li>
+        </ul>
+      </p>
+
+      <paragraphs>
+        <title>Online homework</title>
+        
+        <p>
+          Online homework is assigned every week.
+          Your answers are graded automatically by the computer,
+          you get immediate feedback on whether or not your answer is correct,
+          and you usually get unlimited attempts to get a question right if you make a mistake on your first try.
+          (Multiple choice questions are a notable exeception to this policy.)
+        </p>
+
+        <p>
+          One of the best things you can do is to start the online homework right away.
+          The exercises will be more useful to you if you work on them at the same time that you are seeing similar problems in class,
+          and/or in the textbook.
+        </p>
+
+        <p>
+          Doing the problems early gives you plenty of time to ask for help on the ones you get stuck on,
+          and doing a few each night is much less stressful than leaving them all for an hour before the homework is due.
+        </p>
+      
+      </paragraphs>
+
+      <paragraphs>
+        <title>Homework and the AI Penalty</title>
+        
+        <p>
+          OK, we get it: homework can be a drag, especially if you're stuck on a problem.
+          But it's there for a reason: it helps you learn the material!
+          Suffering through the homework is one of the best ways to prepare for a test.
+        </p>
+
+        <p>
+          Unfortunately, a trend has emerged recently:
+          it is no longer true that having a high average on the homework will translate to high scores on the tests.
+          Some students manage 100% on the homework (and get the whole thing done in only a few minutes!)
+          and then go on to fail all the tests.
+        </p>
+
+        <p>
+          A <url href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6868618" visual="papers.ssrn.com/sol3/papers.cfm?abstract_id=6868618">
+          recent study involving Chinese high school students</url> explains the trend.
+          Among students who haven't used AI, the old correlation holds: high homework scores correspond to high test scores.
+          Among heavy AI users, it's exactly the opposite: homework scores are high, while test scores are very low.
+          (They did note one exception: students who reported using AI, but who spent a longer time doing the homework,
+          did almost as well as students who avoided AI altogether.)
+        </p>
+
+        <p>
+          Since only 10% of your grade comes from homework (15% if you count the reading questions),
+          and over 60% of your grade comes from supervised tests and exams,
+          you may want to think twice before you outsource your homework to the machines.
+        </p>
+      </paragraphs>
+
+      <paragraphs>
+        <title>Class meetings</title>
+        
+        <p>
+          We have two 75 minute classes and one 50 minute tutorial every week.
+          Each week there will be assigned readings, along with reading exercises to check your comprehension.
+          The intention is to help make sure that you arrive in class prepared to discuss the course material.
+          It's quite common that something won't make sense the first time you see it,
+          so don't worry if you're confused by some of the assigned reading.
+          The second exposure in class should hopefully make a little more sense,
+          and by the time you try things for the third time on the homework, it'll be starting to sink in.
+        </p>
+
+        <p>
+          In most classes you can expect:
+          <ul>
+            <li>
+              <p>
+                A review of the assigned reading,
+                with some time to ask questions.
+              </p>
+            </li>
+            <li>
+              <p>
+                A few examples to help illustrate the types of problems we expect you to be able to do.
+              </p>
+            </li>
+            <li>
+              <p>
+                An in-class <q>peer instruction</q> activity, intended to support conceptual understanding.
+                There will be both digital and analog versions; see <xref ref="sec-grading"/> for details.
+              </p>
+            </li>
+          </ul>
+          The more you can prepare before class, the more you will get out of each class.
+        </p>
+
+        <p>
+          The tutorial each week will involve a short assignment that you will be able to work together on,
+          with help from the instructors in the room.
+          The point of the tutorial assignment is to give you some exposure to the types of questions we expect you to be able to do,
+          as well as some feedback on how you're doing.
+          This is a low-stakes opportunity to find out if you don't know how to do a certain type of problem,
+          or if the way that you've been doing a question is not the way we'll expect you to do it on a test.
+        </p>
+      </paragraphs>
+
+      <paragraphs>
+        <title>Using the textbook</title>
+
+        <p>
+          Reading a textbook (especially for a technical subject like mathematics) is a skill you have to learn and practice.
+          A math book can't be read like a novel. It requires some effort and interaction.
+        </p>
+
+        <p>
+          Some general suggestions:
+          <ol>
+            <li>
+              <p>
+                On your first pass through a section, just scan. Skip the explanatory text.
+                Make a note of the significant parts, like definitions and theorems.
+                (You may even want to keep a notebook where you record all the definitions and theorems for yourself.)
+              </p>
+            </li>
+            <li>
+              <p>
+                Next, read the content of the definitions and theorems.
+                <alert>Take notes</alert> as you read this material, and use them later for studying.
+                Do you understand what they're saying? (On first glance, it's quite likely that you don't.)
+                Now you can read the surrounding explanatory text, to see if it sheds any light.
+              </p>
+            </li>
+            <li>
+              <p>
+                Next, move on to the examples.
+                At this point you might know what the definitions and examples <em>say</em>,
+                but this doesn't mean you know how they are <em>used</em>.
+                The examples will help illustrate this.
+              </p>
+
+              <p>
+                In the HTML version of the book, the solutions to each example are initially hidden.
+                Write down the problem in the example, and see if you can solve it yourself.
+                Don't worry if you get stuck. Just make a reasonable attempt.
+                Now you're ready to look at the solution, and see how it compares to your attempt.
+                If your results differ from the results in the solution, stop and think.
+                See if you can see where you went wrong.
+              </p>
+
+              <p>
+                Note that many examples have two types of solution: written, and video.
+                You can pick whichever format works better for you.
+              </p>
+            </li>
+            <li>
+              <p>
+                Finally, try the exercises!
+                There are some exercises that are designed to be done as you read;
+                these are included in the reading assignments and are marked as <q>PROTEUS Exercise</q>.
+                (The PROTEUS name comes from an NSF research study that is looking into the use of these exercises.)
+              </p>
+
+              <p>
+                At the end of each section you'll find the homework problems.
+                Not all of them will be assigned, although you are of course free to do more than the assigned problems.
+              </p>
+            </li>
+          </ol>
+        </p>
+      </paragraphs>
+
+      <p>
+        One last bit of advice would be to find a study group.
+        You will learn more by sharing (and critiquing) ideas with classmates,
+        and meeting regularly will help you stay on track with your homework.
+      </p>
+    </section>

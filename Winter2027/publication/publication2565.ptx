@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<publication>
+    <!-- directories are relative to the main source PreTeXt file -->
+    <source>
+        <directories generated="../generated-assets"/>
+        <version include="2565"/>
+    </source>
+    <!-- <common>
+      <chunking level="0"/>      
+    </common> -->
+    <html embed-button="yes">
+      <brandlogo url="https://www.uleth.ca/artsci/math-computer-science/" source="UofL_Symbol_RGB_Yellow.svg" />
+    </html>
+    <latex print="yes" sides="one">
+        <page>
+          <geometry>margin=2cm</geometry>
+        </page>
+      </latex>
+</publication>

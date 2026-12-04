@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<frontmatter label="cover">
+  <bibinfo>
+    <author>
+      <personname>Sean Fitzpatrick</personname>
+      <department>
+        <line>Department of Mathematics and Computer Science</line>
+        <line>Faculty of Arts and Sciences</line>
+      </department>
+      <institution>University of Lethbridge</institution>
+      <email>sean.fitzpatrick@uleth.ca</email>
+    </author>
+      <date>Fall 2026</date>
+  </bibinfo>
+
+  <titlepage>
+    <titlepage-items />
+  </titlepage>
+
+</frontmatter>

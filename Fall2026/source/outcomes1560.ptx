@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<section xml:id="section-outcomes">
+      <title>Learning outcomes for Math 1560</title>
+      <p>
+        This page outlines the list of competencies you want to achieve in Math 1560.
+        There are five <q>big themes,</q> corresponding to the five chapters of the textbook.
+        (The number following each outcome below indicates the corresponding textbook section.)
+        The online homework, tutorial assignments, and tests are all designed to help you achieve these outcomes.
+      </p>
+
+      <p>
+        By the end of the course, you should be able to:
+        <ul marker="">
+          <li>
+            <p>
+              Chapter 1: Limits and continuity
+              <ol>
+                <li>Explain the concept of a limit using graphical and numerical information. (1.1)</li>
+                <li>Apply limit laws in an abstract setting (explicit functions not given). (1.3)</li>
+                <li>Use algebraic (or trigonometric) manipulation to evaluate limits. (1.3)</li>
+                <li>Algebraically and graphically determine one-sided limits of piecewise-defined functions. (1.4)</li>
+                <li>Use correct notation throughout a limit calculation.(1.3, 1.4)</li>
+                <li>Explain the meaning of continuity, both precisely and intuitively. (1.5)</li>
+                <li>State and apply the <term>Intermediate Value Theorem</term>. (1.5)</li>
+                <li>Evaluate limits involving infinity and determine asymptotic behaviour of a function. (1.6)</li>
+              </ol>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Chapter 2: Derivatives
+              <ol>
+                <li>State and apply the limit definition of the derivative. (2.1)</li>
+                <li>Explain the meaning of the derivative in terms of rates of change. (2.1,2.2)</li>
+                <li>State and apply derivative rules (sum, constant, power, product, quotient). (2.3, 2.4)</li>
+                <li>Calculate derivatives using the chain rule. (2.5)</li>
+                <li>Use implicit and logarithmic differentiation. (2.6)</li>
+                <li>Work with inverse functions and their derivatives. (2.7)</li>
+              </ol>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Chapter 3: Graphical behaviour of functions
+              <ol>
+                <li>Determine maximum and minimum values of a continuous function on a closed interval. (3.1)</li>
+                <li>Identify and classify critical points (3.1, 3.3)</li>
+                <li>Explain the relationship between the first derivative and the shape of a graph. (3.3)</li>
+                <li>Use the second derivative to determine concavity, and understand its significance. (3.4)</li>
+                <li>Produce an accurate sketch of the graph of a function without the use of technology. (3.5)</li>
+              </ol>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Chapter 4: Applications of the derivative
+              <ol>
+                <li>Solve word problems involving related rates of change. (4.2)</li>
+                <li>Solve word problems involving optimization. (4.3)</li>
+                <li>Use linear approximations to estimate function values. (4.4)</li>
+                <li>Compute the Taylor polynomial of a function to a specified degree. (4.5)</li>
+              </ol>
+            </p>
+          </li>
+
+          <li>
+            <p>
+              Chapter 5: Integration
+              <ol>
+                <li>Compute antiderivatives and solve initial value problems. (5.1)</li>
+                <li>Know and apply properties of definite integrals. (5.2)</li>
+                <li>Explain the Riemann sum definition of the integral, and use it to approximate an integral. (5.3)</li>
+                <li>Use Part I of the <init>FTC</init> to compute derivatives of functions defined as integrals. (5.4)</li>
+                <li>Use Part II of the <init>FTC</init> to evaluate simple definite integrals. (5.4)</li>
+                <li>Use the method of substitution to evaluate definite and indefinite integrals. (6.1)</li>
+                <li>Set up and evaluate a definite integral to compute area between curves. (5.4)</li>
+              </ol>
+            </p>
+          </li>
+        </ul>
+      </p>
+    </section>

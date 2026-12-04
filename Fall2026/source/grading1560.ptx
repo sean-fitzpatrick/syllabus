@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+    <section xml:id="sec-grading">
+      <title>Assessments and Grading</title>
+      <p>
+        Math 1560 will involve a combination of computational and conceptual assessment.
+        It's possible you will feel that the computational content is outdated;
+        after all, computers are capable of performing all the basic calculations in this class.
+        Even so, chances are that you will prefer the computations to the concepts.
+        This is all right: thinking carefully about mathematical ideas is new territory. 
+      </p>
+
+      <p>
+        If you're taking calculus for a non-math major,
+        it's likely that your program mostly cares about you building computational fluency.
+        But some of you will also go on to take other mathematics courses,
+        and (perhaps contrary to your prior experience) math is more about working with definitions and theorems
+        than it is about calculating things.
+        The good news is that, regardless of why you're here,
+        working through both the mechanics and the theory of calculus builds your brain:
+        the real reason calculus is required is that it helps develop capacity in problem solving and careful thinking.
+      </p>
+
+      <p>
+        Note that the reading assignments and homework assignments are completed
+        <em>in the textbook</em> using the Runestone platform.
+        For each assignment there will be a link in Moodle that takes you directly to the assignments.
+        The in-class assignments are also powered by Runestone,
+        although they aren't directly part of the book.
+      </p>
+
+      <p>
+        You can complete the reading and homework assignments on the assignment page,
+        but you can also simply answer the questions directly in the textbook, as you read.
+        Either way, your answers will be recorded, and you will get credit for doing the problems.
+        (I do not assign <em>all</em> of the exercises as homework,
+        so you may prefer to look at these on the assignment page, so you know which ones are assigned.)
+      </p>
+      
+      <p>
+        The various graded components of the course are explained below.
+        <dl>
+          <li>
+            <title>Reading Assignments (5%)</title>
+            <p>
+              Each week there will be a reading assignment. The reading assignments have two goals:
+              <ol>
+                <li>
+                  <p>
+                    To prepare you for the work we'll be doing in class.
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    So that you can learn how to use a textbook! (It's harder than you might think.)
+                  </p>
+                </li>
+              </ol>
+            </p>
+
+            <p>
+              Some reading questions are interactive;
+              other questions are written response problems.
+              I will attempt to read everyone's responses, but due to the size of the class,
+              I won't always be able to provide feedback.
+            </p>
+
+            <p>
+              For written response questions, you will get full marks for any reasonable attempt at an answer,
+              even if your answer is incorrect.
+              The other question types will give you immediate feedback on your answer,
+              and if you're incorrect, you can keep trying until you get the correct answer.
+            </p>
+
+            <p>
+              Reading assignments are due every <em>Monday</em> at 11:59 pm,
+              beging with Readings 0 and 1 on September 14.
+            </p>
+          </li>
+
+          <li>
+            <title>In-class assignments (5%)</title>           
+            
+            <p>
+              In-class assignments will be administered through the textbook on Runestone,
+              and, as the name suggests, are done in class.
+              Each assignment will consist of several conceptual multiple-choice problems.
+            </p>
+
+            <p>
+              Everyone will answer the questions individually first.
+              Once responses are collected, you will be given time to discucss your answers,
+              and then you will vote again. The goal is to reach something close to consensus in the second round;
+              if we don't, we'll take further time to discuss what the correct answer is.
+            </p>
+
+            <p>
+              Grading for in-class assignments will be entirely participation-based.
+            </p>
+          </li>
+
+          <li>
+            <title>Online Homework (10%)</title>
+            <p>
+              The homework, like tutorial,
+              will focus on building fluency with the computational procedures of calculus.
+              You can expect a new problem set every week.
+              Homework will be assigned (and completed) in the textbook, via Runestone.
+            </p>
+
+            <p>
+              Online homework will be due every <alert>Saturday</alert> at 11:59 pm,
+              beginning with Homework 1 on September 19th.
+            </p>
+          </li>
+          
+          <li>
+            <title>Tutorials (15%)</title>
+            <p>
+              Every tutorial will involve an assignment to be completed.
+              You will be encouraged to work on these problems (and submit) in groups.
+              Evaluation will be strictly <em>formative</em>:
+              you will receive feedback on the work that you submit,
+              and a grade of 1 or 2.
+            </p>
+            <p>
+              A grade of 2 indicates that you have done the work correctly,
+              or that any errors are minor, and don't indicate misunderstanding.
+              A grade of 1 indicates that you've made mistakes that need to be corrected.
+              We will do our best to return your feedback prior to the next tutorial.
+            </p>
+            <p>
+              If you receive a grade of 1 on a tutorial,
+              you can upgrade your score to a 2 by attending office hours
+              to demonstrate how to do the question correctly.
+            </p>
+          </li>
+
+          <li>
+            <title>Concept quizzes (10%)</title>            
+            <p>
+              We will have several in-class multiple-choice quizzes.
+              The quizzes will consist of conceptual problems similar to the ones you'll
+              see on the in-class assignments.
+            </p>
+
+            <p>
+              The concept quizzes are <em>two-stage</em> quizzes.
+              You will first complete the quiz individually,
+              and then retake the quiz as a group.
+            </p>
+
+            <p>
+              The group part is done using <em>scratch cards</em>.
+              Once your group has agreed on a correct answer,
+              you scratch off the corresponding box to see it is correct.
+              Your score is based on the number of attempts used to reveal the correct answer.
+            </p>
+
+            <p>
+              Your grade on each quiz will be either 50% individual plus 50% group,
+              or 100% individual: whichever is higher.
+            </p>
+          </li>
+ 
+          <li>
+            <title>Term Tests (25%)</title>
+            <p>
+              There will be three term tests, done during class time.
+              The tests will consist of written answer (pencil and paper) problems,
+              similar to the ones you encounter on the homework, and in class and tutorial.
+            </p>
+
+            <p>
+              If you write all three tests, your lowest score will be weighted at 5%,
+              and the other two tests will be weighted at 10% each.
+            </p>
+
+            <p>
+              If you miss a test, the other two tests will be worth 10% each,
+              and the remaining 5% will be added to the weight of the final exam.
+            </p>
+          </li>
+
+          <li>
+            <title>Final exam (30%)</title>
+            <p>
+              There will be a standard, cumulative final exam during the exam period.
+              The exam will be in person, but you will be allowed to bring a formula sheet and a calculator.
+            </p>
+            <p>
+              Final exams are scheduled by the Registrar's Office toward the end of September.
+              I will post an announcement on Moodle once the exam timetable is available.
+            </p>
+          </li>
+        </dl>
+      </p>
+      <p>
+        Each of the grade components above will be assigned a numerical score.
+        These will be added to get a score out of 100.
+        Your score out of 100 is converted into a letter grade according to the following table.
+      </p>
+      <table xml:id="table-lettergrade">
+        <title>Conversion of percentage scores to letter grades in Math 1560</title>
+        <tabular>
+          <col right="minor"/><col/>
+          <row header="yes" bottom="minor">
+            <cell>Letter</cell><cell>Percentage</cell>
+          </row>
+          <row>
+            <cell>A+</cell><cell>97-100</cell>
+          </row>
+          <row>
+            <cell>A</cell><cell>92-96</cell>
+          </row>
+          <row>
+            <cell>A-</cell><cell>89-91</cell>
+          </row>
+          <row>
+            <cell>B+</cell><cell>86-88</cell>
+          </row>
+          <row>
+            <cell>B</cell><cell>80-85</cell>
+          </row>
+          <row>
+            <cell>B-</cell><cell>77-79</cell>
+          </row>
+          <row>
+            <cell>C+</cell><cell>74-76</cell>
+          </row>
+          <row>
+            <cell>C</cell><cell>68-73</cell>
+          </row>
+          <row>
+            <cell>C-</cell><cell>65-67</cell>
+          </row>
+          <row>
+            <cell>D+</cell><cell>60-64</cell>
+          </row>
+          <row>
+            <cell>D</cell><cell>50-59</cell>
+          </row>
+          <row>
+            <cell>F</cell><cell>0-49</cell>
+          </row>
+        </tabular>
+      </table>
+      
+      <paragraphs xml:id="grading-policies">
+        <title>Other grading policies</title>
+        <p>
+          <ul>
+            <li>
+              <title>Due dates</title>
+              <p>
+                Homework due dates are flexible,
+                and provided primarily for your benefit, to help with planning.
+                (A course without deadlines can be a disaster for those who procrastinate.)
+                I will grade each reading and homework assignment twice:
+                once the day after it's due, and again a week later.
+              </p>
+
+              <p>
+                Unless you have made arrangements with me due to exceptional circumstances,
+                work that is more than one week late will not be graded.
+              </p>
+            </li>
+              
+            <li>
+              <title>Dropping lowest grades</title>
+              <p>
+                No grades are dropped for tests,
+                although the lowest test grade recieves a lower weight, as described above.
+                The other assessment categories will be graded as follows:
+                <ul>
+                  <li>
+                    <p>
+                      Reading assignments: best 10 out of 13
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Homework assignments: best 10 out of 12
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      In-class assignments: best 9 out of 13
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Tutorials: best 9 out of 11
+                    </p>
+                  </li>
+                  <li>
+                    <p>
+                      Concept quizzes: best 5 out of 6
+                    </p>
+                  </li>
+                </ul>
+              </p>
+            </li>
+          </ul>
+        </p>
+      </paragraphs>
+    </section>
