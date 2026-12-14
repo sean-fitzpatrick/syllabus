@@ -49,6 +49,25 @@
         </p>
       </li>
 
+      <li component="3850">
+        <title>Course Textbook</title>
+        
+        <p>
+          <em>Linear Optimization: a Geometric Inquiry Course</em>, by Tien Chih.
+        </p>
+
+        <p>
+          We will mostly use the <url href="https://linopt.tienchih.org/docs/frontmatter.html" visual="linopt.tienchih.org/docs/">HTML version</url>
+          of the book. Other formats and resources are available at the
+          <url href="https://linopt.tienchih.org/" visual="linopt.tienchih.org">book home page</url>.
+        </p>
+
+        <p>
+          An additional reference is the book <em>Linear Programming and Its Applications</em>,
+          by James K. Strayer. I will have two copies of this book in my office that I can loan for short periods.
+        </p>
+      </li>  
+
       <li component="3410">
         <title>Course Textbook</title>
         
@@ -277,6 +296,21 @@
         <p>
           There is also a <q>tutorial</q> on Wednesday at 3:00 pm in SA 7212.
           Note that there is <alert>no tutorial</alert> on September 23, October 21, and November 18.
+        </p>
+      </li>
+
+      <li component="3850">
+        <title>Class Meetings</title>
+        <p>
+          Monday and Wednesday from 9:00 <ndash/> 10:15 am in SA 7212.
+        </p>
+      </li>
+
+      <li component="3850">
+        <title>Course Description</title>
+        <p>
+          Topics in linear programming, including polyhedral convexity,
+          the simplex algorithm, duality, and applications.
         </p>
       </li>
 

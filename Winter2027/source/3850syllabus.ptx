@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude" xml:lang="en-US">
+
+  <docinfo>
+    <initialism>M3850</initialism>
+    <directories external="../assets"/>
+  </docinfo>
+
+  <article xml:id="optimization-syllabus">
+    <title>Math 3850 Course Outline: Computational Optimization</title>
+
+    <xi:include href="./frontmatter.ptx"/>
+    <xi:include href="./common.ptx"/>
+    <xi:include href="./welcome.ptx"/>
+
+    <section xml:id="subsec-3850-description">
+      <title>Course description</title>
+      <p>
+        This is a <q>Topics in Mathematics</q> course,
+        which means we can more or less talk about whatever we want!
+        (At least, within reasonable limits suggested by the course title.)
+      </p>
+      <p>
+        What is <q>computational optimization</q>?
+        There are quite a few things that could fit this title.
+        Optimization is a topic that can be found in mathematics,
+        computer science, economics, and business.
+        Your first encounter with optimization was likely the <q>max/min</q> word problems in Calculus I.
+        Optimization reappears in multivariable calculus,
+        but this is not what we want to consider in this course.
+      </p>
+      <p>
+        Our focus will be on <em>linear optimization</em>,
+        which is often known as <em>linear programming</em>.
+        It is a common topic in business schools,
+        where it often appears under the heading of <q>operations research</q>.
+      </p>
+      <p>
+        The computational aspect of the course will come from the use of Sage
+        or Python to handle some of the more tedious calculations.
+      </p>
+    </section>
+    
+    <section xml:id="section-3850-grading">
+      <title>Grading and Assessment</title>
+
+      <p>
+        We will follow the lead of our textbook and take an <em>inquiry-based</em> approach to the course.
+        This means that class time will consist primarily of completing the guided activities in the textbook,
+        followed by discussion of the results.
+      </p>
+      
+      <p>
+        The inquiry-based approach describes how you will <em>learn</em>,
+        but does not necessarily have an imact on how you will be <em>graded</em>.
+        To provide some incentive for taking part in the in-class activities,
+        there will be a participation component to the grade.
+        The rest of your grade will come from homework, tests, and a project, as follows:
+      </p>
+
+      <p>
+        <dl>
+          <li>
+            <title>Participation (20%)</title>
+            <p>
+              During class, you will be working in groups to complete the activities in the textbook.
+              We will use two different mechanisms to track your progress in the course, worth 10% each:
+              <ul>
+                <li>
+                  <p>
+                    Exit slips: these will be brief questionnaires that you will complete and submit
+                    before the end of class; grading is based on completion.
+                    Exit slips will be used every Wednesday.
+                  </p>
+                </li>
+                <li>
+                  <p>
+                    Wiki pages: since most of the main theorems, definitions, and concepts
+                    will be developed in class, you will need a way to keep track of everything.
+                    Each group will have a Wiki page in Moodle that they can use to record results.
+                    Grading will also be based on completion.
+                  </p>
+                </li>
+                <li>
+                  <title>Homework (20%)</title>
+                  <p>
+                    Each week, I will assign homework questions from the textbook.
+                    You will complete these at home, and present your work in class.
+                    I will attempt to select students at random,
+                    so you should always be prepared to present a homework problem.
+                  </p>
+                  <p>
+                    Homework presentations will take place every Monday.
+                    I will grade your solutions according to the following scheme:
+                    <ul>
+                      <li>
+                        <p>
+                          2 points: your solution demonstrates understanding of the problem.
+                          (You don't have to get everything right, but you want to look like you know what you're doing.)
+                        </p>
+                      </li>
+                      <li>
+                        <p>
+                          1 point: you have worked on the problem, but didn't fully understand it.
+                        </p>
+                        <p>
+                          If you get a score of 1, you will have an opportunity to improve
+                          your solution based on the feedback you receive in class,
+                          and present your work again during office hours.
+                        </p>
+                      </li>
+                      <li>
+                        <p>
+                          0 points: you were not prepared to discuss the assigned problem.
+                        </p>
+                      </li>
+                    </ul>
+                  </p>
+
+                  <p>
+                    Depending on enrolment, each student will be called upon to present a solution
+                    3-4 times during the semester.
+                    You will be allowed to <q>pass</q> twice during the semester
+                    if you are selected to present a problem, and have nothing prepared to present.
+                    A grade of 0 will only be assigned after you have used both of your passes.
+                  </p>
+                </li>
+
+                <li>
+                  <title>Tests (30%)</title>
+                  <p>
+                    There will be two tests, on February 8th and March 15th.
+                  </p>
+                  <p>
+                    The higher of your two test scores will receive a weight of 20%;
+                    the lower of your two test scores will receive a weight of 10%.
+                  </p>
+                  <p>
+                    If you miss a test, you will need to arrange for a make-up test.
+                    Make-up tests should be completed within one week of the original test date,
+                    unless there are extenuating circumstances.
+                  </p>
+                </li>
+                <li>
+                  <title>Project (30%)</title>
+                  <p>
+                    There will be a final project, to be done in groups.
+                    Our work in class will focus on learning the foundations of linear programming,
+                    such as the simplex method and duality.
+                    This will leave the many applications of linear programming available as project topics.
+                  </p>
+                  <p>
+                    Each group will select a topic.
+                    (Your topic doesn't have to be an application,
+                    but the applications are likely to be the most interesting and straightforward.)
+                    You will prepare a presentation (approximately 15 minutes in length),
+                    and a short write-up (about 5-6 pages, with references).
+                  </p>
+                  <p>
+                    You will have the option of presenting your project in class,
+                    during the last week of classes, or in my office.
+                  </p>
+                </li>
+              </ul>
+            </p>
+          </li>
+        </dl>
+      </p>
+    </section>
+
+    <xi:include href="./policies.ptx"/>
+  </article>
+
+</pretext>
