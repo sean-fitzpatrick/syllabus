@@ -12,7 +12,7 @@
 
     <xi:include href="./frontmatter.ptx"/>
     <xi:include href="./common.ptx"/>
-    <xi:include href="./welcome.ptx"/>
+    <!-- <xi:include href="./welcome.ptx"/> -->
 
     <section xml:id="subsec-3850-description">
       <title>Course description</title>
@@ -82,87 +82,87 @@
                     Grading will also be based on completion.
                   </p>
                 </li>
+              </ul>
+            </p>
+          </li>
+          <li>
+            <title>Homework (20%)</title>
+            <p>
+              Each week, I will assign homework questions from the textbook.
+              You will complete these at home, and present your work in class.
+              I will attempt to select students at random,
+              so you should always be prepared to present a homework problem.
+            </p>
+            <p>
+              Homework presentations will take place every Monday.
+              I will grade your solutions according to the following scheme:
+              <ul>
                 <li>
-                  <title>Homework (20%)</title>
                   <p>
-                    Each week, I will assign homework questions from the textbook.
-                    You will complete these at home, and present your work in class.
-                    I will attempt to select students at random,
-                    so you should always be prepared to present a homework problem.
-                  </p>
-                  <p>
-                    Homework presentations will take place every Monday.
-                    I will grade your solutions according to the following scheme:
-                    <ul>
-                      <li>
-                        <p>
-                          2 points: your solution demonstrates understanding of the problem.
-                          (You don't have to get everything right, but you want to look like you know what you're doing.)
-                        </p>
-                      </li>
-                      <li>
-                        <p>
-                          1 point: you have worked on the problem, but didn't fully understand it.
-                        </p>
-                        <p>
-                          If you get a score of 1, you will have an opportunity to improve
-                          your solution based on the feedback you receive in class,
-                          and present your work again during office hours.
-                        </p>
-                      </li>
-                      <li>
-                        <p>
-                          0 points: you were not prepared to discuss the assigned problem.
-                        </p>
-                      </li>
-                    </ul>
-                  </p>
-
-                  <p>
-                    Depending on enrolment, each student will be called upon to present a solution
-                    3-4 times during the semester.
-                    You will be allowed to <q>pass</q> twice during the semester
-                    if you are selected to present a problem, and have nothing prepared to present.
-                    A grade of 0 will only be assigned after you have used both of your passes.
-                  </p>
-                </li>
-
-                <li>
-                  <title>Tests (30%)</title>
-                  <p>
-                    There will be two tests, on February 8th and March 15th.
-                  </p>
-                  <p>
-                    The higher of your two test scores will receive a weight of 20%;
-                    the lower of your two test scores will receive a weight of 10%.
-                  </p>
-                  <p>
-                    If you miss a test, you will need to arrange for a make-up test.
-                    Make-up tests should be completed within one week of the original test date,
-                    unless there are extenuating circumstances.
+                    2 points: your solution demonstrates understanding of the problem.
+                    (You don't have to get everything right, but you want to look like you know what you're doing.)
                   </p>
                 </li>
                 <li>
-                  <title>Project (30%)</title>
                   <p>
-                    There will be a final project, to be done in groups.
-                    Our work in class will focus on learning the foundations of linear programming,
-                    such as the simplex method and duality.
-                    This will leave the many applications of linear programming available as project topics.
+                    1 point: you have worked on the problem, but didn't fully understand it.
                   </p>
                   <p>
-                    Each group will select a topic.
-                    (Your topic doesn't have to be an application,
-                    but the applications are likely to be the most interesting and straightforward.)
-                    You will prepare a presentation (approximately 15 minutes in length),
-                    and a short write-up (about 5-6 pages, with references).
+                    If you get a score of 1, you will have an opportunity to improve
+                    your solution based on the feedback you receive in class,
+                    and present your work again during office hours.
                   </p>
+                </li>
+                <li>
                   <p>
-                    You will have the option of presenting your project in class,
-                    during the last week of classes, or in my office.
+                    0 points: you were not prepared to discuss the assigned problem.
                   </p>
                 </li>
               </ul>
+            </p>
+
+            <p>
+              Depending on enrolment, each student will be called upon to present a solution
+              3-4 times during the semester.
+              You will be allowed to <q>pass</q> twice during the semester
+              if you are selected to present a problem, and have nothing prepared to present.
+              A grade of 0 will only be assigned after you have used both of your passes.
+            </p>
+          </li>
+
+          <li>
+            <title>Tests (30%)</title>
+            <p>
+              There will be two tests, on February 8th and March 15th.
+            </p>
+            <p>
+              The higher of your two test scores will receive a weight of 20%;
+              the lower of your two test scores will receive a weight of 10%.
+            </p>
+            <p>
+              If you miss a test, you will need to arrange for a make-up test.
+              Make-up tests should be completed within one week of the original test date,
+              unless there are extenuating circumstances.
+            </p>
+          </li>
+          <li>
+            <title>Project (30%)</title>
+            <p>
+              There will be a final project, to be done in groups.
+              Our work in class will focus on learning the foundations of linear programming,
+              such as the simplex method and duality.
+              This will leave the many applications of linear programming available as project topics.
+            </p>
+            <p>
+              Each group will select a topic.
+              (Your topic doesn't have to be an application,
+              but the applications are likely to be the most interesting and straightforward.)
+              You will prepare a presentation (approximately 15 minutes in length),
+              and a short write-up (about 5-6 pages, with references).
+            </p>
+            <p>
+              You will have the option of presenting your project in class,
+              during the last week of classes, or in my office.
             </p>
           </li>
         </dl>
